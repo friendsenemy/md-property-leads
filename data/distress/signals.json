@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-27T19:17:47+00:00",
+ "generated_at": "2026-11-28T17:56:02+00:00",
  "note": "Fire / vacancy / code-enforcement / foreclosure-registry signals matched to SDAT parcels. A block-level fire lists every candidate parcel and is never a confirmed match.",
  "sources": {
   "osfm": {
@@ -15,16 +15,16 @@
    "matched": 292
   },
   "prince_georges": {
-   "fetched": 5154,
-   "matched": 5072
+   "fetched": 5141,
+   "matched": 5059
   },
   "charles_code": {
    "fetched": 2358,
    "matched": 2341
   },
   "accela_code": {
-   "fetched": 10992,
-   "matched": 9417
+   "fetched": 11008,
+   "matched": 9432
   },
   "water_usage": {
    "fetched": 2045,
@@ -32,15 +32,15 @@
    "bare_lot": 79
   }
  },
- "accounts": 14952,
+ "accounts": 14954,
  "kinds": {
-  "CODE_VIOLATIONS": 3167,
+  "CODE_VIOLATIONS": 3171,
   "DEMO_PERMIT": 233,
   "FIRE": 6,
   "FIRE_REPAIR_PERMIT": 1,
-  "FORECLOSURE_REGISTRY": 5074,
-  "NUISANCE_CASE": 3661,
-  "REPEAT_CODE_CASES": 3862,
+  "FORECLOSURE_REGISTRY": 5061,
+  "NUISANCE_CASE": 3672,
+  "REPEAT_CODE_CASES": 3863,
   "VACANT_NOTICE": 378,
   "WATER_SHUTOFF": 74,
   "ZERO_WATER_USAGE": 1677,
@@ -67,7 +67,7 @@
     "cause": null,
     "matched_address": "1151 MIDDLENECK RD",
     "candidates": 1,
-    "days_since": 231,
+    "days_since": 232,
     "cooling": false
    }
   ],
@@ -89,7 +89,7 @@
     "cause": null,
     "matched_address": "510 ACADEMY ST",
     "candidates": 1,
-    "days_since": 253,
+    "days_since": 254,
     "cooling": false
    }
   ],
@@ -111,7 +111,7 @@
     "cause": null,
     "matched_address": "145 S PROSPECT ST",
     "candidates": 1,
-    "days_since": 255,
+    "days_since": 256,
     "cooling": false
    }
   ],
@@ -133,7 +133,7 @@
     "cause": null,
     "matched_address": "860 ERIE ST",
     "candidates": 1,
-    "days_since": 261,
+    "days_since": 262,
     "cooling": false
    }
   ],
@@ -155,7 +155,7 @@
     "cause": null,
     "matched_address": "39580 WALNUT CIR",
     "candidates": 1,
-    "days_since": 280,
+    "days_since": 281,
     "cooling": false
    }
   ],
@@ -177,7 +177,7 @@
     "cause": null,
     "matched_address": "6904 PENTRIDGE LN",
     "candidates": 1,
-    "days_since": 286,
+    "days_since": 287,
     "cooling": false
    }
   ],
@@ -4951,282 +4951,6 @@
     "candidates": 1
    }
   ],
-  "17212337426": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-11-27",
-    "county": "Prince George's",
-    "address": "8015 Mandan Unit 204 RD",
-    "precision": "exact",
-    "detail": "Registered 2024-11-27 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "2337426",
-    "residential": true,
-    "matched_address": "8015 MANDAN RD",
-    "candidates": 1
-   }
-  ],
-  "17053584265": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-06",
-    "county": "Prince George's",
-    "address": "1703 Saint James RD",
-    "precision": "exact",
-    "detail": "Registered 2024-12-06 \u00b7 occupied: Unavailable \u00b7 Unavailable",
-    "ref": "3584265",
-    "residential": false,
-    "matched_address": "1703 SAINT JAMES RD",
-    "candidates": 1
-   },
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-11-27",
-    "county": "Prince George's",
-    "address": "1703 Saint James RD",
-    "precision": "exact",
-    "detail": "Registered 2024-11-27 \u00b7 occupied: Unavailable \u00b7 Unavailable",
-    "ref": "3584265",
-    "residential": false,
-    "matched_address": "1703 SAINT JAMES RD",
-    "candidates": 1
-   }
-  ],
-  "17062735876": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-06",
-    "county": "Prince George's",
-    "address": "2337 BARKLEY  PL",
-    "precision": "exact",
-    "detail": "Registered 2024-12-06 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "2735876",
-    "residential": true,
-    "matched_address": "2337 BARKLEY PL",
-    "candidates": 1
-   },
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-11-27",
-    "county": "Prince George's",
-    "address": "2337  Barkley  PL",
-    "precision": "exact",
-    "detail": "Registered 2024-11-27 \u00b7 occupied: Unavailable \u00b7 Unavailable",
-    "ref": "2735876",
-    "residential": false,
-    "matched_address": "2337 BARKLEY PL",
-    "candidates": 1
-   },
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-11-27",
-    "county": "Prince George's",
-    "address": "2337 BARKLEY  PL",
-    "precision": "exact",
-    "detail": "Registered 2024-11-27 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "2735876",
-    "residential": true,
-    "matched_address": "2337 BARKLEY PL",
-    "candidates": 1
-   }
-  ],
-  "17161809037": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-11-27",
-    "county": "Prince George's",
-    "address": "3536 MADISON ST",
-    "precision": "exact",
-    "detail": "Registered 2024-11-27 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "1809037",
-    "residential": true,
-    "matched_address": "3536 MADISON ST",
-    "candidates": 1
-   }
-  ],
-  "17010044933": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-11-27",
-    "county": "Prince George's",
-    "address": "3710 Evans Trail WAY",
-    "precision": "exact",
-    "detail": "Registered 2024-11-27 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "0044933",
-    "residential": true,
-    "matched_address": "3710 EVANS TRAIL WAY",
-    "candidates": 1
-   }
-  ],
-  "17171961960": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-11-27",
-    "county": "Prince George's",
-    "address": "9200 Edwards WAY",
-    "precision": "exact",
-    "detail": "Registered 2024-11-27 \u00b7 occupied: Unavailable \u00b7 Unavailable",
-    "ref": "1961960",
-    "residential": false,
-    "matched_address": "9200 EDWARDS WAY",
-    "candidates": 1
-   }
-  ],
-  "17182983450": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-11-27",
-    "county": "Prince George's",
-    "address": "707 Glacier AVE",
-    "precision": "exact",
-    "detail": "Registered 2024-11-27 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "2983450",
-    "residential": true,
-    "matched_address": "707 GLACIER AVE",
-    "candidates": 1
-   }
-  ],
-  "17115675442": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-04",
-    "county": "Prince George's",
-    "address": "14735 MATTAWOMAN DR",
-    "precision": "exact",
-    "detail": "Registered 2024-12-04 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "5675442",
-    "residential": true,
-    "matched_address": "14735 MATTAWOMAN DR",
-    "candidates": 1
-   },
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-11-27",
-    "county": "Prince George's",
-    "address": "14735 MATTAWOMAN DR",
-    "precision": "exact",
-    "detail": "Registered 2024-11-27 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "5675442",
-    "residential": true,
-    "matched_address": "14735 MATTAWOMAN DR",
-    "candidates": 1
-   }
-  ],
-  "17132799021": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-11-29",
-    "county": "Prince George's",
-    "address": "7160 MAHOGANY DR",
-    "precision": "exact",
-    "detail": "Registered 2024-11-29 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "1327990",
-    "residential": true,
-    "matched_address": "7160 MAHOGANY DR",
-    "candidates": 1
-   },
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-11-27",
-    "county": "Prince George's",
-    "address": "7160 Mahogany DR",
-    "precision": "exact",
-    "detail": "Registered 2024-11-27 \u00b7 occupied: Unavailable \u00b7 Unavailable",
-    "ref": "2799021",
-    "residential": false,
-    "matched_address": "7160 MAHOGANY DR",
-    "candidates": 1
-   }
-  ],
-  "17182029254": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-11-27",
-    "county": "Prince George's",
-    "address": "1013 HUNTSWORTH CT",
-    "precision": "exact",
-    "detail": "Registered 2024-11-27 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "2029254",
-    "residential": true,
-    "matched_address": "1013 HUNTSWORTH CT",
-    "candidates": 1
-   }
-  ],
-  "17182006617": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2025-01-02",
-    "county": "Prince George's",
-    "address": "6326 Carrington  CT",
-    "precision": "exact",
-    "detail": "Registered 2025-01-02 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "2006617",
-    "residential": true,
-    "matched_address": "6326 CARRINGTON CT",
-    "candidates": 1
-   },
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-11-27",
-    "county": "Prince George's",
-    "address": "6326 CARRINGTON CT",
-    "precision": "exact",
-    "detail": "Registered 2024-11-27 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "2006617",
-    "residential": true,
-    "matched_address": "6326 CARRINGTON CT",
-    "candidates": 1
-   }
-  ],
-  "17171849975": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-11-27",
-    "county": "Prince George's",
-    "address": "2805  Ritchie RD",
-    "precision": "exact",
-    "detail": "Registered 2024-11-27 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "1849975",
-    "residential": true,
-    "matched_address": "1401 RAY RD",
-    "candidates": 1
-   }
-  ],
   "17131547066": [
    {
     "kind": "FORECLOSURE_REGISTRY",
@@ -5332,6 +5056,22 @@
     "ref": "1741396",
     "residential": true,
     "matched_address": "11407 CHERYL DR",
+    "candidates": 1
+   }
+  ],
+  "17132799021": [
+   {
+    "kind": "FORECLOSURE_REGISTRY",
+    "source": "Prince George's County \u2014 Foreclosed Property Registry",
+    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
+    "date": "2024-11-29",
+    "county": "Prince George's",
+    "address": "7160 MAHOGANY DR",
+    "precision": "exact",
+    "detail": "Registered 2024-11-29 \u00b7 occupied: Unavailable \u00b7 Residential",
+    "ref": "1327990",
+    "residential": true,
+    "matched_address": "7160 MAHOGANY DR",
     "candidates": 1
    }
   ],
@@ -6111,6 +5851,22 @@
     "candidates": 1
    }
   ],
+  "17115675442": [
+   {
+    "kind": "FORECLOSURE_REGISTRY",
+    "source": "Prince George's County \u2014 Foreclosed Property Registry",
+    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
+    "date": "2024-12-04",
+    "county": "Prince George's",
+    "address": "14735 MATTAWOMAN DR",
+    "precision": "exact",
+    "detail": "Registered 2024-12-04 \u00b7 occupied: Unavailable \u00b7 Residential",
+    "ref": "5675442",
+    "residential": true,
+    "matched_address": "14735 MATTAWOMAN DR",
+    "candidates": 1
+   }
+  ],
   "17090911438": [
    {
     "kind": "FORECLOSURE_REGISTRY",
@@ -6393,6 +6149,22 @@
     "candidates": 1
    }
   ],
+  "17062735876": [
+   {
+    "kind": "FORECLOSURE_REGISTRY",
+    "source": "Prince George's County \u2014 Foreclosed Property Registry",
+    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
+    "date": "2024-12-06",
+    "county": "Prince George's",
+    "address": "2337 BARKLEY  PL",
+    "precision": "exact",
+    "detail": "Registered 2024-12-06 \u00b7 occupied: Unavailable \u00b7 Residential",
+    "ref": "2735876",
+    "residential": true,
+    "matched_address": "2337 BARKLEY PL",
+    "candidates": 1
+   }
+  ],
   "17090896050": [
    {
     "kind": "FORECLOSURE_REGISTRY",
@@ -6496,6 +6268,22 @@
     "ref": "3589090",
     "residential": true,
     "matched_address": "12505 GLADYS RETREAT CIR",
+    "candidates": 1
+   }
+  ],
+  "17053584265": [
+   {
+    "kind": "FORECLOSURE_REGISTRY",
+    "source": "Prince George's County \u2014 Foreclosed Property Registry",
+    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
+    "date": "2024-12-06",
+    "county": "Prince George's",
+    "address": "1703 Saint James RD",
+    "precision": "exact",
+    "detail": "Registered 2024-12-06 \u00b7 occupied: Unavailable \u00b7 Unavailable",
+    "ref": "3584265",
+    "residential": false,
+    "matched_address": "1703 SAINT JAMES RD",
     "candidates": 1
    }
   ],
@@ -9578,6 +9366,22 @@
     "ref": "2364958",
     "residential": false,
     "matched_address": "7938 LAKECREST DR",
+    "candidates": 1
+   }
+  ],
+  "17182006617": [
+   {
+    "kind": "FORECLOSURE_REGISTRY",
+    "source": "Prince George's County \u2014 Foreclosed Property Registry",
+    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
+    "date": "2025-01-02",
+    "county": "Prince George's",
+    "address": "6326 Carrington  CT",
+    "precision": "exact",
+    "detail": "Registered 2025-01-02 \u00b7 occupied: Unavailable \u00b7 Residential",
+    "ref": "2006617",
+    "residential": true,
+    "matched_address": "6326 CARRINGTON CT",
     "candidates": 1
    }
   ],
@@ -166603,14 +166407,28 @@
   ],
   "04131308000350": [
    {
-    "kind": "REPEAT_CODE_CASES",
+    "kind": "CODE_VIOLATIONS",
     "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
-    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01URI&agencyCode=BALTCO&IsToShowInspection=",
-    "date": "2026-11-23",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01VQT&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-11-28",
     "county": "Baltimore County",
     "address": "2939 BALTIMORE AVE",
     "precision": "exact",
-    "detail": "9 code cases at this address: CC2617300 (Constituent Complaint, Duplicate Reviewed), CC2617238 (Constituent Complaint, Duplicate Reviewed), CC2617236 (Constituent Complaint, Duplicate Reviewed), CC2617249 (Constituent Complaint, Correction Notice Mailed), CRH2601609 (Rental Registration Compliance, Duplicate Reviewed), CRH2600960 (Rental Registration Compliance, Citation Mailed)",
+    "detail": "CC2617456 \u00b7 Constituent Complaint \u00b7 Pending \u00b7 complaint, not yet inspected \u00b7 Description: There are more than 20 vehicles being stored outside in the yard at this residential property. Multiple vehicles appear to be untagged/unregistered. Please inspect for abandoned/unlicensed vehicles on privat \u00b7 10 cases at this address",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "2939 BALTIMORE AVE",
+    "candidates": 1
+   },
+   {
+    "kind": "REPEAT_CODE_CASES",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01VQT&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-11-28",
+    "county": "Baltimore County",
+    "address": "2939 BALTIMORE AVE",
+    "precision": "exact",
+    "detail": "10 code cases at this address: CC2617456 (Constituent Complaint, Pending), CC2617300 (Constituent Complaint, Duplicate Reviewed), CC2617238 (Constituent Complaint, Duplicate Reviewed), CC2617236 (Constituent Complaint, Duplicate Reviewed), CC2617249 (Constituent Complaint, Correction Notice Mailed), CRH2601609 (Rental Registration Compliance, Duplicate Reviewed)",
     "residential": true,
     "matched_address": "2939 BALTIMORE AVE",
     "candidates": 1
@@ -166623,7 +166441,7 @@
     "county": "Baltimore County",
     "address": "2939 BALTIMORE AVE",
     "precision": "exact",
-    "detail": "CC2617249 \u00b7 Constituent Complaint \u00b7 Correction Notice Mailed \u00b7 INSPECTOR CONFIRMED \u00b7 INSPECTOR: SEE CASE # CC2515466 REGARDING THE R&B ISSUES / ARW * 11/19/2026 - 1ST COMPLAINT (ANONYMOUS): UVS IN BACK OF PROPERTY, RATS 11/23/2026 - 2ND COMPLAINT (CONTACT ADDED): Description: Neighbors have rats, I have  \u00b7 9 cases at this address",
+    "detail": "CC2617249 \u00b7 Constituent Complaint \u00b7 Correction Notice Mailed \u00b7 INSPECTOR CONFIRMED \u00b7 INSPECTOR: SEE CASE # CC2515466 REGARDING THE R&B ISSUES / ARW * 11/19/2026 - 1ST COMPLAINT (ANONYMOUS): UVS IN BACK OF PROPERTY, RATS 11/23/2026 - 2ND COMPLAINT (CONTACT ADDED): Description: Neighbors have rats, I have  \u00b7 10 cases at this address",
     "residential": true,
     "escalated": true,
     "matched_address": "2939 BALTIMORE AVE",
@@ -166637,7 +166455,7 @@
     "county": "Baltimore County",
     "address": "2939 BALTIMORE AVE",
     "precision": "exact",
-    "detail": "CRH2600960 \u00b7 Rental Registration Compliance \u00b7 Citation Mailed \u00b7 INSPECTOR CONFIRMED \u00b7 Description: The property next to me appears to be operating as an unlicensed rooming house. Multiple unrelated adults are living in the main house, a trailer, and a small structure with no plumbing. There is also a larg \u00b7 9 cases at this address",
+    "detail": "CRH2600960 \u00b7 Rental Registration Compliance \u00b7 Citation Mailed \u00b7 INSPECTOR CONFIRMED \u00b7 Description: The property next to me appears to be operating as an unlicensed rooming house. Multiple unrelated adults are living in the main house, a trailer, and a small structure with no plumbing. There is also a larg \u00b7 10 cases at this address",
     "residential": true,
     "escalated": true,
     "matched_address": "2939 BALTIMORE AVE",
@@ -166651,7 +166469,7 @@
     "county": "Baltimore County",
     "address": "2939 BALTIMORE AVE",
     "precision": "exact",
-    "detail": "CC2515466 \u00b7 Constituent Complaint \u00b7 Monitor \u00b7 complaint, not yet inspected \u00b7 ROOM/BOARDING HOUSE, ILLEGAL CONVERSION - 7-8 PEOPLE LIVING IN STRUCTURE IN BACK OF HOME, 4 PEOPLE LIVING INSIDE OF HOME. \u00b7 9 cases at this address",
+    "detail": "CC2515466 \u00b7 Constituent Complaint \u00b7 Monitor \u00b7 complaint, not yet inspected \u00b7 ROOM/BOARDING HOUSE, ILLEGAL CONVERSION - 7-8 PEOPLE LIVING IN STRUCTURE IN BACK OF HOME, 4 PEOPLE LIVING INSIDE OF HOME. \u00b7 10 cases at this address",
     "residential": true,
     "escalated": false,
     "matched_address": "2939 BALTIMORE AVE",
@@ -195774,14 +195592,28 @@
   ],
   "04151520660850": [
    {
-    "kind": "REPEAT_CODE_CASES",
+    "kind": "NUISANCE_CASE",
     "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
-    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01RUX&agencyCode=BALTCO&IsToShowInspection=",
-    "date": "2026-11-09",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01VQS&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-11-28",
     "county": "Baltimore County",
     "address": "914 ESSEX AVE",
     "precision": "exact",
-    "detail": "71 code cases at this address: CC2616954 (Constituent Complaint, Closed), CC2616953 (Constituent Complaint, Closed), CC2616803 (Constituent Complaint, Closed), CC2616802 (Constituent Complaint, Closed), CC2616532 (Constituent Complaint, Closed), CC2616400 (Constituent Complaint, Closed)",
+    "detail": "CC2617455 \u00b7 Constituent Complaint \u00b7 Pending \u00b7 complaint, not yet inspected \u00b7 Description: The Cartel Church still hasn't put any of the piles of trash that's been sitting under the tree for close to 2 weeks plus they have a dumpster yet can not seem to put their trash out for pick up at the stree \u00b7 72 cases at this address",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "914 ESSEX AVE",
+    "candidates": 1
+   },
+   {
+    "kind": "REPEAT_CODE_CASES",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01VQS&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-11-28",
+    "county": "Baltimore County",
+    "address": "914 ESSEX AVE",
+    "precision": "exact",
+    "detail": "72 code cases at this address: CC2617455 (Constituent Complaint, Pending), CC2616954 (Constituent Complaint, Closed), CC2616953 (Constituent Complaint, Closed), CC2616803 (Constituent Complaint, Closed), CC2616802 (Constituent Complaint, Closed), CC2616532 (Constituent Complaint, Closed)",
     "residential": true,
     "matched_address": "914 ESSEX AVE",
     "candidates": 1
@@ -195794,7 +195626,7 @@
     "county": "Baltimore County",
     "address": "914 ESSEX AVE",
     "precision": "exact",
-    "detail": "CRH2600750 \u00b7 Rental Registration Compliance \u00b7 Citation Mailed \u00b7 INSPECTOR CONFIRMED \u00b7 Description: yet again, more people sleeping in the church it's bad enough they ruined all of our mothers day on Sunday when we called the police due to them blocking both sides of our street to the point we couldn't eve \u00b7 71 cases at this address",
+    "detail": "CRH2600750 \u00b7 Rental Registration Compliance \u00b7 Citation Mailed \u00b7 INSPECTOR CONFIRMED \u00b7 Description: yet again, more people sleeping in the church it's bad enough they ruined all of our mothers day on Sunday when we called the police due to them blocking both sides of our street to the point we couldn't eve \u00b7 72 cases at this address",
     "residential": true,
     "escalated": true,
     "matched_address": "914 ESSEX AVE",
@@ -229996,27 +229828,41 @@
    {
     "kind": "NUISANCE_CASE",
     "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
-    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01UDU&agencyCode=BALTCO&IsToShowInspection=",
-    "date": "2026-11-20",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01VOF&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-11-27",
     "county": "Baltimore County",
     "address": "57 BURKSHIRE RD",
     "precision": "exact",
-    "detail": "CC2617255 \u00b7 Constituent Complaint \u00b7 Correction Notice Mailed \u00b7 INSPECTOR CONFIRMED \u00b7 Description: cans without tight fitting lids. overflowing trash. JTD out back. old door. thick padding OneView Id: 318080 Device Type: Apple Device Model: iPhone 6 Approximate Address: 57 BURKSHIRE RD, LOCH RAVEN, MD, 21 \u00b7 14 cases at this address",
+    "detail": "CC2617447 \u00b7 Constituent Complaint \u00b7 Pending \u00b7 complaint, not yet inspected \u00b7 Description: overflowing cans. cans with lids that do not fit tightly. Junk trash and debris outside of the property. ?repeat offender OneView Id: 318695 Device Type: Apple Device Model: iPhone 6 Approximate Address: 57  \u00b7 15 cases at this address",
     "residential": true,
-    "escalated": true,
+    "escalated": false,
     "matched_address": "57 BURKSHIRE RD",
     "candidates": 1
    },
    {
     "kind": "REPEAT_CODE_CASES",
     "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01VOF&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-11-27",
+    "county": "Baltimore County",
+    "address": "57 BURKSHIRE RD",
+    "precision": "exact",
+    "detail": "15 code cases at this address: CC2617447 (Constituent Complaint, Pending), CC2617255 (Constituent Complaint, Correction Notice Mailed), CC2617055 (Constituent Complaint, Correction Notice Mailed), CC2615610 (Constituent Complaint, In Compliance), CC2611106 (Constituent Complaint, In Compliance), CC2609102 (Constituent Complaint, In Compliance)",
+    "residential": true,
+    "matched_address": "57 BURKSHIRE RD",
+    "candidates": 1
+   },
+   {
+    "kind": "NUISANCE_CASE",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
     "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01UDU&agencyCode=BALTCO&IsToShowInspection=",
     "date": "2026-11-20",
     "county": "Baltimore County",
     "address": "57 BURKSHIRE RD",
     "precision": "exact",
-    "detail": "14 code cases at this address: CC2617255 (Constituent Complaint, Correction Notice Mailed), CC2617055 (Constituent Complaint, Correction Notice Mailed), CC2615610 (Constituent Complaint, In Compliance), CC2611106 (Constituent Complaint, In Compliance), CC2609102 (Constituent Complaint, In Compliance), CC2606932 (Constituent Complaint, Duplicate Reviewed)",
+    "detail": "CC2617255 \u00b7 Constituent Complaint \u00b7 Correction Notice Mailed \u00b7 INSPECTOR CONFIRMED \u00b7 Description: cans without tight fitting lids. overflowing trash. JTD out back. old door. thick padding OneView Id: 318080 Device Type: Apple Device Model: iPhone 6 Approximate Address: 57 BURKSHIRE RD, LOCH RAVEN, MD, 21 \u00b7 15 cases at this address",
     "residential": true,
+    "escalated": true,
     "matched_address": "57 BURKSHIRE RD",
     "candidates": 1
    },
@@ -230028,7 +229874,7 @@
     "county": "Baltimore County",
     "address": "57 BURKSHIRE RD",
     "precision": "exact",
-    "detail": "CC2617055 \u00b7 Constituent Complaint \u00b7 Correction Notice Mailed \u00b7 INSPECTOR CONFIRMED \u00b7 Description: there is indoor furniture being used on the front porch. an upholstered recliner and a rocking chair. ?? OneView Id: 317516 Device Type: Apple Device Model: iPhone 6 Approximate Address: 57 BURKSHIRE RD, LOC \u00b7 14 cases at this address",
+    "detail": "CC2617055 \u00b7 Constituent Complaint \u00b7 Correction Notice Mailed \u00b7 INSPECTOR CONFIRMED \u00b7 Description: there is indoor furniture being used on the front porch. an upholstered recliner and a rocking chair. ?? OneView Id: 317516 Device Type: Apple Device Model: iPhone 6 Approximate Address: 57 BURKSHIRE RD, LOC \u00b7 15 cases at this address",
     "residential": true,
     "escalated": true,
     "matched_address": "57 BURKSHIRE RD",
@@ -233929,7 +233775,7 @@
     "county": "Baltimore County",
     "address": "119 MARBURTH AVE",
     "precision": "exact",
-    "detail": "6 code cases at this address: CC2617303 (Constituent Complaint, Duplicate Reviewed), CC2617221 (Constituent Complaint, Inspection Scheduled), TS2600367 (Ticket Sweep, Dismissed by Inspector), CRH2600638 (Rental Registration Compliance, No Violation), CC2603601 (Constituent Complaint, In Compliance), TS2500441 (Ticket Sweep, Dismissed by Inspector)",
+    "detail": "6 code cases at this address: CC2617303 (Constituent Complaint, Duplicate Reviewed), CC2617221 (Constituent Complaint, Correction Notice Mailed), TS2600367 (Ticket Sweep, Dismissed by Inspector), CRH2600638 (Rental Registration Compliance, No Violation), CC2603601 (Constituent Complaint, In Compliance), TS2500441 (Ticket Sweep, Dismissed by Inspector)",
     "residential": true,
     "matched_address": "119 MARBURTH AVE",
     "candidates": 1
@@ -233942,9 +233788,9 @@
     "county": "Baltimore County",
     "address": "119 MARBURTH AVE",
     "precision": "exact",
-    "detail": "CC2617221 \u00b7 Constituent Complaint \u00b7 Inspection Scheduled \u00b7 complaint, not yet inspected \u00b7 11/19/2026 - 1ST COMPLAINT (ANON): Description: This propoerty is a short term renatal and the trash is pilled up in the alley with bags / trash in the alley OneView Id: 317985 Device Type: HTML5 Device Model: BaltimoreC \u00b7 6 cases at this address",
+    "detail": "CC2617221 \u00b7 Constituent Complaint \u00b7 Correction Notice Mailed \u00b7 INSPECTOR CONFIRMED \u00b7 11/19/2026 - 1ST COMPLAINT (ANON): Description: This propoerty is a short term renatal and the trash is pilled up in the alley with bags / trash in the alley OneView Id: 317985 Device Type: HTML5 Device Model: BaltimoreC \u00b7 6 cases at this address",
     "residential": true,
-    "escalated": false,
+    "escalated": true,
     "matched_address": "119 MARBURTH AVE",
     "candidates": 1
    }
@@ -234661,7 +234507,7 @@
     "county": "Baltimore County",
     "address": "1709 WESTON AVE",
     "precision": "exact",
-    "detail": "CS2601196 \u00b7 Community Sweep \u00b7 Correction Notice Issued \u00b7 INSPECTOR CONFIRMED \u00b7 Uv, vin 1VWCM7A30GC045755 silver VW",
+    "detail": "CS2601196 \u00b7 Community Sweep \u00b7 Correction Notice Mailed \u00b7 INSPECTOR CONFIRMED \u00b7 Uv, vin 1VWCM7A30GC045755 silver VW",
     "residential": true,
     "escalated": true,
     "matched_address": "1709 WESTON AVE",
@@ -234693,7 +234539,7 @@
     "county": "Baltimore County",
     "address": "1779 JOAN AVE",
     "precision": "exact",
-    "detail": "CS2601195 \u00b7 Community Sweep \u00b7 Correction Notice Issued \u00b7 INSPECTOR CONFIRMED \u00b7 Tgw",
+    "detail": "CS2601195 \u00b7 Community Sweep \u00b7 Correction Notice Mailed \u00b7 INSPECTOR CONFIRMED \u00b7 Tgw",
     "residential": true,
     "escalated": true,
     "matched_address": "1779 JOAN AVE",
@@ -234766,7 +234612,7 @@
     "county": "Baltimore County",
     "address": "1735 JOAN AVE",
     "precision": "exact",
-    "detail": "CS2601194 \u00b7 Community Sweep \u00b7 Correction Notice Issued \u00b7 INSPECTOR CONFIRMED \u00b7 Uv \u00b7 2 cases at this address",
+    "detail": "CS2601194 \u00b7 Community Sweep \u00b7 Correction Notice Mailed \u00b7 INSPECTOR CONFIRMED \u00b7 Uv \u00b7 2 cases at this address",
     "residential": true,
     "escalated": true,
     "matched_address": "1735 JOAN AVE",
@@ -234782,7 +234628,7 @@
     "county": "Baltimore County",
     "address": "8441 WATER OAK RD",
     "precision": "exact",
-    "detail": "CS2601193 \u00b7 Community Sweep \u00b7 Correction Notice Issued \u00b7 INSPECTOR CONFIRMED \u00b7 Uv red Ford",
+    "detail": "CS2601193 \u00b7 Community Sweep \u00b7 Correction Notice Mailed \u00b7 INSPECTOR CONFIRMED \u00b7 Uv red Ford",
     "residential": true,
     "escalated": true,
     "matched_address": "8441 WATER OAK RD",
@@ -236396,12 +236242,12 @@
    {
     "kind": "NUISANCE_CASE",
     "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
-    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01V18&agencyCode=BALTCO&IsToShowInspection=",
-    "date": "2026-11-23",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01VOD&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-11-27",
     "county": "Baltimore County",
     "address": "2025 JASMINE RD",
     "precision": "exact",
-    "detail": "CC2617347 \u00b7 Constituent Complaint \u00b7 Inspection Scheduled \u00b7 complaint, not yet inspected \u00b7 Description: Neighbor at 2025 jasmine rd. continues to put trash behind their house and next to my fence without trash bags being tied or in paper bags. The trash blows all over her yard and behind my house and hers. I c \u00b7 8 cases at this address",
+    "detail": "CC2617446 \u00b7 Constituent Complaint \u00b7 Pending \u00b7 complaint, not yet inspected \u00b7 Description: Yard is full of trash and junk. Trash blows into the alley and adjacent yards constantly. Swimming pool full of stagnant water for months. Debris constantly in yard. OneView Id: 318693 Device Type: HTML5 Dev \u00b7 9 cases at this address",
     "residential": true,
     "escalated": false,
     "matched_address": "2025 JASMINE RD",
@@ -236410,13 +236256,27 @@
    {
     "kind": "REPEAT_CODE_CASES",
     "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01VOD&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-11-27",
+    "county": "Baltimore County",
+    "address": "2025 JASMINE RD",
+    "precision": "exact",
+    "detail": "9 code cases at this address: CC2617446 (Constituent Complaint, Pending), CC2617347 (Constituent Complaint, Inspection Scheduled), CC2617345 (Constituent Complaint, Duplicate Reviewed), CC2616329 (Constituent Complaint, No Violation), CC2615790 (Constituent Complaint, In Compliance), CC2605322 (Constituent Complaint, In Compliance - Lien)",
+    "residential": true,
+    "matched_address": "2025 JASMINE RD",
+    "candidates": 1
+   },
+   {
+    "kind": "NUISANCE_CASE",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
     "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01V18&agencyCode=BALTCO&IsToShowInspection=",
     "date": "2026-11-23",
     "county": "Baltimore County",
     "address": "2025 JASMINE RD",
     "precision": "exact",
-    "detail": "8 code cases at this address: CC2617347 (Constituent Complaint, Inspection Scheduled), CC2617345 (Constituent Complaint, Duplicate Reviewed), CC2616329 (Constituent Complaint, No Violation), CC2615790 (Constituent Complaint, In Compliance), CC2605322 (Constituent Complaint, In Compliance - Lien), CC2600481 (Constituent Complaint, In Compliance - Lien)",
+    "detail": "CC2617347 \u00b7 Constituent Complaint \u00b7 Inspection Scheduled \u00b7 complaint, not yet inspected \u00b7 Description: Neighbor at 2025 jasmine rd. continues to put trash behind their house and next to my fence without trash bags being tied or in paper bags. The trash blows all over her yard and behind my house and hers. I c \u00b7 9 cases at this address",
     "residential": true,
+    "escalated": false,
     "matched_address": "2025 JASMINE RD",
     "candidates": 1
    }
@@ -237660,12 +237520,39 @@
    {
     "kind": "NUISANCE_CASE",
     "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01VPD&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-11-27",
+    "county": "Baltimore County",
+    "address": "1721 MAGNOLIA AVE",
+    "precision": "exact",
+    "detail": "CC2617448 \u00b7 Constituent Complaint \u00b7 Pending \u00b7 complaint, not yet inspected \u00b7 Description: 1. Rooster on property- Noise complaint. 2. Bamboo overextended property line. OneView Id: 318708 Device Type: Apple Device Model: iPhone XR Approximate Address: 1721 MAGNOLIA AVE, HALETHORPE, MD, 21227 Lat/ \u00b7 3 cases at this address",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "1721 MAGNOLIA AVE",
+    "candidates": 1
+   },
+   {
+    "kind": "REPEAT_CODE_CASES",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01VPD&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-11-27",
+    "county": "Baltimore County",
+    "address": "1721 MAGNOLIA AVE",
+    "precision": "exact",
+    "detail": "3 code cases at this address: CC2617448 (Constituent Complaint, Pending), CC2617357 (Constituent Complaint, Inspection Scheduled), CC2613888 (Constituent Complaint, In Compliance)",
+    "residential": true,
+    "matched_address": "1721 MAGNOLIA AVE",
+    "candidates": 1
+   },
+   {
+    "kind": "NUISANCE_CASE",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
     "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01V3N&agencyCode=BALTCO&IsToShowInspection=",
     "date": "2026-11-24",
     "county": "Baltimore County",
     "address": "1721 MAGNOLIA AVE",
     "precision": "exact",
-    "detail": "CC2617357 \u00b7 Constituent Complaint \u00b7 Inspection Scheduled \u00b7 complaint, not yet inspected \u00b7 ROOSTERS \u00b7 2 cases at this address",
+    "detail": "CC2617357 \u00b7 Constituent Complaint \u00b7 Inspection Scheduled \u00b7 complaint, not yet inspected \u00b7 ROOSTERS \u00b7 3 cases at this address",
     "residential": true,
     "escalated": false,
     "matched_address": "1721 MAGNOLIA AVE",
@@ -238814,6 +238701,179 @@
     "residential": true,
     "escalated": false,
     "matched_address": "8009 LANSDALE RD",
+    "candidates": 1
+   }
+  ],
+  "04152000003420": [
+   {
+    "kind": "NUISANCE_CASE",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01VQ9&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-11-28",
+    "county": "Baltimore County",
+    "address": "35 CHATTUCK CT",
+    "precision": "exact",
+    "detail": "CC2617452 \u00b7 Constituent Complaint \u00b7 Pending \u00b7 complaint, not yet inspected \u00b7 Description: Down tree and tree limbs next to 35 Chattuck ct. Tree and limbs are on open space next to 35 Chattuck ct OneView Id: 318719 Device Type: HTML5 Device Model: BaltimoreCountyMd Approximate Address: 35 CHATTUCK \u00b7 2 cases at this address",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "35 CHATTUCK CT",
+    "candidates": 1
+   }
+  ],
+  "04141410040050": [
+   {
+    "kind": "NUISANCE_CASE",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01VPT&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-11-28",
+    "county": "Baltimore County",
+    "address": "3027 EDGEWOOD AVE",
+    "precision": "exact",
+    "detail": "CC2617451 \u00b7 Constituent Complaint \u00b7 Pending \u00b7 complaint, not yet inspected \u00b7 Description: there is a untaged and inoperable car in drive way red car. OneView Id: 318715 Device Type: Apple Device Model: iPhone18,2 Approximate Address: 3027 EDGEWOOD AVE, PARKVILLE, MD, 21234 Lat/Lng Coordinates: 39",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "3027 EDGEWOOD AVE",
+    "candidates": 1
+   }
+  ],
+  "04121204001590": [
+   {
+    "kind": "NUISANCE_CASE",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01VPP&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-11-28",
+    "county": "Baltimore County",
+    "address": "32 PATAPSCO AVE",
+    "precision": "exact",
+    "detail": "CC2617450 \u00b7 Constituent Complaint \u00b7 Pending \u00b7 complaint, not yet inspected \u00b7 Description: trash cans with no lids, junk chair and TV in yard OneView Id: 318714 Device Type: Android Device Model: blazer Approximate Address: 32 PATAPSCO AVE, DUNDALK, MD, 21222 Lat/Lng Coordinates: 39.24202, -76.516 \u00b7 7 cases at this address",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "32 PATAPSCO AVE",
+    "candidates": 1
+   },
+   {
+    "kind": "REPEAT_CODE_CASES",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01VPP&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-11-28",
+    "county": "Baltimore County",
+    "address": "32 PATAPSCO AVE",
+    "precision": "exact",
+    "detail": "7 code cases at this address: CC2617450 (Constituent Complaint, Pending), CC2513361 (Constituent Complaint, No Violation), CC2509585 (Constituent Complaint, No Violation), CC2505030 (Constituent Complaint, Duplicate Reviewed), CC2504149 (Constituent Complaint, In Compliance), CC2503851 (Constituent Complaint, Closed)",
+    "residential": true,
+    "matched_address": "32 PATAPSCO AVE",
+    "candidates": 1
+   }
+  ],
+  "04022200005383": [
+   {
+    "kind": "NUISANCE_CASE",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01VPK&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-11-28",
+    "county": "Baltimore County",
+    "address": "2119 LUGINE AVE",
+    "precision": "exact",
+    "detail": "CC2617449 \u00b7 Constituent Complaint \u00b7 Pending \u00b7 complaint, not yet inspected \u00b7 Description: there\u2019s a truck parked in our roadway. this is not a commercial area. OneView Id: 318713 Device Type: Apple Device Model: iPhone 12 Pro Approximate Address: 2119 LUGINE AVE, GWYNN OAK, MD, 21207 Lat/Lng Coor",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "2119 LUGINE AVE",
+    "candidates": 1
+   }
+  ],
+  "04012000010403": [
+   {
+    "kind": "CODE_VIOLATIONS",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01VOV&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-11-27",
+    "county": "Baltimore County",
+    "address": "7034 JOHNNYCAKE RD",
+    "precision": "exact",
+    "detail": "CE2600109 \u00b7 Electrical Complaint \u00b7 Pending \u00b7 complaint, not yet inspected \u00b7 Description: The electrical box is broke and ran over. OneView Id: 318700 Device Type: Android Device Model: s5e9945 Approximate Address: 7034 JOHNNYCAKE RD, WINDSOR MILL, MD, 21244 Lat/Lng Coordinates: 39.30697, -76.756 \u00b7 2 cases at this address",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "7034 JOHNNYCAKE RD",
+    "candidates": 1
+   }
+  ],
+  "04011600011109": [
+   {
+    "kind": "CODE_VIOLATIONS",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01VOT&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-11-27",
+    "county": "Baltimore County",
+    "address": "1500 KING WILLIAM DR",
+    "precision": "exact",
+    "detail": "CE2600108 \u00b7 Electrical Complaint \u00b7 Pending \u00b7 complaint, not yet inspected \u00b7 Description: I saw a broken electrical box by the business. OneView Id: 318697 Device Type: Android Device Model: s5e9945 Approximate Address: 1500 KING WILLIAM DR, CATONSVILLE, MD, 21228 Lat/Lng Coordinates: 39.30315, -",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "1500 KING WILLIAM DR",
+    "candidates": 1
+   }
+  ],
+  "04011600011108": [
+   {
+    "kind": "CODE_VIOLATIONS",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01VOS&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-11-27",
+    "county": "Baltimore County",
+    "address": "7002 PINECREST RD",
+    "precision": "exact",
+    "detail": "CE2600107 \u00b7 Electrical Complaint \u00b7 Pending \u00b7 complaint, not yet inspected \u00b7 Description: Loose electrical wires sticking out of its container. The container is broke. OneView Id: 318698 Device Type: Android Device Model: s5e9945 Approximate Address: 7002 PINECREST RD, CATONSVILLE, MD, 21228 Lat/",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "7002 PINECREST RD",
+    "candidates": 1
+   }
+  ],
+  "04121204021950": [
+   {
+    "kind": "NUISANCE_CASE",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01VOC&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-11-27",
+    "county": "Baltimore County",
+    "address": "883 MILDRED AVE",
+    "precision": "block",
+    "detail": "CC2617445 \u00b7 Constituent Complaint \u00b7 Pending \u00b7 complaint, not yet inspected \u00b7 Description: Trash in back of truck causing rats. Gray dodge truck tag # 3HE9114 OneView Id: 318692 Device Type: HTML5 Device Model: BaltimoreCountyMd Approximate Address: 883 MILDRED AVE, DUNDALK, MD, 21222 Lat/Lng Coor",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "883 MILDRED AVE",
+    "candidates": 2
+   }
+  ],
+  "04121900003398": [
+   {
+    "kind": "NUISANCE_CASE",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01VOC&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-11-27",
+    "county": "Baltimore County",
+    "address": "883 MILDRED AVE",
+    "precision": "block",
+    "detail": "CC2617445 \u00b7 Constituent Complaint \u00b7 Pending \u00b7 complaint, not yet inspected \u00b7 Description: Trash in back of truck causing rats. Gray dodge truck tag # 3HE9114 OneView Id: 318692 Device Type: HTML5 Device Model: BaltimoreCountyMd Approximate Address: 883 MILDRED AVE, DUNDALK, MD, 21222 Lat/Lng Coor",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "883 MILDRED AVE",
+    "candidates": 2
+   }
+  ],
+  "04030311002900": [
+   {
+    "kind": "NUISANCE_CASE",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01VOA&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-11-27",
+    "county": "Baltimore County",
+    "address": "6611 GREENSPRING AVE",
+    "precision": "exact",
+    "detail": "CC2617444 \u00b7 Constituent Complaint \u00b7 Pending \u00b7 complaint, not yet inspected \u00b7 Description: Apparently the littering of signs and placards that have been reported in the past as road or sidewalk complaint (since they are on the common area between the road and sidewalk and not private property) hav",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "6611 GREENSPRING AVE",
     "candidates": 1
    }
   ],
@@ -248729,21 +248789,6 @@
     "detail": "4 code cases at this address: CC2508192 (Constituent Complaint, In Compliance), CC2505863 (Constituent Complaint, Dismissed by Inspector), CC2505247 (Constituent Complaint, Closed), CC2504150 (Constituent Complaint, In Compliance)",
     "residential": true,
     "matched_address": "3001 LAVENDER AVE",
-    "candidates": 1
-   }
-  ],
-  "04121204001590": [
-   {
-    "kind": "REPEAT_CODE_CASES",
-    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
-    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=25CAP&capID2=00000&capID3=0151Y&agencyCode=BALTCO&IsToShowInspection=",
-    "date": "2025-09-12",
-    "county": "Baltimore County",
-    "address": "32 PATAPSCO AVE",
-    "precision": "exact",
-    "detail": "6 code cases at this address: CC2513361 (Constituent Complaint, No Violation), CC2509585 (Constituent Complaint, No Violation), CC2505030 (Constituent Complaint, Duplicate Reviewed), CC2504149 (Constituent Complaint, In Compliance), CC2503851 (Constituent Complaint, Closed), CRH2500728 (Rental Registration Compliance, In Compliance)",
-    "residential": true,
-    "matched_address": "32 PATAPSCO AVE",
     "candidates": 1
    }
   ],
