@@ -1,0 +1,172 @@
+{
+ "account": "0501010743",
+ "estates": [
+  {
+   "estate_number": "4953",
+   "status": "CLOSED",
+   "type": "RE",
+   "date_opened": "01/25/2001",
+   "date_closed": "05/01/2001",
+   "decedent": "MELVIN OWEN GROVER",
+   "date_of_death": "9/25/1991",
+   "date_of_filing": "11/01/1991",
+   "will": "NO WILL",
+   "aliases": "",
+   "attorney": "JOHN C. PROUTY ESQUIRE [2250 POTTS POINT RD, HUNTINGTOWN, MD 20639]",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "RUTH G. DIXON",
+     "address": "920 ED JOY RD, LUSBY, MD 20657"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "11/01/1991",
+     "n": 1,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE & LIST OF INTERESTED PERSONS",
+     "pages": 3
+    },
+    {
+     "filed": "11/01/1991",
+     "n": 2,
+     "code": "1118",
+     "desc": "CONSENT TO APPOINTMENT OF PERSONAL REPRESENTATIVE (2)",
+     "pages": 2
+    },
+    {
+     "filed": "11/01/1991",
+     "n": 3,
+     "code": "1115",
+     "desc": "BOND OF PERSONAL REPRESENTATIVE & NOTICE TO CREDITORS",
+     "pages": 4
+    },
+    {
+     "filed": "11/01/1991",
+     "n": 4,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER",
+     "pages": 1
+    },
+    {
+     "filed": "01/27/1992",
+     "n": 5,
+     "code": "1282",
+     "desc": "MOTION TO EXTEND TIME FOR FILING INVENTORY & INFORMATION REPORT UNTIL FEBRUARY 28,",
+     "pages": 1992
+    },
+    {
+     "filed": "03/11/1992",
+     "n": 6,
+     "code": "1282",
+     "desc": "SECOND MOTION TO EXTEND TIME FOR FILING INVENTORY & INFORMATION REPORT",
+     "pages": 1
+    },
+    {
+     "filed": "03/17/1992",
+     "n": 7,
+     "code": "1284",
+     "desc": "ORDER APPROVING SECOND MOTION TO EXTEND TIME FOR FILING INVENTORY & INFORMATION REPORT UNTIL MAY 19,",
+     "pages": 1992
+    },
+    {
+     "filed": "05/22/1992",
+     "n": 8,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 1
+    },
+    {
+     "filed": "05/22/1992",
+     "n": 9,
+     "code": "1122",
+     "desc": "INVENTORY",
+     "pages": 28
+    },
+    {
+     "filed": "06/16/1992",
+     "n": 10,
+     "code": "1125",
+     "desc": "APPLICATION TO FIX INHERITANCE TAX ON NON-PROBATE ASSETS",
+     "pages": 28
+    },
+    {
+     "filed": "09/16/1992",
+     "n": 11,
+     "code": "1245",
+     "desc": "PETITION FOR ATTORNEY'S FEES",
+     "pages": 2
+    },
+    {
+     "filed": "09/16/1992",
+     "n": 12,
+     "code": "1385",
+     "desc": "FIRST & FINAL ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "10/27/1992",
+     "n": 13,
+     "code": "1386",
+     "desc": "ORDERS APPROVING FIRST & FINAL ACCOUNT, PETITION FOR ATTORNEY'S FEES AND PETITION FOR FUNERAL EXPENSES",
+     "pages": 4
+    },
+    {
+     "filed": "01/25/2001",
+     "n": 14,
+     "code": "1112",
+     "desc": "SUPPLEMENTAL REGULAR ESTATE PETITION FOR PROBATE",
+     "pages": 2
+    },
+    {
+     "filed": "01/25/2001",
+     "n": 15,
+     "code": "1122",
+     "desc": "SUPPLEMENTAL INVENTORY",
+     "pages": 5
+    },
+    {
+     "filed": "04/27/2001",
+     "n": 16,
+     "code": "1385",
+     "desc": "SUPPLEMENTAL FIRST & FINAL ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "05/01/2001",
+     "n": 17,
+     "code": "1386",
+     "desc": "ORDER APPROVING SUPPLEMENTAL FIRST AND FINAL ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "05/01/2001",
+     "n": 18,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2001-05-01",
+   "interested_persons": [
+    {
+     "name": "RUTH G. DIXON",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 3410,
+   "probate_age_days": 96,
+   "days_since_last_docket": 9343,
+   "foreign_proceeding": false,
+   "imported_at": "2026-11-29",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1931761315",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1931761315",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "MELVIN OWEN GROVER JR"
+  }
+ ]
+}
