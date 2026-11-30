@@ -1,0 +1,88 @@
+{
+ "account": "0501195603",
+ "estates": [
+  {
+   "estate_number": "21448",
+   "status": "ARCHIVED",
+   "type": "SE",
+   "date_opened": "09/15/2017",
+   "date_closed": "09/15/2017",
+   "decedent": "RICHARD J COZZENS SR",
+   "date_of_death": "4/30/2014",
+   "date_of_filing": "09/15/2017",
+   "will": "NO WILL",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "PATRICIA ANN COZZENS",
+     "address": "15384 HOLLY DR, SCOTLAND, MD 20687"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "09/15/2017",
+     "n": 1,
+     "code": "1103",
+     "desc": "SMALL ESTATE PETITION FOR ADMINISTRATION",
+     "pages": 2
+    },
+    {
+     "filed": "09/15/2017",
+     "n": 2,
+     "code": "1137",
+     "desc": "SCHEDULE B (SMALL ESTATE)",
+     "pages": 2
+    },
+    {
+     "filed": "09/15/2017",
+     "n": 3,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "09/15/2017",
+     "n": 4,
+     "code": "1108",
+     "desc": "ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "09/15/2017",
+     "n": 5,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "12/13/2023",
+     "n": 6,
+     "code": "1505",
+     "desc": "DOCUMENT DISPOSAL ACTION",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2023-12-13",
+   "interested_persons": [
+    {
+     "name": "PATRICIA ANN COZZENS",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 1234,
+   "probate_age_days": 0,
+   "days_since_last_docket": 1083,
+   "foreign_proceeding": false,
+   "imported_at": "2026-11-30",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1931890658",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1931890658",
+   "title_class": "UNKNOWN",
+   "title_class_label": "Estate status 'ARCHIVED'",
+   "decedent_searched": "RICHARD J COZZENS III"
+  }
+ ]
+}
