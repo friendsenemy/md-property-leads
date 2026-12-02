@@ -1,0 +1,284 @@
+{
+ "account": "0503060896",
+ "estates": [
+  {
+   "estate_number": "180839",
+   "status": "CLOSED",
+   "type": "SE",
+   "date_opened": "11/05/2014",
+   "date_closed": "10/31/2023",
+   "decedent": "DONNA M. BOWLING",
+   "date_of_death": "3/29/2014",
+   "date_of_filing": "11/05/2014",
+   "will": "NO WILL",
+   "aliases": "",
+   "attorney": "PETER ANGELOS LAW [100 NORTH CHARLES STREET, 21ST FLOOR, BALTIMORE, MD 21201]",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "KARMEL C. BOWLING",
+     "address": "8620 SANDY PLAINS ROAD, DUNDALK, MD 21222"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "11/05/2014",
+     "n": 1,
+     "code": "1103",
+     "desc": "SMALL ESTATE PETITION FOR ADMINISTRATION",
+     "pages": 5
+    },
+    {
+     "filed": "11/05/2014",
+     "n": 2,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "11/05/2014",
+     "n": 3,
+     "code": "1109",
+     "desc": "SMALL ESTATE NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS - DAILY RECORD",
+     "pages": 1
+    },
+    {
+     "filed": "11/05/2014",
+     "n": 4,
+     "code": "1108",
+     "desc": "ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "11/05/2014",
+     "n": 5,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "11/05/2014",
+     "n": 6,
+     "code": "1400",
+     "desc": "CONTRACT OF REPRESENTATION",
+     "pages": 2
+    },
+    {
+     "filed": "11/12/2014",
+     "n": 7,
+     "code": "1407",
+     "desc": "REGISTER OF WILLS CERTIFICATE OF SERVICE OF NOTICE OF APPOINTMENT (SMALL ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "11/17/2014",
+     "n": 8,
+     "code": "1402",
+     "desc": "CERTIFICATE OF PUBLICATION (SMALL ESTATE) - DAILY RECORD",
+     "pages": 1
+    },
+    {
+     "filed": "03/31/2016",
+     "n": 9,
+     "code": "1137",
+     "desc": "1ST SUPPLEMENTAL SCHEDULE B (SMALL ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "03/31/2016",
+     "n": 10,
+     "code": "1108",
+     "desc": "1ST SUPPLEMENTAL ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "09/22/2016",
+     "n": 11,
+     "code": "1137",
+     "desc": "2ND SUPPLEMENTAL SCHEDULE B (SMALL ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "09/22/2016",
+     "n": 12,
+     "code": "1108",
+     "desc": "2ND SUPPLEMENTAL ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "05/12/2017",
+     "n": 13,
+     "code": "1137",
+     "desc": "3RD SUPPLEMENTAL SCHEDULE B (SMALL ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "05/16/2017",
+     "n": 14,
+     "code": "1108",
+     "desc": "3RD SUPPLEMENTAL ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "10/04/2017",
+     "n": 15,
+     "code": "1137",
+     "desc": "4TH SUPPLEMENTAL SCHEDULE B (SMALL ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "10/12/2017",
+     "n": 16,
+     "code": "1108",
+     "desc": "4TH SUPPLEMENTAL ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "08/20/2018",
+     "n": 17,
+     "code": "1137",
+     "desc": "5TH SUPPLEMENTAL SCHEDULE B (SMALL ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "08/21/2018",
+     "n": 18,
+     "code": "1108",
+     "desc": "5TH SUPPLEMENTAL ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "04/29/2019",
+     "n": 19,
+     "code": "1137",
+     "desc": "6TH SUPPLEMENTAL SCHEDULE B (SMALL ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "05/14/2019",
+     "n": 20,
+     "code": "1108",
+     "desc": "6TH SUPPLEMENTAL ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "05/14/2019",
+     "n": 21,
+     "code": "1245",
+     "desc": "PETITION FOR ATTORNEY'S FEE DATED 04/29/2019",
+     "pages": 4
+    },
+    {
+     "filed": "05/14/2019",
+     "n": 22,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING ATTYS FEES",
+     "pages": 2
+    },
+    {
+     "filed": "08/26/2019",
+     "n": 23,
+     "code": "1137",
+     "desc": "7TH SUPPLEMENTAL SCHEDULE B (SMALL ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "08/29/2019",
+     "n": 24,
+     "code": "1108",
+     "desc": "7TH SUPPLEMENTAL ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "08/29/2019",
+     "n": 25,
+     "code": "1245",
+     "desc": "PETITION FOR ATTORNEY'S FEE DATED 08/26/2019",
+     "pages": 4
+    },
+    {
+     "filed": "08/29/2019",
+     "n": 26,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING ATTYS FEES DATED 08/26/2019",
+     "pages": 2
+    },
+    {
+     "filed": "05/19/2020",
+     "n": 27,
+     "code": "1137",
+     "desc": "8TH SUPPLEMENTAL SCHEDULE B (SMALL ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "05/22/2020",
+     "n": 28,
+     "code": "1108",
+     "desc": "8TH SUPPLEMENTAL ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "05/22/2020",
+     "n": 29,
+     "code": "1245",
+     "desc": "PETITION FOR ATTORNEY'S FEE DATED 05/19/2020",
+     "pages": 4
+    },
+    {
+     "filed": "05/22/2020",
+     "n": 30,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING ATTYS FEES",
+     "pages": 2
+    },
+    {
+     "filed": "10/27/2023",
+     "n": 31,
+     "code": "1137",
+     "desc": "NINTH SUPPLEMENTAL SCHEDULE B (SMALL ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "10/27/2023",
+     "n": 32,
+     "code": "1245",
+     "desc": "PETITION FOR THE ALLOWANCE OF COUNSEL FEE",
+     "pages": 4
+    },
+    {
+     "filed": "10/31/2023",
+     "n": 33,
+     "code": "1284",
+     "desc": "ORDER OF COURT GRANTING PAYMENT OF FEES",
+     "pages": 2
+    },
+    {
+     "filed": "10/31/2023",
+     "n": 34,
+     "code": "1108",
+     "desc": "ORDER APPOINTING PERSONAL REPRESENTATIVE OF THE NINTH SUPPLEMENTAL SCHEDULE B (SMALL ESTATE)",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2023-10-31",
+   "interested_persons": [
+    {
+     "name": "KARMEL C. BOWLING",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 221,
+   "probate_age_days": 3282,
+   "days_since_last_docket": 1128,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-02",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1933117330",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1933117330",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "DONNA M BOWLING"
+  }
+ ]
+}

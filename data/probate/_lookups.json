@@ -1976,6 +1976,15 @@
    "results": 10,
    "status": "CLOSED"
   },
+  "CATHERINE L JENNINGS|1981-11-30": {
+   "accounts": [
+    "0501014013"
+   ],
+   "checked": "2026-12-02",
+   "dod": "1981-11-30",
+   "results": 4,
+   "status": "NONE FOUND"
+  },
   "CATHERINE L PROCTOR|2004-02-15": {
    "accounts": [
     "0908038295"
@@ -2229,6 +2238,15 @@
    ],
    "results": 5,
    "status": "CLOSED"
+  },
+  "CHARLES E FREELAND|1988-10-17": {
+   "accounts": [
+    "0503005984"
+   ],
+   "checked": "2026-12-02",
+   "dod": "1988-10-17",
+   "results": 7,
+   "status": "NONE FOUND"
   },
   "CHARLES E SAMS|2002-05-20": {
    "accounts": [
@@ -2875,6 +2893,15 @@
    "results": 1,
    "status": "CLOSED"
   },
+  "CONSTANCE M GRADY|1982-07-30": {
+   "accounts": [
+    "0502122774"
+   ],
+   "checked": "2026-12-02",
+   "dod": "1982-07-30",
+   "results": 0,
+   "status": "NONE FOUND"
+  },
   "CORA ELIZABETH HUTCHINS|2002-05-27": {
    "accounts": [
     "0501013378"
@@ -2904,6 +2931,15 @@
    ],
    "checked": "2026-11-07",
    "dod": "1988-09-04",
+   "results": 0,
+   "status": "NONE FOUND"
+  },
+  "CRAIG A ROBINSON|1993-07-22": {
+   "accounts": [
+    "0503024628"
+   ],
+   "checked": "2026-12-02",
+   "dod": "1993-07-22",
    "results": 0,
    "status": "NONE FOUND"
   },
@@ -3098,6 +3134,15 @@
    "checked": "2026-10-19",
    "dod": "2003-12-10",
    "results": 8,
+   "status": "NONE FOUND"
+  },
+  "DAVID A RICE|1998-03-13": {
+   "accounts": [
+    "0502025612"
+   ],
+   "checked": "2026-12-02",
+   "dod": "1998-03-13",
+   "results": 18,
    "status": "NONE FOUND"
   },
   "DAVID A SAUNDERS|2013-01-03": {
@@ -3408,6 +3453,15 @@
    "checked": "2026-11-22",
    "dod": "2012-10-26",
    "results": 0,
+   "status": "NONE FOUND"
+  },
+  "DEBRA ANN BROWN|2010-07-18": {
+   "accounts": [
+    "0501068164"
+   ],
+   "checked": "2026-12-02",
+   "dod": "2010-07-18",
+   "results": 5,
    "status": "NONE FOUND"
   },
   "DEBRA L JONES|2013-10-18": {
@@ -3808,6 +3862,30 @@
    "results": 6,
    "status": "NONE FOUND"
   },
+  "DONNA M BOWLING|2014-03-29": {
+   "accounts": [
+    "0503060896"
+   ],
+   "checked": "2026-12-02",
+   "county": "Baltimore",
+   "dod": "2014-03-29",
+   "estate_number": "180839",
+   "record_ids": [
+    "1933117330"
+   ],
+   "results": 1,
+   "status": "CLOSED"
+  },
+  "DONNA M THOMAS|2003-01-29": {
+   "accounts": [
+    "0502070219",
+    "1128575394"
+   ],
+   "checked": "2026-12-02",
+   "dod": "2003-01-29",
+   "results": 1,
+   "status": "NONE FOUND"
+  },
   "DORIS A BALL|2011-07-09": {
    "accounts": [
     "0906003192"
@@ -4066,6 +4144,20 @@
    "dod": "1991-04-01",
    "results": 0,
    "status": "NONE FOUND"
+  },
+  "EDITH L SULLIVAN|2012-02-27": {
+   "accounts": [
+    "0503116913"
+   ],
+   "checked": "2026-12-02",
+   "county": "Washington",
+   "dod": "2012-02-27",
+   "estate_number": "67592",
+   "record_ids": [
+    "1934007888"
+   ],
+   "results": 3,
+   "status": "CLOSED"
   },
   "EDNA MARBURY|2007-01-27": {
    "accounts": [
@@ -4406,6 +4498,15 @@
    "results": 2,
    "status": "NONE FOUND"
   },
+  "ELIZABETH P BECKHAM|2008-10-23": {
+   "accounts": [
+    "0503090132"
+   ],
+   "checked": "2026-12-02",
+   "dod": "2008-10-23",
+   "results": 0,
+   "status": "NONE FOUND"
+  },
   "ELIZABETH W WILLS|2013-01-10": {
    "accounts": [
     "0901058711"
@@ -4578,6 +4679,20 @@
    "estate_number": "13434",
    "record_ids": [
     "1921780368"
+   ],
+   "results": 1,
+   "status": "CLOSED"
+  },
+  "ERNEST R MAYHEW JR|1990-01-26": {
+   "accounts": [
+    "0501162357"
+   ],
+   "checked": "2026-12-02",
+   "county": "Prince George's",
+   "dod": "1990-01-26",
+   "estate_number": "UW-04064",
+   "record_ids": [
+    "1933876855"
    ],
    "results": 1,
    "status": "CLOSED"
@@ -4973,6 +5088,15 @@
    "results": 4,
    "status": "CLOSED"
   },
+  "FRANK J GRASSO|1997-06-22": {
+   "accounts": [
+    "0503002829"
+   ],
+   "checked": "2026-12-02",
+   "dod": "1997-06-22",
+   "results": 1,
+   "status": "NONE FOUND"
+  },
   "FRANK J VALENTA|2003-09-05": {
    "accounts": [
     "0906060161"
@@ -5083,6 +5207,20 @@
    "results": 3,
    "status": "CLOSED"
   },
+  "FREDERICK W HOOTS|1994-01-07": {
+   "accounts": [
+    "0502099330"
+   ],
+   "checked": "2026-12-02",
+   "county": "Prince George's",
+   "dod": "1994-01-07",
+   "estate_number": "RE-41247",
+   "record_ids": [
+    "1933725126"
+   ],
+   "results": 1,
+   "status": "CLOSED"
+  },
   "FREDERIKA E DALE|2014-03-13": {
    "accounts": [
     "0502102285"
@@ -5114,6 +5252,20 @@
    "dod": "2009-08-19",
    "results": 0,
    "status": "NONE FOUND"
+  },
+  "GAITHER W PARKER JR|2001-11-07": {
+   "accounts": [
+    "0501019651"
+   ],
+   "checked": "2026-12-02",
+   "county": "Calvert",
+   "dod": "2001-11-07",
+   "estate_number": "8246",
+   "record_ids": [
+    "1933228554"
+   ],
+   "results": 1,
+   "status": "CLOSED"
   },
   "GARY D KING|2007-05-08": {
    "accounts": [
@@ -5185,6 +5337,15 @@
    "results": 2,
    "status": "NONE FOUND"
   },
+  "GENE A KING|2010-10-14": {
+   "accounts": [
+    "0501198831"
+   ],
+   "checked": "2026-12-02",
+   "dod": "2010-10-14",
+   "results": 7,
+   "status": "NONE FOUND"
+  },
   "GENEVIEVE A LANE|2008-03-01": {
    "accounts": [
     "0502111241"
@@ -5207,6 +5368,20 @@
    "dod": "1981-09-27",
    "results": 11,
    "status": "NONE FOUND"
+  },
+  "GEORGE E GILBERT|2006-09-28": {
+   "accounts": [
+    "0501045008"
+   ],
+   "checked": "2026-12-02",
+   "county": "Frederick",
+   "dod": "2006-09-28",
+   "estate_number": "30742",
+   "record_ids": [
+    "1933380759"
+   ],
+   "results": 14,
+   "status": "CLOSED"
   },
   "GEORGE E SPOONER JR|2008-11-23": {
    "accounts": [
@@ -5325,6 +5500,15 @@
    "checked": "2026-11-12",
    "dod": "2008-07-08",
    "results": 8,
+   "status": "NONE FOUND"
+  },
+  "GEORGE R NUTTER|1997-03-18": {
+   "accounts": [
+    "0501019074"
+   ],
+   "checked": "2026-12-02",
+   "dod": "1997-03-18",
+   "results": 1,
    "status": "NONE FOUND"
   },
   "GEORGE R SAVOY III|2000-09-13": {
@@ -5485,6 +5669,20 @@
    "dod": "1994-05-09",
    "results": 0,
    "status": "NONE FOUND"
+  },
+  "GERALDINE VYON GRAY|2011-05-12": {
+   "accounts": [
+    "0503000745"
+   ],
+   "checked": "2026-12-02",
+   "county": "Baltimore City",
+   "dod": "2011-05-12",
+   "estate_number": "104817",
+   "record_ids": [
+    "1934160058"
+   ],
+   "results": 5,
+   "status": "CLOSED"
   },
   "GERARD F RIPPLE|2006-12-26": {
    "accounts": [
@@ -5656,6 +5854,20 @@
    "dod": "1997-11-27",
    "results": 4,
    "status": "NONE FOUND"
+  },
+  "GLORIA J LEE|2014-01-05": {
+   "accounts": [
+    "0502040239"
+   ],
+   "checked": "2026-12-02",
+   "county": "Caroline",
+   "dod": "2014-01-05",
+   "estate_number": "8959",
+   "record_ids": [
+    "1933240755"
+   ],
+   "results": 7,
+   "status": "CLOSED"
   },
   "GLORIA J WHITE|2007-04-25": {
    "accounts": [
@@ -6308,6 +6520,20 @@
    "results": 1,
    "status": "NONE FOUND"
   },
+  "JACK A MOORE|2003-03-18": {
+   "accounts": [
+    "0502097168"
+   ],
+   "checked": "2026-12-02",
+   "county": "Calvert",
+   "dod": "2003-03-18",
+   "estate_number": "8074",
+   "record_ids": [
+    "1933217281"
+   ],
+   "results": 7,
+   "status": "CLOSED"
+  },
   "JACKSON D MARKS|2008-06-21": {
    "accounts": [
     "0910009758",
@@ -6528,6 +6754,20 @@
    "dod": "2012-09-27",
    "results": 3,
    "status": "NONE FOUND"
+  },
+  "JAMES E GODBOLD JR|1995-07-09": {
+   "accounts": [
+    "0503098656"
+   ],
+   "checked": "2026-12-02",
+   "county": "Calvert",
+   "dod": "1995-07-09",
+   "estate_number": "5709",
+   "record_ids": [
+    "1933224089"
+   ],
+   "results": 1,
+   "status": "CLOSED"
   },
   "JAMES E KENNEY|2000-11-01": {
    "accounts": [
@@ -6753,6 +6993,15 @@
    "results": 16,
    "status": "NONE FOUND"
   },
+  "JAMES MERRILL FROST|1993-03-01": {
+   "accounts": [
+    "0503115372"
+   ],
+   "checked": "2026-12-02",
+   "dod": "1993-03-01",
+   "results": 0,
+   "status": "NONE FOUND"
+  },
   "JAMES N GUNNELL|1995-10-18": {
    "accounts": [
     "0502046202"
@@ -6780,6 +7029,15 @@
    ],
    "results": 2,
    "status": "CLOSED"
+  },
+  "JAMES O MOTHERSHEAD JR|1990-05-06": {
+   "accounts": [
+    "0502099969"
+   ],
+   "checked": "2026-12-02",
+   "dod": "1990-05-06",
+   "results": 1,
+   "status": "NONE FOUND"
   },
   "JAMES R BENDER|1988-05-08": {
    "accounts": [
@@ -6816,6 +7074,20 @@
     "1928878034"
    ],
    "results": 7,
+   "status": "CLOSED"
+  },
+  "JAMES R HARDESTY JR|2011-07-30": {
+   "accounts": [
+    "0503007618"
+   ],
+   "checked": "2026-12-02",
+   "county": "Calvert",
+   "dod": "2011-07-30",
+   "estate_number": "11455",
+   "record_ids": [
+    "1933235175"
+   ],
+   "results": 9,
    "status": "CLOSED"
   },
   "JAMES R MCCANN|1978-01-06": {
@@ -6957,6 +7229,20 @@
    "results": 2,
    "status": "NONE FOUND"
   },
+  "JANET M DUTY|2013-06-30": {
+   "accounts": [
+    "0503095673"
+   ],
+   "checked": "2026-12-02",
+   "county": "Calvert",
+   "dod": "2013-06-30",
+   "estate_number": "12300",
+   "record_ids": [
+    "1933230000"
+   ],
+   "results": 1,
+   "status": "CLOSED"
+  },
   "JANICE A JONES|2011-05-07": {
    "accounts": [
     "0908003459"
@@ -7071,6 +7357,15 @@
    ],
    "results": 5,
    "status": "CLOSED"
+  },
+  "JEAN M HAYDEN|2003-09-27": {
+   "accounts": [
+    "0502093014"
+   ],
+   "checked": "2026-12-02",
+   "dod": "2003-09-27",
+   "results": 0,
+   "status": "NONE FOUND"
   },
   "JEAN P HAHN|2003-09-01": {
    "accounts": [
@@ -7378,6 +7673,20 @@
    "results": 5,
    "status": "NONE FOUND"
   },
+  "JOAN E REED|2014-02-26": {
+   "accounts": [
+    "0502095106"
+   ],
+   "checked": "2026-12-02",
+   "county": "Anne Arundel",
+   "dod": "2014-02-26",
+   "estate_number": "83888",
+   "record_ids": [
+    "1932959661"
+   ],
+   "results": 7,
+   "status": "CLOSED"
+  },
   "JOAN E SCHLEUTERMANN|2010-03-13": {
    "accounts": [
     "0501052292"
@@ -7400,6 +7709,20 @@
    "dod": "2002-06-30",
    "results": 2,
    "status": "NONE FOUND"
+  },
+  "JOAN L CARR|2007-05-17": {
+   "accounts": [
+    "0503095827"
+   ],
+   "checked": "2026-12-02",
+   "county": "Prince George's",
+   "dod": "2007-05-17",
+   "estate_number": "77083",
+   "record_ids": [
+    "1933744423"
+   ],
+   "results": 11,
+   "status": "CLOSED"
   },
   "JOAN M BURROUGHS|2005-04-26": {
    "accounts": [
@@ -7515,6 +7838,15 @@
    ],
    "results": 5,
    "status": "CLOSED"
+  },
+  "JOE N ROBERTSON|2000-03-07": {
+   "accounts": [
+    "0503083195"
+   ],
+   "checked": "2026-12-02",
+   "dod": "2000-03-07",
+   "results": 2,
+   "status": "NONE FOUND"
   },
   "JOEL E BROWN|2009-04-18": {
    "accounts": [
@@ -7708,6 +8040,20 @@
    "estate_number": "16696",
    "record_ids": [
     "1917438667"
+   ],
+   "results": 2,
+   "status": "CLOSED"
+  },
+  "JOHN E BRADBURN|2010-12-21": {
+   "accounts": [
+    "0502010135"
+   ],
+   "checked": "2026-12-02",
+   "county": "Allegany",
+   "dod": "2010-12-21",
+   "estate_number": "31806",
+   "record_ids": [
+    "1932925768"
    ],
    "results": 2,
    "status": "CLOSED"
@@ -16519,5 +16865,5 @@
    "status": "NONE FOUND"
   }
  },
- "updated": "2026-11-30"
+ "updated": "2026-12-02"
 }
