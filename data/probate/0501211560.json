@@ -1,0 +1,277 @@
+{
+ "account": "0501211560",
+ "estates": [
+  {
+   "estate_number": "93912",
+   "status": "CLOSED",
+   "type": "MA",
+   "date_opened": "06/27/2013",
+   "date_closed": "09/16/2014",
+   "decedent": "LAURA MARIE ELLIOTT",
+   "date_of_death": "5/6/2013",
+   "date_of_filing": "06/26/2013",
+   "will": "NO WILL",
+   "aliases": "",
+   "attorney": "JANE FRANKEL SIMS [500 YORK ROAD, TOWSON, MD 21204]",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "RACHEL MARIE ELLIOTT",
+     "address": "10303 BALD HILL RD, MITCHELLVILLE, MD 20721"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "06/26/2013",
+     "n": 1,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE",
+     "pages": 3
+    },
+    {
+     "filed": "06/26/2013",
+     "n": 2,
+     "code": "1118",
+     "desc": "CONSENT TO APPOINTMENT OF PERSONAL REPRESENTATIVE",
+     "pages": 1
+    },
+    {
+     "filed": "06/26/2013",
+     "n": 3,
+     "code": "1142",
+     "desc": "CONSENT TO ELECTION FOR MODIFIED ADMINISTRATION",
+     "pages": 1
+    },
+    {
+     "filed": "06/26/2013",
+     "n": 4,
+     "code": "1141",
+     "desc": "ELECTION OF PERSONAL REPRESENTATIVE FOR MODIFIED ADMINISTRATION",
+     "pages": 1
+    },
+    {
+     "filed": "06/26/2013",
+     "n": 5,
+     "code": "1121",
+     "desc": "PERSONAL REPRESENTATIVE'S ACCEPTANCE AND CONSENT",
+     "pages": 1
+    },
+    {
+     "filed": "06/26/2013",
+     "n": 6,
+     "code": "1117",
+     "desc": "WAIVER OF BOND",
+     "pages": 1
+    },
+    {
+     "filed": "06/26/2013",
+     "n": 7,
+     "code": "1116",
+     "desc": "NOMINAL BOND OF PERSONAL REPRESENTATIVE",
+     "pages": 2
+    },
+    {
+     "filed": "06/26/2013",
+     "n": 8,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "06/26/2013",
+     "n": 9,
+     "code": "1114",
+     "desc": "NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS",
+     "pages": 1
+    },
+    {
+     "filed": "06/26/2013",
+     "n": 10,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "06/26/2013",
+     "n": 11,
+     "code": "1331",
+     "desc": "CORRESPONDENCE RECEIVED",
+     "pages": 1
+    },
+    {
+     "filed": "06/27/2013",
+     "n": 12,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER",
+     "pages": 1
+    },
+    {
+     "filed": "06/27/2013",
+     "n": 13,
+     "code": "1278",
+     "desc": "SCHEDULE OF MANDATORY FILING DEADLINES",
+     "pages": 1
+    },
+    {
+     "filed": "08/26/2013",
+     "n": 14,
+     "code": "1138",
+     "desc": "CONSENT TO COMPENSATION FOR PERSONAL REPRESENTATIVE AND/OR ATTORNEY",
+     "pages": 2
+    },
+    {
+     "filed": "09/18/2013",
+     "n": 15,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "09/19/2013",
+     "n": 16,
+     "code": "1380",
+     "desc": "ROW CERTIFICATE OF SERVICE OF NOTICE OF APPOINTMENT (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "03/28/2014",
+     "n": 17,
+     "code": "1302",
+     "desc": "REMINDER NOTICE ISSUED",
+     "pages": 1
+    },
+    {
+     "filed": "04/28/2014",
+     "n": 18,
+     "code": "1146",
+     "desc": "CONSENT TO EXTEND TIME TO FILE FINAL REPORT - (2)",
+     "pages": 3
+    },
+    {
+     "filed": "04/30/2014",
+     "n": 19,
+     "code": "1230",
+     "desc": "REGISTER OF WILLS APPROVAL OF EXTENSION OF TIME TO 7/26/14 FOR FILING FINAL REPORT",
+     "pages": 1
+    },
+    {
+     "filed": "07/14/2014",
+     "n": 20,
+     "code": "1130",
+     "desc": "PETITION FOR FUNERAL EXPENSES",
+     "pages": 1
+    },
+    {
+     "filed": "07/14/2014",
+     "n": 21,
+     "code": "1245",
+     "desc": "PETITION FOR ALLOWANCE OF ATTORNEY'S FEE",
+     "pages": 48
+    },
+    {
+     "filed": "07/14/2014",
+     "n": 22,
+     "code": "1328",
+     "desc": "DOCUMENTATION FOR ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "07/28/2014",
+     "n": 23,
+     "code": "1143",
+     "desc": "FINAL REPORT UNDER MODIFIED ADMINISTRATION",
+     "pages": 6
+    },
+    {
+     "filed": "07/28/2014",
+     "n": 24,
+     "code": "1338",
+     "desc": "DOCUMENTATION FOR MODIFIED ADMINISTRATION",
+     "pages": 25
+    },
+    {
+     "filed": "07/30/2014",
+     "n": 25,
+     "code": "1307",
+     "desc": "REGISTER OF WILLS' MEMORANDUM",
+     "pages": 1
+    },
+    {
+     "filed": "07/30/2014",
+     "n": 26,
+     "code": "1284",
+     "desc": "ORDER OF COURT GRANTING FUNERAL EXPENSES",
+     "pages": 1
+    },
+    {
+     "filed": "07/30/2014",
+     "n": 27,
+     "code": "1284",
+     "desc": "ORDER OF COURT GRANTING ATTY FEES",
+     "pages": 1
+    },
+    {
+     "filed": "07/16/2014",
+     "n": 28,
+     "code": "1307",
+     "desc": "REGISTER OF WILLS' MEMORANDUM",
+     "pages": 1
+    },
+    {
+     "filed": "08/01/2014",
+     "n": 29,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 3
+    },
+    {
+     "filed": "08/13/2014",
+     "n": 30,
+     "code": "1280",
+     "desc": "REGISTER OF WILLS NOTICE TO AMEND, COMPLETE OR CORRECT FINAL REPORT",
+     "pages": 7
+    },
+    {
+     "filed": "09/10/2014",
+     "n": 31,
+     "code": "1143",
+     "desc": "AMENDED FINAL REPORT UNDER MODIFIED ADMINISTRATION",
+     "pages": 6
+    },
+    {
+     "filed": "09/10/2014",
+     "n": 32,
+     "code": "1338",
+     "desc": "DOCUMENTATION FOR MODIFIED ADMINISTRATION",
+     "pages": 25
+    },
+    {
+     "filed": "09/16/2014",
+     "n": 33,
+     "code": "1436",
+     "desc": "REGISTER'S NOTICE OF CLOSING OF MODIFIED ADMINISTRATION",
+     "pages": 2
+    }
+   ],
+   "last_docket_activity": "2014-09-16",
+   "interested_persons": [
+    {
+     "name": "RACHEL MARIE ELLIOTT",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 52,
+   "probate_age_days": 446,
+   "days_since_last_docket": 4461,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-03",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1934458496",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1934458496",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "LAURA M ELLIOTT"
+  }
+ ]
+}

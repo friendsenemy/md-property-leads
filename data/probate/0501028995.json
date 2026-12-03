@@ -1,0 +1,102 @@
+{
+ "account": "0501028995",
+ "estates": [
+  {
+   "estate_number": "W79455",
+   "status": "CLOSED",
+   "type": "SE",
+   "date_opened": "03/28/2014",
+   "date_closed": "03/28/2014",
+   "decedent": "MARJORIE  BARRETT",
+   "date_of_death": "1/13/2014",
+   "date_of_filing": "03/28/2014",
+   "will": "UNPROBATED",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "JENNIFER E BARRETT",
+     "address": "1646 ANN LYNNS DR., WOODBINE, MD 21797"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "03/28/2014",
+     "n": 1,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED MARCH 31,",
+     "pages": 2004
+    },
+    {
+     "filed": "03/28/2014",
+     "n": 2,
+     "code": "1103",
+     "desc": "SMALL ESTATE PETITION FOR ADMINISTRATION",
+     "pages": 3
+    },
+    {
+     "filed": "03/28/2014",
+     "n": 3,
+     "code": "1329",
+     "desc": "DOCUMENTATION FOR  SMALL ESTATE",
+     "pages": 7
+    },
+    {
+     "filed": "03/28/2014",
+     "n": 4,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS (4  )",
+     "pages": 2
+    },
+    {
+     "filed": "03/28/2014",
+     "n": 5,
+     "code": "1108",
+     "desc": "ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "03/28/2014",
+     "n": 6,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "04/22/2014",
+     "n": 7,
+     "code": "1356",
+     "desc": "NON-PROBATE INHERITANCE TAX ADVICE: NO INHERITANCE TAX DUE",
+     "pages": 1
+    },
+    {
+     "filed": "08/05/2014",
+     "n": 8,
+     "code": "1128",
+     "desc": "CLAIM AGAINST DECEDENT'S ESTATE - ORIGINALLY FILED ON 08/05/2014 BY DHMH FOR $106,820.05",
+     "pages": 2
+    }
+   ],
+   "last_docket_activity": "2014-08-05",
+   "interested_persons": [
+    {
+     "name": "JENNIFER E BARRETT",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 74,
+   "probate_age_days": 0,
+   "days_since_last_docket": 4503,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-03",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1934274471",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1934274471",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "MARJORIE B BARRETT"
+  }
+ ]
+}

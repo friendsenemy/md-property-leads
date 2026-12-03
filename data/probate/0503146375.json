@@ -1,0 +1,277 @@
+{
+ "account": "0503146375",
+ "estates": [
+  {
+   "estate_number": "65838",
+   "status": "CLOSED",
+   "type": "RE",
+   "date_opened": "08/15/2003",
+   "date_closed": "05/03/2005",
+   "decedent": "MICHAEL J DINORA SR",
+   "date_of_death": "7/12/2003",
+   "date_of_filing": "08/15/2003",
+   "will": "NO WILL",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "JOANN  STEELE",
+     "address": "30135  THREE NOTCH ROAD, MECHANICSVILLE, MD 20659"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "08/15/2003",
+     "n": 1,
+     "code": "1103",
+     "desc": "SMALL ESTATE PETITION FOR ADMINISTRATION",
+     "pages": 4
+    },
+    {
+     "filed": "08/15/2003",
+     "n": 2,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "08/15/2003",
+     "n": 3,
+     "code": "1108",
+     "desc": "ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "08/15/2003",
+     "n": 4,
+     "code": "1332",
+     "desc": "GENERAL CORRESPONDENCE OF ROW",
+     "pages": 1
+    },
+    {
+     "filed": "10/23/2003",
+     "n": 5,
+     "code": "1128",
+     "desc": "CLAIM AGAINST DECEDENT'S ESTATE",
+     "pages": 3
+    },
+    {
+     "filed": "11/17/2003",
+     "n": 6,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "12/22/2003",
+     "n": 7,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE",
+     "pages": 4
+    },
+    {
+     "filed": "12/22/2003",
+     "n": 8,
+     "code": "1274",
+     "desc": "REGISTER OF WILLS MEMORANDUM- INCOMPLETE FILING",
+     "pages": 1
+    },
+    {
+     "filed": "12/22/2003",
+     "n": 9,
+     "code": "1117",
+     "desc": "WAIVER OF BOND",
+     "pages": 1
+    },
+    {
+     "filed": "12/23/2003",
+     "n": 10,
+     "code": "1116",
+     "desc": "NOMINAL BOND OF PERSONAL REPRESENTATIVE",
+     "pages": 3
+    },
+    {
+     "filed": "12/23/2003",
+     "n": 11,
+     "code": "1114",
+     "desc": "NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS",
+     "pages": 1
+    },
+    {
+     "filed": "12/23/2003",
+     "n": 12,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER",
+     "pages": 1
+    },
+    {
+     "filed": "12/23/2003",
+     "n": 13,
+     "code": "1278",
+     "desc": "SCHEDULE OF MANDATORY FILING DEADLINES",
+     "pages": 1
+    },
+    {
+     "filed": "02/23/2004",
+     "n": 14,
+     "code": "1302",
+     "desc": "REMINDER NOTICE ISSUED",
+     "pages": 1
+    },
+    {
+     "filed": "02/25/2004",
+     "n": 15,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "02/27/2004",
+     "n": 16,
+     "code": "1380",
+     "desc": "ROW CERTIFICATE OF SERVICE OF NOTICE OF APPOINTMENT (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "03/31/2004",
+     "n": 17,
+     "code": "1302",
+     "desc": "REMINDER NOTICE ISSUED",
+     "pages": 1
+    },
+    {
+     "filed": "04/27/2004",
+     "n": 18,
+     "code": "1122",
+     "desc": "INVENTORY",
+     "pages": 2
+    },
+    {
+     "filed": "04/28/2004",
+     "n": 19,
+     "code": "1280",
+     "desc": "REGISTER OF WILLS NOTICE TO AMEND, COMPLETE OR CORRECT INVENTORY",
+     "pages": 1
+    },
+    {
+     "filed": "08/18/2004",
+     "n": 20,
+     "code": "1302",
+     "desc": "REMINDER NOTICE ISSUED",
+     "pages": 1
+    },
+    {
+     "filed": "09/17/2004",
+     "n": 21,
+     "code": "1382",
+     "desc": "INVENTORY AMENDED",
+     "pages": 4
+    },
+    {
+     "filed": "09/17/2004",
+     "n": 22,
+     "code": "1383",
+     "desc": "FIRST ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "09/17/2004",
+     "n": 23,
+     "code": "1245",
+     "desc": "PETITION FOR ATTORNEY'S FEE",
+     "pages": 4
+    },
+    {
+     "filed": "09/17/2004",
+     "n": 24,
+     "code": "1254",
+     "desc": "LINE TO WITHDRAW APPEARANCE",
+     "pages": 2
+    },
+    {
+     "filed": "09/21/2004",
+     "n": 25,
+     "code": "1389",
+     "desc": "REGISTER OF WILLS AUDIT REQUEST",
+     "pages": 1
+    },
+    {
+     "filed": "10/13/2004",
+     "n": 26,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING 1ST ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "10/13/2004",
+     "n": 27,
+     "code": "1284",
+     "desc": "ORDER OF COURT GRANTING COUNSEL FEES",
+     "pages": 1
+    },
+    {
+     "filed": "10/15/2004",
+     "n": 28,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 4
+    },
+    {
+     "filed": "03/14/2005",
+     "n": 29,
+     "code": "1302",
+     "desc": "REMINDER NOTICE ISSUED",
+     "pages": 1
+    },
+    {
+     "filed": "04/19/2005",
+     "n": 30,
+     "code": "1261",
+     "desc": "ORDER TO SHOW CAUSE  PERSONAL REPRESENTATIVE FOR ACCOUNT   HEARING SCHEDULED FOR 06/10/2005",
+     "pages": 1
+    },
+    {
+     "filed": "04/29/2005",
+     "n": 31,
+     "code": "1385",
+     "desc": "SECOND AND FINAL ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "04/29/2005",
+     "n": 32,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING 2ND AND  FINAL ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "05/03/2005",
+     "n": 33,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 3
+    }
+   ],
+   "last_docket_activity": "2005-05-03",
+   "interested_persons": [
+    {
+     "name": "JOANN STEELE",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 34,
+   "probate_age_days": 627,
+   "days_since_last_docket": 7884,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-03",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1934450826",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1934450826",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "MICHAEL J DINORA JR"
+  }
+ ]
+}
