@@ -1,0 +1,42 @@
+{
+ "account": "0503083578",
+ "estates": [
+  {
+   "estate_number": "SE874",
+   "status": "CLOSED",
+   "type": "SE",
+   "date_opened": "",
+   "date_closed": "",
+   "decedent": "ROBERT  CLEAVER",
+   "date_of_death": "4/7/1983",
+   "date_of_filing": "05/02/1983",
+   "will": "NO WILL",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [],
+   "docket": [
+    {
+     "filed": "05/02/1983",
+     "n": 1,
+     "code": "1254",
+     "desc": "ALL PREVIOUSLY FILED PAPERS ARE LOCATED IN FOLDER",
+     "pages": 0
+    }
+   ],
+   "last_docket_activity": "1983-05-02",
+   "interested_persons": [],
+   "death_to_probate_days": 25,
+   "probate_age_days": 15922,
+   "days_since_last_docket": 15922,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-04",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1935750483",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1935750483",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "ROBERT J CLEAVER"
+  }
+ ]
+}

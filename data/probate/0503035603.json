@@ -1,0 +1,42 @@
+{
+ "account": "0503035603",
+ "estates": [
+  {
+   "estate_number": "6226",
+   "status": "CLOSED",
+   "type": "RE",
+   "date_opened": "08/22/1997",
+   "date_closed": "04/14/1998",
+   "decedent": "WILLIAM ADRIAN TATE",
+   "date_of_death": "6/20/1997",
+   "date_of_filing": "08/22/1997",
+   "will": "PROBATED",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [],
+   "docket": [
+    {
+     "filed": "08/22/1997",
+     "n": 1,
+     "code": "1244",
+     "desc": "MISCELLANEOUS MATTERS (PERMANENT RETENTION ITEMS ONLY)",
+     "pages": 28
+    }
+   ],
+   "last_docket_activity": "1997-08-22",
+   "interested_persons": [],
+   "death_to_probate_days": 63,
+   "probate_age_days": 235,
+   "days_since_last_docket": 10696,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-04",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1934697279",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1934697279",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "WILLIAM A TATE"
+  }
+ ]
+}

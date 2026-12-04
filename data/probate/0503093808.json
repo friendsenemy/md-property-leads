@@ -1,0 +1,81 @@
+{
+ "account": "0503093808",
+ "estates": [
+  {
+   "estate_number": "11442",
+   "status": "CLOSED",
+   "type": "SE",
+   "date_opened": "08/15/2011",
+   "date_closed": "03/06/2012",
+   "decedent": "ROBERT CHARLES WILLHIDE",
+   "date_of_death": "7/31/2011",
+   "date_of_filing": "08/15/2011",
+   "will": "NO WILL",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "MARCIA S WILLHIDE",
+     "address": "1711 SOUTH PLANTATION DR, DUNKIRK, MD 20754"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "08/15/2011",
+     "n": 1,
+     "code": "1103",
+     "desc": "SMALL ESTATE PETITION FOR ADMINISTRATION",
+     "pages": 4
+    },
+    {
+     "filed": "08/15/2011",
+     "n": 2,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "08/15/2011",
+     "n": 3,
+     "code": "1108",
+     "desc": "ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "08/15/2011",
+     "n": 4,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "03/06/2012",
+     "n": 5,
+     "code": "1137",
+     "desc": "SCHEDULE B (SMALL ESTATE) - AMENDED",
+     "pages": 4
+    }
+   ],
+   "last_docket_activity": "2012-03-06",
+   "interested_persons": [
+    {
+     "name": "MARCIA S WILLHIDE",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 15,
+   "probate_age_days": 204,
+   "days_since_last_docket": 5386,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-04",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1934698331",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1934698331",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "ROBERT C WILLHIDE"
+  }
+ ]
+}
