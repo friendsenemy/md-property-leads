@@ -1,0 +1,382 @@
+{
+ "account": "0501194143",
+ "estates": [
+  {
+   "estate_number": "1996-2214",
+   "status": "CLOSED",
+   "type": "RE",
+   "date_opened": "09/18/1996",
+   "date_closed": "03/03/1998",
+   "decedent": "MARY  BOSWELL",
+   "date_of_death": "7/27/1996",
+   "date_of_filing": "09/18/1996",
+   "will": "NO WILL",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "LINDA LEE BURTON",
+     "address": "5 GRIFFITH COURT, GAITHERSBURG, MD 20882"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "09/13/1996",
+     "n": 1,
+     "code": "1118",
+     "desc": "CONSENT TO APPOINTMENT OF PERSONAL REPRESENTATIVE BY THOMAS A. BOSWELL",
+     "pages": 0
+    },
+    {
+     "filed": "09/13/1996",
+     "n": 2,
+     "code": "1118",
+     "desc": "CONSENT TO APPOINTMENT OF PERSONAL REPRESENTATIVE BY JAMES E. BOSWELL",
+     "pages": 0
+    },
+    {
+     "filed": "09/13/1996",
+     "n": 3,
+     "code": "1118",
+     "desc": "CONSENT TO APPOINTMENT OF PERSONAL REPRESENTATIVE BY ROBERT C. BOSWELL",
+     "pages": 0
+    },
+    {
+     "filed": "09/13/1996",
+     "n": 4,
+     "code": "1117",
+     "desc": "WAIVER OF BOND BY THOMAS A. BOSWELL",
+     "pages": 0
+    },
+    {
+     "filed": "09/13/1996",
+     "n": 5,
+     "code": "1117",
+     "desc": "WAIVER OF BOND BY JAMES E. BOSWELL",
+     "pages": 0
+    },
+    {
+     "filed": "09/13/1996",
+     "n": 6,
+     "code": "1117",
+     "desc": "WAIVER OF BOND BY ROBERT C. BOSWELL",
+     "pages": 0
+    },
+    {
+     "filed": "09/13/1996",
+     "n": 7,
+     "code": "1114",
+     "desc": "NOTICE OF APPOINTMENT - NOTICE TO CREDITORS - NOTICE TO UNKNOWN HEIRS",
+     "pages": 0
+    },
+    {
+     "filed": "09/18/1996",
+     "n": 8,
+     "code": "1274",
+     "desc": "NEW PROCEEDINGS DIVISION MEMORANDUM - INCOMPLETE FILING NO PERSONAL REPRESENTATIVE APPOINTED.",
+     "pages": 0
+    },
+    {
+     "filed": "09/30/1996",
+     "n": 9,
+     "code": "1112",
+     "desc": "PETITION FOR PROBATE",
+     "pages": 0
+    },
+    {
+     "filed": "09/30/1996",
+     "n": 10,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS [4]",
+     "pages": 0
+    },
+    {
+     "filed": "09/30/1996",
+     "n": 11,
+     "code": "1116",
+     "desc": "NOMINAL BOND OF PERSONAL REPRESENTATIVE - AETNA $4,000.00 EVA: Personal $7,000.00; Real $40,000.00",
+     "pages": 0
+    },
+    {
+     "filed": "09/30/1996",
+     "n": 12,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER (LETTERS OF ADMINISTRATION ISSUED 6)",
+     "pages": 0
+    },
+    {
+     "filed": "09/30/1996",
+     "n": 13,
+     "code": "1278",
+     "desc": "ACKNOWLEDGEMENT OF RECEIPT OR DELIVERY OF FORMS AND INSTRUCTIONS",
+     "pages": 0
+    },
+    {
+     "filed": "11/04/1996",
+     "n": 14,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION -JOURNAL",
+     "pages": 0
+    },
+    {
+     "filed": "01/09/1997",
+     "n": 15,
+     "code": "1380",
+     "desc": "CERTIFICATE OF SERVICE OF REG. OF WILLS (NOTICE OF APPOINTMENT MAILED) [COPIED BY R.O.W.]",
+     "pages": 0
+    },
+    {
+     "filed": "01/14/1997",
+     "n": 16,
+     "code": "1277",
+     "desc": "NOTICE OF DELINQUENCY (REGULAR ESTATE) (INVENTORY AND INFORMATION REPORT)",
+     "pages": 0
+    },
+    {
+     "filed": "01/14/1997",
+     "n": 17,
+     "code": "1256",
+     "desc": "MEMORANDUM FROM THE OFFICE OF REGISTER OF WILLS (REQUEST FOR UPDATED LIST OF INTERESTED PERSONS)",
+     "pages": 0
+    },
+    {
+     "filed": "01/23/1997",
+     "n": 18,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 0
+    },
+    {
+     "filed": "01/23/1997",
+     "n": 19,
+     "code": "1122",
+     "desc": "INVENTORY $40,540",
+     "pages": 0
+    },
+    {
+     "filed": "02/19/1997",
+     "n": 20,
+     "code": "1382",
+     "desc": "AMENDED INVENTORY $8,163",
+     "pages": 0
+    },
+    {
+     "filed": "02/19/1997",
+     "n": 21,
+     "code": "1124",
+     "desc": "AMENDED INFORMATION REPORT",
+     "pages": 0
+    },
+    {
+     "filed": "02/25/1997",
+     "n": 22,
+     "code": "1356",
+     "desc": "NON-PROBATE INHERITANCE TAX ADVICE: NO INHERITANCE TAX DUE",
+     "pages": 0
+    },
+    {
+     "filed": "04/29/1997",
+     "n": 23,
+     "code": "1256",
+     "desc": "MEMORANDUM FROM THE OFFICE OF REGISTER OF WILLS (REQUEST FOR UPDATED LIST OF INTERESTED PERSONS)",
+     "pages": 0
+    },
+    {
+     "filed": "07/16/1997",
+     "n": 24,
+     "code": "1277",
+     "desc": "NOTICE OF DELINQUENCY (REGULAR ESTATE) (FIRST ACCOUNTING)",
+     "pages": 0
+    },
+    {
+     "filed": "08/25/1997",
+     "n": 25,
+     "code": "1262",
+     "desc": "SHOW CAUSE REFERRAL/FIRST ACCOUNTING",
+     "pages": 0
+    },
+    {
+     "filed": "09/17/1997",
+     "n": 26,
+     "code": "1261",
+     "desc": "ORDER DATED 9-15-97 TO SHOW CAUSE WHY PERSONAL REPRESENTATIVE SHOULD NOT BE REMOVED FOR FAILURE TO FILE THE FIRST ACCOUNT (JUDGE J. MCKENNA) HEARING DATE 10-23-97.",
+     "pages": 0
+    },
+    {
+     "filed": "09/17/1997",
+     "n": 27,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 0
+    },
+    {
+     "filed": "09/25/1997",
+     "n": 28,
+     "code": "1383",
+     "desc": "1ST INTERIM ACCOUNT",
+     "pages": 0
+    },
+    {
+     "filed": "10/02/1997",
+     "n": 29,
+     "code": "1265",
+     "desc": "ORDER RESCINDING ORDER TO SHOW CAUSE WHY PERSONAL REPRESENTATIVE SHOULD NOT BE REMOVED (V. FERRETTI) J.) DATED 10/1/97",
+     "pages": 0
+    },
+    {
+     "filed": "10/02/1997",
+     "n": 30,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 0
+    },
+    {
+     "filed": "11/25/1997",
+     "n": 31,
+     "code": "1254",
+     "desc": "LINE TO CHANGE THE ADDRESSES OF JAMES BOSWELL AND THOMAS BOSWELL, INTERESTED PERSONS",
+     "pages": 0
+    },
+    {
+     "filed": "12/15/1997",
+     "n": 32,
+     "code": "1285",
+     "desc": "VERIFICATION OF ACCOUNT & CERTIFICATE OF SERVICE, FILED.",
+     "pages": 0
+    },
+    {
+     "filed": "01/27/1998",
+     "n": 33,
+     "code": "1262",
+     "desc": "SHOW CAUSE REFERRAL/PERFECT THE FIRST ACCOUNT",
+     "pages": 0
+    },
+    {
+     "filed": "02/02/1998",
+     "n": 34,
+     "code": "1261",
+     "desc": "ORDER DATED 01/29/98 TO SHOW CAUSE WHY PERSONAL REPRESENTATIVE SHOULD NOT BE REMOVED FOR FAILURE TO PERFECT THE FIRST ACCOUNT (JUDGE J. RYAN) HEARING DATE 05/13/98.",
+     "pages": 0
+    },
+    {
+     "filed": "02/02/1998",
+     "n": 35,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 0
+    },
+    {
+     "filed": "02/13/1998",
+     "n": 36,
+     "code": "1254",
+     "desc": "LINE TO CHANGE ADDRESS FILED [01/13/1998]",
+     "pages": 0
+    },
+    {
+     "filed": "03/03/1998",
+     "n": 37,
+     "code": "1384",
+     "desc": "FINAL ACCOUNT [R.O.W. NOTE: THIS IS AN AMENDMENT TO THE FIRST ACCOUNT]",
+     "pages": 0
+    },
+    {
+     "filed": "03/10/1998",
+     "n": 38,
+     "code": "1285",
+     "desc": "AMENDED DISTRIBUTION SCHEDULE AND VERIFICATION OF ACCOUNT",
+     "pages": 0
+    },
+    {
+     "filed": "04/08/1998",
+     "n": 39,
+     "code": "1386",
+     "desc": "ORDER OF COURT PASSING FINAL ACCOUNT DATED 04-08-98 (JUDGE D. THOMPSON",
+     "pages": 0
+    },
+    {
+     "filed": "04/08/1998",
+     "n": 40,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 0
+    },
+    {
+     "filed": "04/06/1998",
+     "n": 41,
+     "code": "1224",
+     "desc": "AUDITOR'S MEMO REGARDING PAYMENT OF CLAIM - CLAIM FULLY PAID IN FIRST AND FINAL ACCOUNT #20384",
+     "pages": 0
+    },
+    {
+     "filed": "04/17/1998",
+     "n": 42,
+     "code": "1385",
+     "desc": "SUPPLEMENTAL 1ST AND FINAL ACCOUNT",
+     "pages": 0
+    },
+    {
+     "filed": "04/29/1998",
+     "n": 43,
+     "code": "1285",
+     "desc": "VERIFICATION OF ACCOUNT, FILED.",
+     "pages": 0
+    },
+    {
+     "filed": "05/01/1998",
+     "n": 44,
+     "code": "1265",
+     "desc": "ORDER RESCINDING ORDER TO SHOW CAUSE WHY PERSONAL REPRESENTATIVE SHOULD NOT BE REMOVED (J. RYAN, J.) DATED 04-30-98",
+     "pages": 0
+    },
+    {
+     "filed": "05/01/1998",
+     "n": 45,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 0
+    },
+    {
+     "filed": "05/18/1998",
+     "n": 46,
+     "code": "1386",
+     "desc": "ORDER OF COURT PASSING SUPPLEMENTAL FINAL ACCOUNT DATED 05-15-98 (JUDGE J. CHAPIN)",
+     "pages": 0
+    },
+    {
+     "filed": "05/18/1998",
+     "n": 47,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 0
+    },
+    {
+     "filed": "10/16/1998",
+     "n": 48,
+     "code": "1310",
+     "desc": "CLAIM FOR REFUND OF TAX ERRONEOUSLY PAID",
+     "pages": 0
+    }
+   ],
+   "last_docket_activity": "1998-10-16",
+   "interested_persons": [
+    {
+     "name": "LINDA LEE BURTON",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 53,
+   "probate_age_days": 531,
+   "days_since_last_docket": 10277,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-05",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1935753493",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1935753493",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "MARY JANE BOSWELL"
+  }
+ ]
+}

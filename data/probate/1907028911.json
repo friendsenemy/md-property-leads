@@ -1,0 +1,333 @@
+{
+ "account": "1907028911",
+ "estates": [
+  {
+   "estate_number": "15319",
+   "status": "CLOSED",
+   "type": "RE",
+   "date_opened": "09/29/2011",
+   "date_closed": "10/09/2012",
+   "decedent": "THOMAS EUGENE COPSEY",
+   "date_of_death": "9/23/2011",
+   "date_of_filing": "09/29/2011",
+   "will": "PROBATED",
+   "aliases": "",
+   "attorney": "JOANN M. WOOD ESQ. [23087 THREE NOTCH ROAD, CALIFORNIA, MD 20619]",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "JOSEPH EDWARD COPSEY",
+     "address": "26646 THREE NOTCH ROAD, MECHANICSVILLE, MD 20659"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "09/29/2011",
+     "n": 1,
+     "code": "1428",
+     "desc": "PROOF OF CUSTODY OF PURPORTED WILL",
+     "pages": 1
+    },
+    {
+     "filed": "09/29/2011",
+     "n": 2,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED MARCH 14,",
+     "pages": 1996
+    },
+    {
+     "filed": "09/29/2011",
+     "n": 3,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE",
+     "pages": 3
+    },
+    {
+     "filed": "09/29/2011",
+     "n": 4,
+     "code": "1116",
+     "desc": "NOMINAL BOND OF PERSONAL REPRESENTATIVE",
+     "pages": 3
+    },
+    {
+     "filed": "09/29/2011",
+     "n": 5,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 2
+    },
+    {
+     "filed": "09/29/2011",
+     "n": 6,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER",
+     "pages": 1
+    },
+    {
+     "filed": "09/29/2011",
+     "n": 7,
+     "code": "1121",
+     "desc": "PERSONAL REPRESENTATIVE'S ACCEPTANCE AND CONSENT",
+     "pages": 1
+    },
+    {
+     "filed": "09/29/2011",
+     "n": 8,
+     "code": "1114",
+     "desc": "NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS SENT TO THE ENTERPRISE",
+     "pages": 3
+    },
+    {
+     "filed": "10/04/2011",
+     "n": 9,
+     "code": "1370",
+     "desc": "ACKNOWLEDGEMENT OF RESPONSIBILITIES",
+     "pages": 2
+    },
+    {
+     "filed": "10/05/2011",
+     "n": 10,
+     "code": "1110",
+     "desc": "NOTICE TO INTERESTED PERSONS",
+     "pages": 2
+    },
+    {
+     "filed": "10/05/2011",
+     "n": 11,
+     "code": "1380",
+     "desc": "REGISTER OF WILLS CERTIFICATE OF SERVICE OF NOTICE OF APPOINTMENT (REGULAR ESTATE) - SIX SENT",
+     "pages": 1
+    },
+    {
+     "filed": "10/24/2011",
+     "n": 12,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION (REGULAR ESTATE)",
+     "pages": 3
+    },
+    {
+     "filed": "10/26/2011",
+     "n": 13,
+     "code": "1246",
+     "desc": "RETURN RECEIPT FOR CERTIFIED/REGISTERED MAIL",
+     "pages": 6
+    },
+    {
+     "filed": "11/29/2011",
+     "n": 14,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INFORMATION REPORT AND INVENTORY",
+     "pages": 1
+    },
+    {
+     "filed": "12/16/2011",
+     "n": 15,
+     "code": "1231",
+     "desc": "PETITION FOR EXTENSION OF TIME FOR FILING THE INVENTORY AND INFORMATION REPORT FOR (60) DAYS",
+     "pages": 1
+    },
+    {
+     "filed": "12/19/2011",
+     "n": 16,
+     "code": "1230",
+     "desc": "REGISTER OF WILLS APPROVAL OF EXTENSION OF TIME TO FILE THE INVENTORY AND INFORMATION REPORT FOR (60) DAYS",
+     "pages": 1
+    },
+    {
+     "filed": "12/19/2011",
+     "n": 17,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR REGISTERS' APPROVAL OF EXTENSION OF TIME TO FILE THE INVENTORY & INFORMATION REPORT FOR (60) DAYS",
+     "pages": 1
+    },
+    {
+     "filed": "01/31/2012",
+     "n": 18,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "01/31/2012",
+     "n": 19,
+     "code": "1122",
+     "desc": "INVENTORY",
+     "pages": 71
+    },
+    {
+     "filed": "02/17/2012",
+     "n": 20,
+     "code": "1125",
+     "desc": "APPLICATION TO FIX INHERITANCE TAX ON NON-PROBATE ASSETS FILED W/JAMES S. LATHROUM, JR.",
+     "pages": 3
+    },
+    {
+     "filed": "02/22/2012",
+     "n": 21,
+     "code": "1354",
+     "desc": "INHERITANCE TAX BILLED ON NON-PROBATE ASSET - INVOICE #",
+     "pages": 635
+    },
+    {
+     "filed": "04/11/2012",
+     "n": 22,
+     "code": "1125",
+     "desc": "AMENDED APPLICATION TO FIX INHERITANCE TAX ON NON-PROBATE ASSETS JOINTLY HELD WITH JOSEPH E. COPSEY",
+     "pages": 1
+    },
+    {
+     "filed": "04/19/2012",
+     "n": 23,
+     "code": "1382",
+     "desc": "INVENTORY AMENDED",
+     "pages": 16
+    },
+    {
+     "filed": "05/29/2012",
+     "n": 24,
+     "code": "1128",
+     "desc": "CLAIM AGAINST DECEDENT'S ESTATE - ORIGINALLY FILED ON 05/29/2012 BY OPTIONS FOR SENIOR AMERICA FOR $4,776.32",
+     "pages": 4
+    },
+    {
+     "filed": "05/30/2012",
+     "n": 25,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "07/03/2012",
+     "n": 26,
+     "code": "1228",
+     "desc": "LETTER FOR EXTENSION OF TIME FOR FILING AN ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "07/05/2012",
+     "n": 27,
+     "code": "1230",
+     "desc": "REGISTER OF WILLS APPROVAL OF EXTENSION OF TIME TO FILE THE ADMINISTRATION ACCOUNT FOR (60) DAYS",
+     "pages": 1
+    },
+    {
+     "filed": "07/05/2012",
+     "n": 28,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR REGISTERS' ORDER APPROVING EXTENSION OF TIME TO FILE THE ACCOUNT FOR (60) DAYS",
+     "pages": 1
+    },
+    {
+     "filed": "07/09/2012",
+     "n": 29,
+     "code": "1253",
+     "desc": "PETITION TO AUTHORIZE CONTEMPLATED DISTRIBUTION OF REAL PROPERTY",
+     "pages": 7
+    },
+    {
+     "filed": "08/14/2012",
+     "n": 30,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING PETITION TO AUTHORIZE CONTEMPLATED DISTRIBUTION OF REAL PROPERTY",
+     "pages": 1
+    },
+    {
+     "filed": "08/14/2012",
+     "n": 31,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING PETITION TO AUTHORIZE CONTEMPLATED DISTRIBUTION OF REAL PROPERTY",
+     "pages": 1
+    },
+    {
+     "filed": "09/17/2012",
+     "n": 32,
+     "code": "1223",
+     "desc": "SATISFACTION OF CLAIM FILED BY OPTIONS FOR SENIOR AMERICA",
+     "pages": 1
+    },
+    {
+     "filed": "09/17/2012",
+     "n": 33,
+     "code": "1328",
+     "desc": "DOCUMENTATION FOR ACCOUNT",
+     "pages": 4
+    },
+    {
+     "filed": "09/17/2012",
+     "n": 34,
+     "code": "1245",
+     "desc": "PETITION FOR ATTORNEY'S FEE",
+     "pages": 2
+    },
+    {
+     "filed": "09/17/2012",
+     "n": 35,
+     "code": "1385",
+     "desc": "FIRST AND FINAL ACCOUNT",
+     "pages": 9
+    },
+    {
+     "filed": "09/27/2012",
+     "n": 36,
+     "code": "1130",
+     "desc": "PETITION AND ORDER FOR FUNERAL EXPENSES APPROVED 10/09/2012",
+     "pages": 4
+    },
+    {
+     "filed": "10/09/2012",
+     "n": 37,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING PETITION FOR ATTORNEY'S FEE",
+     "pages": 1
+    },
+    {
+     "filed": "10/09/2012",
+     "n": 38,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS ORDER APPROVING PETITION FOR ATTORNEY'S FEE",
+     "pages": 1
+    },
+    {
+     "filed": "10/09/2012",
+     "n": 39,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING FIRST AND FINAL ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "10/09/2012",
+     "n": 40,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS ORDER APPROVING FIRST AND FINAL ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "10/09/2012",
+     "n": 41,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS ORDER APPROVING PETITION FOR FUNERAL EXPENSES",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2012-10-09",
+   "interested_persons": [
+    {
+     "name": "JOSEPH EDWARD COPSEY",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 6,
+   "probate_age_days": 376,
+   "days_since_last_docket": 5170,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-05",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1936020845",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1936020845",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "THOMAS EUGENE COPSEY"
+  }
+ ]
+}
