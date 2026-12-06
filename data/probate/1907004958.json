@@ -1,0 +1,490 @@
+{
+ "account": "1907004958",
+ "estates": [
+  {
+   "estate_number": "10294",
+   "status": "CLOSED",
+   "type": "RE",
+   "date_opened": "09/27/2000",
+   "date_closed": "06/15/2021",
+   "decedent": "JOSEPH FORD BOWES",
+   "date_of_death": "9/21/2000",
+   "date_of_filing": "09/27/2000",
+   "will": "PROBATED",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "JOSEPH F BOWES MD",
+     "address": "P O BOX 126, COMPTON, MD 20627"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "09/27/2000",
+     "n": 1,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED 03/06/1998",
+     "pages": 5
+    },
+    {
+     "filed": "09/27/2000",
+     "n": 2,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER",
+     "pages": 1
+    },
+    {
+     "filed": "09/27/2000",
+     "n": 3,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE",
+     "pages": 2
+    },
+    {
+     "filed": "09/27/2000",
+     "n": 4,
+     "code": "1136",
+     "desc": "SCHEDULE A (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "09/27/2000",
+     "n": 5,
+     "code": "1116",
+     "desc": "NOMINAL BOND OF PERSONAL REPRESENTATIVE",
+     "pages": 2
+    },
+    {
+     "filed": "09/27/2000",
+     "n": 6,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "09/27/2000",
+     "n": 7,
+     "code": "1114",
+     "desc": "NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS",
+     "pages": 2
+    },
+    {
+     "filed": "09/27/2000",
+     "n": 8,
+     "code": "1120",
+     "desc": "LETTER OF ADMINISTRATION (6) NO OF LETTERS ISSUED",
+     "pages": 1
+    },
+    {
+     "filed": "10/11/2000",
+     "n": 9,
+     "code": "1110",
+     "desc": "NOTICE TO INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "10/11/2000",
+     "n": 10,
+     "code": "1380",
+     "desc": "REGISTER OF WILLS CERTIFICATE OF SERVICE OF NOTICE OF APPOINTMENT (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "10/17/2000",
+     "n": 11,
+     "code": "1246",
+     "desc": "RETURN RECEIPT FOR CERTIFIED/REGISTERED MAIL",
+     "pages": 3
+    },
+    {
+     "filed": "10/26/2000",
+     "n": 12,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "11/01/2000",
+     "n": 13,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INFORMATION REPORT, CASH AND PERSONAL INVENTORIES",
+     "pages": 1
+    },
+    {
+     "filed": "12/15/2000",
+     "n": 14,
+     "code": "1142",
+     "desc": "CONSENT TO ELECTION FOR MODIFIED ADMINSTRATION",
+     "pages": 1
+    },
+    {
+     "filed": "12/15/2000",
+     "n": 15,
+     "code": "1142",
+     "desc": "CONSENT TO ELECTION FOR MODIFIED ADMINSTRATION",
+     "pages": 1
+    },
+    {
+     "filed": "12/26/2000",
+     "n": 16,
+     "code": "1141",
+     "desc": "ELECTION OF PERSONAL REPRESENTATIVE FOR MODIFIED ADMINISTRATION",
+     "pages": 1
+    },
+    {
+     "filed": "01/03/2001",
+     "n": 17,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INFORMATION REPORT",
+     "pages": 1
+    },
+    {
+     "filed": "01/11/2001",
+     "n": 18,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 8
+    },
+    {
+     "filed": "07/23/2001",
+     "n": 19,
+     "code": "1143",
+     "desc": "FINAL REPORT UNDER MODIFIED ADMINISTRATION",
+     "pages": 5
+    },
+    {
+     "filed": "07/23/2001",
+     "n": 20,
+     "code": "1338",
+     "desc": "DOCUMENTATION FOR MODIFIED ADMINISTRATION FOR SUPPORTING SCHEDULE A",
+     "pages": 34
+    },
+    {
+     "filed": "07/23/2001",
+     "n": 21,
+     "code": "1144",
+     "desc": "CERTIFICATE OF SERVICE OF FINAL REPORT UNDER MODIFIED ADMINISTRATION",
+     "pages": 1
+    },
+    {
+     "filed": "07/30/2001",
+     "n": 22,
+     "code": "1138",
+     "desc": "CONSENT TO COMPENSATION FOR PERSONAL REPRESENTATIVE AND/OR ATTORNEY",
+     "pages": 1
+    },
+    {
+     "filed": "07/30/2001",
+     "n": 23,
+     "code": "1336",
+     "desc": "RECEIPTS #9880",
+     "pages": 1
+    },
+    {
+     "filed": "08/22/2005",
+     "n": 24,
+     "code": "1336",
+     "desc": "RECEIPTS #17260",
+     "pages": 1
+    },
+    {
+     "filed": "04/24/2009",
+     "n": 25,
+     "code": "1382",
+     "desc": "INVENTORY SUPPLEMENTAL",
+     "pages": 3
+    },
+    {
+     "filed": "07/29/2010",
+     "n": 26,
+     "code": "1332",
+     "desc": "CORRESPONDENCE SENT TO JOSEPH F. BOWES, MD REQUESTING FILING OF A SUPPLEMENTAL ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "08/04/2010",
+     "n": 27,
+     "code": "1331",
+     "desc": "CORRESPONDENCE RECEIVED FROM JOSEPH F. BOWES REGARDING SALE OF REAL ESTATE AND OFFER TO BROTHERS",
+     "pages": 2
+    },
+    {
+     "filed": "08/10/2010",
+     "n": 28,
+     "code": "1332",
+     "desc": "CORRESPONDENCE SENT TO JOSEPH F. BOWES, MD REGARDING THE FIRST SUPPLEMENTAL ACCOUNT FOR SIGNATURE AND TO BE RETURNED FOR COURT APPROVAL",
+     "pages": 1
+    },
+    {
+     "filed": "08/12/2010",
+     "n": 29,
+     "code": "1331",
+     "desc": "CORRESPONDENCE RECEIVED FROM JOSEPH F. BOWES, MD STATING NO INTEREST IN PROPERTY",
+     "pages": 1
+    },
+    {
+     "filed": "08/23/2010",
+     "n": 30,
+     "code": "1277",
+     "desc": "NOTICE OF DELINQUENT ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "08/26/2010",
+     "n": 31,
+     "code": "1328",
+     "desc": "DOCUMENTATION FOR ACCOUNT",
+     "pages": 5
+    },
+    {
+     "filed": "08/26/2010",
+     "n": 32,
+     "code": "1388",
+     "desc": "FIRST SUPPLEMENTAL ADMINISTRATION ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "09/14/2010",
+     "n": 33,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING FIRST SUPPLEMENTAL ADMINISTRATION ACCOUNT TO THE MODIFIED REPORT",
+     "pages": 1
+    },
+    {
+     "filed": "09/14/2010",
+     "n": 34,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING FIRST SUPPLEMENTAL ADMINISTRATION ACCOUNT TO THE MODIFIED REPORT",
+     "pages": 1
+    },
+    {
+     "filed": "10/04/2010",
+     "n": 35,
+     "code": "1276",
+     "desc": "OBJECTION TO THE FIRST SUPPLEMENTAL ADMINISTRATION ACCOUNT FILED BY DANIEL R. BOWES AND GEORGE M. BOWES, SR.",
+     "pages": 2
+    },
+    {
+     "filed": "10/12/2010",
+     "n": 36,
+     "code": "1284",
+     "desc": "ORDER OF COURT TO SET HEARING ON EXCEPTIONS TO FIRST SUPPLEMENTAL ACCOUNT SCHEDULED FOR 11/23/2010 AT 11:30 AM",
+     "pages": 1
+    },
+    {
+     "filed": "10/12/2010",
+     "n": 37,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER TO SET HEARING ON EXCEPTIONS FILED TO FIRST SUPPLEMENTAL ACCOUNT",
+     "pages": 4
+    },
+    {
+     "filed": "10/12/2010",
+     "n": 38,
+     "code": "1244",
+     "desc": "MEMORANDUM RECEIVED FROM DEPT. OF ASSESSMENT & TAXATION REGARDING THE PROPERTY IN QUESTION",
+     "pages": 1
+    },
+    {
+     "filed": "11/29/2010",
+     "n": 39,
+     "code": "1287",
+     "desc": "MINUTES OF HEARING HELD ON NOVEMBER 23, 2010 - TAPE NOS. 90D",
+     "pages": 22
+    },
+    {
+     "filed": "12/14/2010",
+     "n": 40,
+     "code": "1284",
+     "desc": "ORDER OF COURT ON HEARING HELD NOVEMBER 23, 2010 ON OPPOSITION TO THE FIRST SUPPLEMENTAL ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "12/15/2010",
+     "n": 41,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER ON HEARING HELD NOVEMBER 23, 2010 ON OPPOSITION TO THE FIRST SUPPLEMENTAL ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "10/11/2011",
+     "n": 42,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING THE MOTION TO CLOSE ESTATE WITHOUT PREJUDICE",
+     "pages": 3
+    },
+    {
+     "filed": "10/11/2011",
+     "n": 43,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER TO CLOSE ESTATE WITHOUT PREJUDICE",
+     "pages": 1
+    },
+    {
+     "filed": "03/26/2021",
+     "n": 44,
+     "code": "1280",
+     "desc": "REGISTER OF WILLS NOTICE OF INACCURATE FILING",
+     "pages": 2
+    },
+    {
+     "filed": "04/19/2021",
+     "n": 45,
+     "code": "1331",
+     "desc": "CORRESPONDENCE RECEIVED FROM JOSEPH F. BOWES, M.D.",
+     "pages": 3
+    },
+    {
+     "filed": "04/27/2021",
+     "n": 46,
+     "code": "1261",
+     "desc": "ORDER TO SHOW CAUSE WHY PERSONAL REPRESENTATIVE SHOULD NOT BE REMOVED FOR FAILURE TO FILE A SUPPLEMENTAL ADMINISTRATION ACCOUNT HEARING SCHEDULED FOR JUNE 11, 2021 @10:00 AM",
+     "pages": 1
+    },
+    {
+     "filed": "04/27/2021",
+     "n": 47,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR SHOW CAUSE ORDER FOR FAILURE TO FILE A SECOND SUPPLEMENTAL ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "05/14/2021",
+     "n": 48,
+     "code": "1331",
+     "desc": "MISCELLANEOUS CORRESPONDENCE RECEIVED FROM JOSEPH F. BOWES, MD IN RESPONSE TO SHOW CAUSE ORDER",
+     "pages": 6
+    },
+    {
+     "filed": "05/14/2021",
+     "n": 49,
+     "code": "1384",
+     "desc": "SECOND SUPPLEMENTAL ADMINISTRATION ACCOUNT",
+     "pages": 9
+    },
+    {
+     "filed": "05/14/2021",
+     "n": 50,
+     "code": "1312",
+     "desc": "CHANGE OF ADDRESS JOHN BOWES",
+     "pages": 1
+    },
+    {
+     "filed": "05/14/2021",
+     "n": 51,
+     "code": "1312",
+     "desc": "CHANGE OF ADDRESS FOR DANIEL BOWES",
+     "pages": 1
+    },
+    {
+     "filed": "05/14/2021",
+     "n": 52,
+     "code": "1312",
+     "desc": "CHANGE OF ADDRESS FOR ROBERT BOWES",
+     "pages": 1
+    },
+    {
+     "filed": "05/25/2021",
+     "n": 53,
+     "code": "1284",
+     "desc": "ORDER OF COURT DENYING SECOND SUPPLEMENTAL ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "05/25/2021",
+     "n": 54,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER OF COURT DENYING SECOND SUPPLEMENTAL ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "06/04/2021",
+     "n": 55,
+     "code": "1388",
+     "desc": "AMENDED SECOND SUPPLEMENTAL ADMINISTRATION ACCOUNT",
+     "pages": 6
+    },
+    {
+     "filed": "06/04/2021",
+     "n": 56,
+     "code": "1312",
+     "desc": "CHANGE OF ADDRESS FOR GEORGE M. BOWES",
+     "pages": 2
+    },
+    {
+     "filed": "06/04/2021",
+     "n": 57,
+     "code": "1312",
+     "desc": "CHANGE OF ADDRESS FOR ESTATE OF JOHN ANDREW BOWES",
+     "pages": 1
+    },
+    {
+     "filed": "06/04/2021",
+     "n": 58,
+     "code": "1272",
+     "desc": "SUPPLEMENTAL CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER OF COURT DENYING SECOND SUPPLEMENTAL ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "06/07/2021",
+     "n": 59,
+     "code": "1331",
+     "desc": "MISCELLANEOUS CORRESPONDENCE RECEIVED FROM JOSEPH F. BOWES",
+     "pages": 5
+    },
+    {
+     "filed": "06/11/2021",
+     "n": 60,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING AMENDED SECOND SUPPLEMENTAL ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "06/11/2021",
+     "n": 61,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER OF COURT APPROVING AMENDED SECOND SUPPLEMENTAL ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "06/15/2021",
+     "n": 62,
+     "code": "1287",
+     "desc": "MINUTES OF HEARING HELD JUNE 11,",
+     "pages": 2021
+    }
+   ],
+   "last_docket_activity": "2021-06-15",
+   "interested_persons": [
+    {
+     "name": "JOSEPH F BOWES MD",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    },
+    {
+     "name": "JOSEPH F. BOWES REGARDING SALE OF REAL ESTATE AND OFFER TO BROTHERS",
+     "role": "CORRESPONDENT",
+     "source": "docket 27"
+    },
+    {
+     "name": "JOSEPH F. BOWES",
+     "role": "CORRESPONDENT",
+     "source": "docket 59"
+    }
+   ],
+   "death_to_probate_days": 6,
+   "probate_age_days": 7566,
+   "days_since_last_docket": 2000,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-06",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1936026828",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1936026828",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "JOSEPH F BOWES"
+  }
+ ]
+}
