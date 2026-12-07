@@ -478,5 +478,35 @@
   ],
   "numbers": "n/a",
   "next": "none"
+ },
+ "020447203536700": {
+  "verdict": "GO",
+  "confidence": "MEDIUM",
+  "checked": "2026-12-07",
+  "play": "Lender-driven estate (Simon PR) - buy heirs' equity before a deed in lieu",
+  "reason": "Wayne Lee Margerum (only owner) d. 3/24/2025. Lender's side opened a judicial estate; Michelle Simon (Parker Simon & Kokolis, Rockville) appointed PR 5/5/2026 - same setup she used to hand 304 Lionsheart Glen and 5839 Shady Side Rd to LLACG by deed in lieu at the loan balance. One small mortgage vs ~$416K value, so the equity belongs to the heirs if someone acts first.",
+  "title": "Deed 26333/171 (6/27/2013) from Elsie Margerum (mother, now deceased) to Wayne, $190K. 2013 DOT released 2016. Open: DOT 30120/199 (9/22/2016) Apex Home Loans/MERS, original principal $100,000; assigned Fifth Third -> Selene Finance LP 1/26/2026 (42030/495; Selene = default servicer). No deed out yet.",
+  "death": "Wayne Lee Margerum, b. 5/15/1953, d. 3/24/2025 Laurel - Find a Grave + Ancestry obituary index (Meadowridge Memorial Park, Elkridge; Gary L. Kaufman FH). No spouse/children found. AA estate 115882 (regular, Simon PR, opened 8/6/2025, inventory filed 7/6/2026). Mother Elsie A. Margerum deceased.",
+  "contacts": [
+   "William D. Margerum Jr (brother, likely heir, 71) - 6425 Woodburn Ave, Elkridge MD 21075",
+   "(410) 796-7597 - William, landline (current 11/2026)",
+   "(443) 563-8141 - William, cell (5/2026)",
+   "(443) 851-6812 - William, cell (12/2025)",
+   "Aaron T. Margerum (likely nephew) - check before contact",
+   "Angela M. Irons (41) - shows as living at 336 Marganza S - (410) 845-5488 / (410) 202-6690 - confirm occupancy",
+   "Michelle Simon, PR - 110 N Washington St Ste 500, Rockville MD 20850 - 301-656-7733"
+  ],
+  "numbers": "Est. value $416K (CyberBackgroundChecks), assessed $377K. Debt est. <= $100K principal + ~$15-25K default interest/fees = ~$120K. Spread ~$290K before costs. Buy heir's interest, pay off Selene, resell ~$400K: ~$100K+ profit.",
+  "next": "Pull the List of Interested Persons for estate 115882 (1 page) to confirm heirs; call William first; move before Simon/Selene record a deed in lieu."
+ },
+ "020318501213550": {
+  "verdict": "KILL",
+  "checked": "2026-12-07",
+  "reason": "Mulcahy, 132 Magothy Beach Rd - HUD reverse mortgage (MetLife HECM 2011, max claim $357,000) sold by HUD to US Bank Trust as trustee for LB-FLAT Series VI 3/2026 (42395/240). Simon PR, small estate 117271. Debt >= ~$350K vs $332K assessed - no equity."
+ },
+ "020500105969600": {
+  "verdict": "KILL",
+  "checked": "2026-12-07",
+  "reason": "Goralski, 636 Holy Cross Rd - HUD reverse mortgage (MetLife HECM 2009, max claim $295,500) sold by HUD to GITSIT Solutions (GV Trust 2026-1) 2/2026 (42077/165). Simon PR, small estate 117319. Debt far above $206K assessed - no equity."
  }
 }
