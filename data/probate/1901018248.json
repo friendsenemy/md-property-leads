@@ -1,0 +1,188 @@
+{
+ "account": "1901018248",
+ "estates": [
+  {
+   "estate_number": "164856",
+   "status": "CLOSED",
+   "type": "RE",
+   "date_opened": "10/14/2011",
+   "date_closed": "07/13/2012",
+   "decedent": "JOSEPH L RADEBAUGH SR",
+   "date_of_death": "7/3/2011",
+   "date_of_filing": "08/19/2011",
+   "will": "PROBATED",
+   "aliases": "",
+   "attorney": "DANIEL J HANLEY [307 ALLEGHENY AVE, TOWSON, MD 21204-4274]",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "J DOUGLAS RADEBAUGH",
+     "address": "1108 BENTLEY RD, FREELAND, MD 21053"
+    },
+    {
+     "name": "JOSEPH L RADEBAUGH JR",
+     "address": "119 LINDEN TERRACE, TOWSON, MD 21286"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "08/19/2011",
+     "n": 1,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED 01/24/2002",
+     "pages": 4
+    },
+    {
+     "filed": "08/19/2011",
+     "n": 2,
+     "code": "1103",
+     "desc": "SMALL ESTATE PETITION FOR ADMINISTRATION",
+     "pages": 3
+    },
+    {
+     "filed": "08/19/2011",
+     "n": 3,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "08/19/2011",
+     "n": 4,
+     "code": "1108",
+     "desc": "ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "10/14/2011",
+     "n": 5,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE",
+     "pages": 3
+    },
+    {
+     "filed": "10/14/2011",
+     "n": 6,
+     "code": "1116",
+     "desc": "NOMINAL BOND OF PERSONAL REPRESENTATIVE",
+     "pages": 2
+    },
+    {
+     "filed": "10/14/2011",
+     "n": 7,
+     "code": "1114",
+     "desc": "NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS-THE DAILY RECORD",
+     "pages": 1
+    },
+    {
+     "filed": "10/14/2011",
+     "n": 8,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER",
+     "pages": 1
+    },
+    {
+     "filed": "11/07/2011",
+     "n": 9,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION (REGULAR ESTATE) - DAILY RECORD",
+     "pages": 1
+    },
+    {
+     "filed": "11/10/2011",
+     "n": 10,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "12/15/2011",
+     "n": 11,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INFORMATION REPORT INVENTORY",
+     "pages": 1
+    },
+    {
+     "filed": "12/27/2011",
+     "n": 12,
+     "code": "1228",
+     "desc": "LETTER FOR EXTENSION OF TIME FOR FILING AN  INVENTORY",
+     "pages": 1
+    },
+    {
+     "filed": "12/27/2011",
+     "n": 13,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "02/15/2012",
+     "n": 14,
+     "code": "1122",
+     "desc": "INVENTORY",
+     "pages": 3
+    },
+    {
+     "filed": "06/14/2012",
+     "n": 15,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "07/13/2012",
+     "n": 16,
+     "code": "1245",
+     "desc": "PETITION FOR ATTORNEY'S FEE",
+     "pages": 7
+    },
+    {
+     "filed": "07/13/2012",
+     "n": 17,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING PETITION FOR ATTORNEY'S FEE",
+     "pages": 1
+    },
+    {
+     "filed": "07/13/2012",
+     "n": 18,
+     "code": "1385",
+     "desc": "FIRST & FINAL ACCOUNT",
+     "pages": 4
+    },
+    {
+     "filed": "07/13/2012",
+     "n": 19,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING FIRST & FINAL ACCOUNT DATED 7/12/2012",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2012-07-13",
+   "interested_persons": [
+    {
+     "name": "J DOUGLAS RADEBAUGH",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    },
+    {
+     "name": "JOSEPH L RADEBAUGH JR",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 103,
+   "probate_age_days": 273,
+   "days_since_last_docket": 5260,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-07",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1935270449",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1935270449",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "JOSEPH L JR T RADEBAUGH"
+  }
+ ]
+}

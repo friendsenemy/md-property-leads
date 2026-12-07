@@ -1,0 +1,277 @@
+{
+ "account": "1903014150",
+ "estates": [
+  {
+   "estate_number": "11928",
+   "status": "CLOSED",
+   "type": "RE",
+   "date_opened": "05/11/2004",
+   "date_closed": "01/11/2005",
+   "decedent": "ROBERT  MERRITTS",
+   "date_of_death": "4/1/2004",
+   "date_of_filing": "05/11/2004",
+   "will": "PROBATED",
+   "aliases": "",
+   "attorney": "JOANN M. WOOD ESQ. [23087 THREE NOTCH ROAD, CALIFORNIA, MD 20619]",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "KAREN JOYCE RICHER",
+     "address": "51 LANTERN LANE, MANSFIELD, MA 02048"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "05/11/2004",
+     "n": 1,
+     "code": "1428",
+     "desc": "PROOF OF CUSTODY OF PURPORTED WILL",
+     "pages": 1
+    },
+    {
+     "filed": "05/11/2004",
+     "n": 2,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED FEBRUARY 27, 1975 (NOT PROBATED, SEE LATER WILL)",
+     "pages": 2
+    },
+    {
+     "filed": "05/11/2004",
+     "n": 3,
+     "code": "1428",
+     "desc": "PROOF OF CUSTODY OF PURPORTED WILL",
+     "pages": 1
+    },
+    {
+     "filed": "05/11/2004",
+     "n": 4,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED DECEMBER 15,",
+     "pages": 2003
+    },
+    {
+     "filed": "05/11/2004",
+     "n": 5,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE",
+     "pages": 3
+    },
+    {
+     "filed": "05/11/2004",
+     "n": 6,
+     "code": "1116",
+     "desc": "NOMINAL BOND OF PERSONAL REPRESENTATIVE FILED @ $13,000.00",
+     "pages": 2
+    },
+    {
+     "filed": "05/11/2004",
+     "n": 7,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "05/11/2004",
+     "n": 8,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER",
+     "pages": 1
+    },
+    {
+     "filed": "05/11/2004",
+     "n": 9,
+     "code": "1106",
+     "desc": "APPOINTMENT OF RESIDENT AGENT(S)",
+     "pages": 1
+    },
+    {
+     "filed": "05/11/2004",
+     "n": 10,
+     "code": "1101",
+     "desc": "WAIVER OF NOTICE FILED BY NANCY BACON",
+     "pages": 1
+    },
+    {
+     "filed": "05/11/2004",
+     "n": 11,
+     "code": "1114",
+     "desc": "NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS SENT TO THE ENTERPRISE",
+     "pages": 3
+    },
+    {
+     "filed": "05/18/2004",
+     "n": 12,
+     "code": "1101",
+     "desc": "WAIVER OF NOTICE FILED BY GARY WAYNE MERRITTS",
+     "pages": 1
+    },
+    {
+     "filed": "05/18/2004",
+     "n": 13,
+     "code": "1101",
+     "desc": "WAIVER OF NOTICE FILED BY ROBERT S. MERRITTS",
+     "pages": 1
+    },
+    {
+     "filed": "05/19/2004",
+     "n": 14,
+     "code": "1380",
+     "desc": "REGISTER OF WILLS CERTIFICATE OF SERVICE OF NOTICE OF APPOINTMENT (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "05/19/2004",
+     "n": 15,
+     "code": "1336",
+     "desc": "RECEIPTS - #14770 FOR (2) EXEMPLIFIED COPIES OF WILL",
+     "pages": 1
+    },
+    {
+     "filed": "06/03/2004",
+     "n": 16,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "07/12/2004",
+     "n": 17,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INFORMATION REPORT AND INVENTORY",
+     "pages": 1
+    },
+    {
+     "filed": "08/04/2004",
+     "n": 18,
+     "code": "1336",
+     "desc": "RECEIPTS #15182",
+     "pages": 1
+    },
+    {
+     "filed": "08/11/2004",
+     "n": 19,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "08/13/2004",
+     "n": 20,
+     "code": "1231",
+     "desc": "PETITION FOR EXTENSION OF TIME FOR FILING THE INVENTORY AND INFORMATION REPORT",
+     "pages": 1
+    },
+    {
+     "filed": "08/17/2004",
+     "n": 21,
+     "code": "1230",
+     "desc": "REGISTER OF WILLS APPROVAL OF EXTENSION OF TIME TO AUGUST 27, 2004  FOR FILING INVENTORY AND INFORMATION REPORT",
+     "pages": 1
+    },
+    {
+     "filed": "08/17/2004",
+     "n": 22,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR GRANTING AN EXTENSION TO 8/27/04 FOR FILING AN INVENTORY AND INFORMATION REPORT",
+     "pages": 1
+    },
+    {
+     "filed": "08/26/2004",
+     "n": 23,
+     "code": "1122",
+     "desc": "INVENTORY",
+     "pages": 1
+    },
+    {
+     "filed": "08/26/2004",
+     "n": 24,
+     "code": "1123",
+     "desc": "INVENTORY SUPPORTING SCHEDULE C",
+     "pages": 2
+    },
+    {
+     "filed": "08/26/2004",
+     "n": 25,
+     "code": "1123",
+     "desc": "INVENTORY SUPPORTING SCHEDULE D",
+     "pages": 2
+    },
+    {
+     "filed": "09/27/2004",
+     "n": 26,
+     "code": "1336",
+     "desc": "RECEIPTS #15446",
+     "pages": 1
+    },
+    {
+     "filed": "12/28/2004",
+     "n": 27,
+     "code": "1336",
+     "desc": "RECEIPTS - #15925",
+     "pages": 1
+    },
+    {
+     "filed": "12/28/2004",
+     "n": 28,
+     "code": "1245",
+     "desc": "PETITION FOR ATTORNEY'S FEE",
+     "pages": 2
+    },
+    {
+     "filed": "12/28/2004",
+     "n": 29,
+     "code": "1385",
+     "desc": "FIRST AND FINAL ADMINISTRATION ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "01/11/2005",
+     "n": 30,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING PETITION FOR ATTORNEY FEES",
+     "pages": 1
+    },
+    {
+     "filed": "01/11/2005",
+     "n": 31,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING FIRST AND FINAL ADMINISTRATION ACCOUNT (DATED DECEMBER 28, 2004)",
+     "pages": 1
+    },
+    {
+     "filed": "01/11/2005",
+     "n": 32,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING PETITION FOR ATTORNEY FEES",
+     "pages": 1
+    },
+    {
+     "filed": "01/11/2005",
+     "n": 33,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING FIRST AND FINAL ADMINISTRATION ACCOUNT",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2005-01-11",
+   "interested_persons": [
+    {
+     "name": "KAREN JOYCE RICHER",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 40,
+   "probate_age_days": 245,
+   "days_since_last_docket": 8000,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-07",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1936012464",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1936012464",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "ROBERT SCOTT MERRITTS"
+  }
+ ]
+}
