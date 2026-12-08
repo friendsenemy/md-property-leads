@@ -1,0 +1,137 @@
+{
+ "account": "1908018049",
+ "estates": [
+  {
+   "estate_number": "88388",
+   "status": "ARCHIVED",
+   "type": "SE",
+   "date_opened": "12/03/2015",
+   "date_closed": "10/04/2016",
+   "decedent": "ROBERT J MARSH",
+   "date_of_death": "12/4/2012",
+   "date_of_filing": "12/03/2015",
+   "will": "PROBATED",
+   "aliases": "R.J.  MARSH",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "JOHN T MARSH",
+     "address": "6208 BRYN LANE, MINERAL, VA 23117"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "12/03/2015",
+     "n": 1,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED DECEMBER 09,",
+     "pages": 2003
+    },
+    {
+     "filed": "12/03/2015",
+     "n": 2,
+     "code": "1103",
+     "desc": "SMALL ESTATE PETITION FOR ADMINISTRATION WITH ATTACHMENTS",
+     "pages": 13
+    },
+    {
+     "filed": "12/03/2015",
+     "n": 3,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "12/03/2015",
+     "n": 4,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "12/08/2015",
+     "n": 5,
+     "code": "1106",
+     "desc": "APPOINTMENT OF RESIDENT AGENT(S) (PJM)",
+     "pages": 1
+    },
+    {
+     "filed": "12/15/2015",
+     "n": 6,
+     "code": "1104",
+     "desc": "AMENDED LIST OF INTERESTED PERSONS (PJM)",
+     "pages": 1
+    },
+    {
+     "filed": "12/15/2015",
+     "n": 7,
+     "code": "1316",
+     "desc": "AFFIDAVIT OF ATTEMPTS TO LOCATE (PJM)",
+     "pages": 1
+    },
+    {
+     "filed": "12/15/2015",
+     "n": 8,
+     "code": "1109",
+     "desc": "SMALL ESTATE NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS - PUB DATE DECEMBER 30,",
+     "pages": 2015
+    },
+    {
+     "filed": "12/15/2015",
+     "n": 9,
+     "code": "1108",
+     "desc": "ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "01/06/2016",
+     "n": 10,
+     "code": "1407",
+     "desc": "REGISTER OF WILLS CERTIFICATE OF SERVICE OF NOTICE OF APPOINTMENT (SMALL ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "01/06/2016",
+     "n": 11,
+     "code": "1246",
+     "desc": "RETURN RECEIPT FOR CERTIFIED/REGISTERED MAIL",
+     "pages": 1
+    },
+    {
+     "filed": "01/06/2016",
+     "n": 12,
+     "code": "1402",
+     "desc": "CERTIFICATE OF PUBLICATION (SMALL ESTATE)",
+     "pages": 2
+    },
+    {
+     "filed": "06/01/2017",
+     "n": 13,
+     "code": "1505",
+     "desc": "DOCUMENT DISPOSAL ACTION",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2017-06-01",
+   "interested_persons": [
+    {
+     "name": "JOHN T MARSH",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 1094,
+   "probate_age_days": 306,
+   "days_since_last_docket": 3477,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-08",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1935905654",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1935905654",
+   "title_class": "UNKNOWN",
+   "title_class_label": "Estate status 'ARCHIVED'",
+   "decedent_searched": "ROBERT WILSON MARSH"
+  }
+ ]
+}

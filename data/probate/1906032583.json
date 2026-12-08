@@ -1,0 +1,81 @@
+{
+ "account": "1906032583",
+ "estates": [
+  {
+   "estate_number": "14181",
+   "status": "CLOSED",
+   "type": "SE",
+   "date_opened": "04/20/2009",
+   "date_closed": "05/05/2009",
+   "decedent": "JOHN THOMAS DALTON",
+   "date_of_death": "3/4/2009",
+   "date_of_filing": "04/20/2009",
+   "will": "UNPROBATED",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "JOAN T. DALTON",
+     "address": "24638 TIPPETT LANE, HOLLYWOOD, MD 20636"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "04/20/2009",
+     "n": 1,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED FEBRUARY 25,",
+     "pages": 2009
+    },
+    {
+     "filed": "04/20/2009",
+     "n": 2,
+     "code": "1103",
+     "desc": "SMALL ESTATE PETITION FOR ADMINISTRATION",
+     "pages": 8
+    },
+    {
+     "filed": "04/20/2009",
+     "n": 3,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "04/20/2009",
+     "n": 4,
+     "code": "1108",
+     "desc": "ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "04/20/2009",
+     "n": 5,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    }
+   ],
+   "last_docket_activity": "2009-04-20",
+   "interested_persons": [
+    {
+     "name": "JOAN T. DALTON",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 47,
+   "probate_age_days": 15,
+   "days_since_last_docket": 6441,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-08",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1936859501",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1936859501",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "JOHN THOMAS DALTON"
+  }
+ ]
+}

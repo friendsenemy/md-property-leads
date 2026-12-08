@@ -1,0 +1,305 @@
+{
+ "account": "1906014887",
+ "estates": [
+  {
+   "estate_number": "12695",
+   "status": "CLOSED",
+   "type": "RE",
+   "date_opened": "01/13/2006",
+   "date_closed": "02/13/2007",
+   "decedent": "GEORGE ALBERT ROLFE",
+   "date_of_death": "1/2/2006",
+   "date_of_filing": "01/13/2006",
+   "will": "PROBATED",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "GEORGE SHANE ROLFE",
+     "address": "44661 STEER HORN NECK RD, HOLLYWOOD, MD 20636"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "01/13/2006",
+     "n": 1,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED MARCH 7,",
+     "pages": 2002
+    },
+    {
+     "filed": "01/13/2006",
+     "n": 2,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE",
+     "pages": 3
+    },
+    {
+     "filed": "01/13/2006",
+     "n": 3,
+     "code": "1118",
+     "desc": "CONSENT TO APPOINTMENT OF PERSONAL REPRESENTATIVE",
+     "pages": 1
+    },
+    {
+     "filed": "01/13/2006",
+     "n": 4,
+     "code": "1116",
+     "desc": "NOMINAL BOND OF PERSONAL REPRESENTATIVE",
+     "pages": 2
+    },
+    {
+     "filed": "01/13/2006",
+     "n": 5,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "01/13/2006",
+     "n": 6,
+     "code": "1101",
+     "desc": "WAIVER OF NOTICE SIGNED BY LAURA ROLFE",
+     "pages": 1
+    },
+    {
+     "filed": "01/13/2006",
+     "n": 7,
+     "code": "1114",
+     "desc": "NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS",
+     "pages": 3
+    },
+    {
+     "filed": "01/13/2006",
+     "n": 8,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER",
+     "pages": 1
+    },
+    {
+     "filed": "01/13/2006",
+     "n": 9,
+     "code": "1278",
+     "desc": "ACKNOWLEDGEMENT OF RECEIPT OR DELIVERY OF SCHEDULE OF MANDATORY FILING DEADLINES, FORMS AND INSTRUCTIONS",
+     "pages": 1
+    },
+    {
+     "filed": "01/13/2006",
+     "n": 10,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "01/13/2006",
+     "n": 11,
+     "code": "1141",
+     "desc": "ELECTION OF PERSONAL REPRESENTATIVE FOR MODIFIED ADMINISTRATION",
+     "pages": 1
+    },
+    {
+     "filed": "01/13/2006",
+     "n": 12,
+     "code": "1142",
+     "desc": "CONSENT TO ELECTION FOR MODIFIED ADMINSTRATION",
+     "pages": 1
+    },
+    {
+     "filed": "01/25/2006",
+     "n": 13,
+     "code": "1380",
+     "desc": "REGISTER OF WILLS CERTIFICATE OF SERVICE OF NOTICE OF APPOINTMENT (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "02/03/2006",
+     "n": 14,
+     "code": "1128",
+     "desc": "CLAIM AGAINST DECEDENT'S ESTATE FILED FOR ST. MARY'S HOSPITAL BY TRI-COUNTY SERVICE BUREAU, INC.",
+     "pages": 4
+    },
+    {
+     "filed": "02/03/2006",
+     "n": 15,
+     "code": "1336",
+     "desc": "RECEIPTS #18172",
+     "pages": 1
+    },
+    {
+     "filed": "02/06/2006",
+     "n": 16,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "03/15/2006",
+     "n": 17,
+     "code": "1128",
+     "desc": "CLAIM AGAINST DECEDENT'S ESTATE FILED BY CEDAR POINT FCU",
+     "pages": 2
+    },
+    {
+     "filed": "03/15/2006",
+     "n": 18,
+     "code": "1336",
+     "desc": "RECEIPTS #18422",
+     "pages": 1
+    },
+    {
+     "filed": "03/17/2006",
+     "n": 19,
+     "code": "1336",
+     "desc": "RECEIPTS #18445",
+     "pages": 1
+    },
+    {
+     "filed": "10/16/2006",
+     "n": 20,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR FINAL REPORT UNDER MODIFIED ADMINISTRATION",
+     "pages": 1
+    },
+    {
+     "filed": "11/27/2006",
+     "n": 21,
+     "code": "1432",
+     "desc": "REGISTER OF WILLS NOTICE OF REVOCATION OF MODIFIED ADMINISTRATION",
+     "pages": 1
+    },
+    {
+     "filed": "11/28/2006",
+     "n": 22,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INVENTORY",
+     "pages": 1
+    },
+    {
+     "filed": "11/30/2006",
+     "n": 23,
+     "code": "1277",
+     "desc": "NOTICE OF DELINQUENT ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "12/13/2006",
+     "n": 24,
+     "code": "1223",
+     "desc": "SATISFACTION OF CLAIM FILED BY TRI-COUNTY SERVICE BUREAU ON BEHALF OF ST. MARY'S HOSPITAL",
+     "pages": 1
+    },
+    {
+     "filed": "01/08/2007",
+     "n": 25,
+     "code": "1223",
+     "desc": "SATISFACTION OF CLAIM FILED BY CEDAR POINT FEDERAL CREDIT UNION",
+     "pages": 1
+    },
+    {
+     "filed": "01/09/2007",
+     "n": 26,
+     "code": "1130",
+     "desc": "PETITION AND ORDER FOR FUNERAL EXPENSES FILED AND APPROVED ON 2/13/07",
+     "pages": 2
+    },
+    {
+     "filed": "01/11/2007",
+     "n": 27,
+     "code": "1277",
+     "desc": "NOTICE OF DELINQUENT ESTATE FOR INVENTORY AND THE FIRST ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "01/17/2007",
+     "n": 28,
+     "code": "1122",
+     "desc": "INVENTORY",
+     "pages": 1
+    },
+    {
+     "filed": "01/17/2007",
+     "n": 29,
+     "code": "1123",
+     "desc": "INVENTORY SUPPORTING SCHEDULE A",
+     "pages": 15
+    },
+    {
+     "filed": "01/17/2007",
+     "n": 30,
+     "code": "1123",
+     "desc": "INVENTORY SUPPORTING SCHEDULE C",
+     "pages": 14
+    },
+    {
+     "filed": "01/17/2007",
+     "n": 31,
+     "code": "1123",
+     "desc": "INVENTORY SUPPORTING SCHEDULE D",
+     "pages": 3
+    },
+    {
+     "filed": "01/25/2007",
+     "n": 32,
+     "code": "1336",
+     "desc": "RECEIPTS #20086",
+     "pages": 1
+    },
+    {
+     "filed": "01/25/2007",
+     "n": 33,
+     "code": "1328",
+     "desc": "DOCUMENTATION FOR ACCOUNT",
+     "pages": 19
+    },
+    {
+     "filed": "01/25/2007",
+     "n": 34,
+     "code": "1385",
+     "desc": "FIRST AND FINAL ADMINISTRATION ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "02/13/2007",
+     "n": 35,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING THE FIRST AND FINAL ADMINISTRATION ACCOUNT (DATED JANUARY 25, 2007)",
+     "pages": 1
+    },
+    {
+     "filed": "02/13/2007",
+     "n": 36,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING THE PETITION FOR FUNERAL EXPENSES",
+     "pages": 1
+    },
+    {
+     "filed": "02/13/2007",
+     "n": 37,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING THE FIRST AND FINAL ACCOUNT",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2007-02-13",
+   "interested_persons": [
+    {
+     "name": "GEORGE SHANE ROLFE",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 11,
+   "probate_age_days": 396,
+   "days_since_last_docket": 7238,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-08",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1936862398",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1936862398",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "GEORGE A ROLFE"
+  }
+ ]
+}
