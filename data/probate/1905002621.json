@@ -1,0 +1,877 @@
+{
+ "account": "1905002621",
+ "estates": [
+  {
+   "estate_number": "19256",
+   "status": "CLOSED",
+   "type": "RE",
+   "date_opened": "03/26/2014",
+   "date_closed": "06/15/2016",
+   "decedent": "JOYCE ELAINE YOUNG",
+   "date_of_death": "3/17/2014",
+   "date_of_filing": "03/26/2014",
+   "will": "PROBATED",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "OTIS MCCLAIN BROWN",
+     "address": "2770 HAMMOCK CT, BRYANS ROAD, MD 20616"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "03/26/2014",
+     "n": 1,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE",
+     "pages": 2
+    },
+    {
+     "filed": "03/26/2014",
+     "n": 2,
+     "code": "1136",
+     "desc": "SCHEDULE A (REGULAR ESTATE)",
+     "pages": 2
+    },
+    {
+     "filed": "03/26/2014",
+     "n": 3,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "03/26/2014",
+     "n": 4,
+     "code": "1113",
+     "desc": "NOTICE OF JUDICIAL PROBATE",
+     "pages": 1
+    },
+    {
+     "filed": "03/26/2014",
+     "n": 5,
+     "code": "1101",
+     "desc": "WAIVER OF NOTICE - W. YOUNG",
+     "pages": 1
+    },
+    {
+     "filed": "03/26/2014",
+     "n": 6,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    },
+    {
+     "filed": "03/26/2014",
+     "n": 7,
+     "code": "1244",
+     "desc": "COPY OF WILL",
+     "pages": 2
+    },
+    {
+     "filed": "04/07/2014",
+     "n": 8,
+     "code": "1331",
+     "desc": "MISCELLANEOUS CORRESPONDENCE RECEIVED",
+     "pages": 1
+    },
+    {
+     "filed": "04/07/2014",
+     "n": 9,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE",
+     "pages": 2
+    },
+    {
+     "filed": "04/07/2014",
+     "n": 10,
+     "code": "1136",
+     "desc": "SCHEDULE A (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "04/07/2014",
+     "n": 11,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "04/07/2014",
+     "n": 12,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED FEB 26,",
+     "pages": 2014
+    },
+    {
+     "filed": "04/09/2014",
+     "n": 13,
+     "code": "1253",
+     "desc": "SUPPLEMENT TO PETITION FOR PROBATE",
+     "pages": 1
+    },
+    {
+     "filed": "04/14/2014",
+     "n": 14,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION (REGULAR ESTATE)- JUDICIAL",
+     "pages": 1
+    },
+    {
+     "filed": "04/15/2014",
+     "n": 16,
+     "code": "1287",
+     "desc": "MINUTES OF HEARING - 11:06:37 AM T0 11:12:42 AM",
+     "pages": 1
+    },
+    {
+     "filed": "04/22/2014",
+     "n": 18,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    },
+    {
+     "filed": "05/01/2014",
+     "n": 19,
+     "code": "1116",
+     "desc": "NOMINAL BOND OF PERSONAL REPRESENTATIVE",
+     "pages": 2
+    },
+    {
+     "filed": "05/01/2014",
+     "n": 20,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER",
+     "pages": 1
+    },
+    {
+     "filed": "05/01/2014",
+     "n": 21,
+     "code": "1114",
+     "desc": "NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS",
+     "pages": 1
+    },
+    {
+     "filed": "05/01/2014",
+     "n": 22,
+     "code": "1380",
+     "desc": "REGISTER OF WILLS CERTIFICATE OF SERVICE OF NOTICE OF APPOINTMENT (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "05/13/2014",
+     "n": 23,
+     "code": "1246",
+     "desc": "RETURN RECEIPT FOR CERTIFIED/REGISTERED MAIL-2",
+     "pages": 2
+    },
+    {
+     "filed": "05/30/2014",
+     "n": 24,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "06/27/2014",
+     "n": 25,
+     "code": "1104",
+     "desc": "AMENDED LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "06/27/2014",
+     "n": 26,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "06/27/2014",
+     "n": 27,
+     "code": "1122",
+     "desc": "INVENTORY",
+     "pages": 2
+    },
+    {
+     "filed": "07/14/2014",
+     "n": 28,
+     "code": "1128",
+     "desc": "CLAIM AGAINST DECEDENT'S ESTATE - ORIGINALLY FILED ON 07/14/2014 BY AGRICULTURE FEDERAL CREDIT UNION FOR $34,330.87",
+     "pages": 2
+    },
+    {
+     "filed": "07/15/2014",
+     "n": 29,
+     "code": "1254",
+     "desc": "NOTICE TO TAKE DEPOSITION DUCES TECUM",
+     "pages": 4
+    },
+    {
+     "filed": "07/15/2014",
+     "n": 30,
+     "code": "1254",
+     "desc": "LINE TO ISSUE SUBPOENA FOR MEDICAL RECORDS HOSPICE OF CHAS. CO.",
+     "pages": 4
+    },
+    {
+     "filed": "07/15/2014",
+     "n": 31,
+     "code": "1211",
+     "desc": "PETITION TO CAVEAT",
+     "pages": 2
+    },
+    {
+     "filed": "07/15/2014",
+     "n": 32,
+     "code": "1132",
+     "desc": "PUBLIC NOTICE OF CAVEAT",
+     "pages": 2
+    },
+    {
+     "filed": "07/15/2014",
+     "n": 33,
+     "code": "1131",
+     "desc": "NOTICE OF CAVEAT",
+     "pages": 2
+    },
+    {
+     "filed": "07/18/2014",
+     "n": 34,
+     "code": "1128",
+     "desc": "CLAIM AGAINST DECEDENT'S ESTATE - ORIGINALLY FILED ON 07/18/2014 BY AGRICULTURE FEDERAL CREDIT UNION FOR $4,471.68",
+     "pages": 3
+    },
+    {
+     "filed": "07/25/2014",
+     "n": 35,
+     "code": "1260",
+     "desc": "NOTICE OF HEARING DATE SCHEDULED FOR OCT. 7, 2014 @10.00",
+     "pages": 1
+    },
+    {
+     "filed": "07/25/2014",
+     "n": 36,
+     "code": "1284",
+     "desc": "ORDER OF COURT TO ANSWER",
+     "pages": 1
+    },
+    {
+     "filed": "07/25/2014",
+     "n": 37,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS (CAVEAT)",
+     "pages": 1
+    },
+    {
+     "filed": "07/25/2014",
+     "n": 38,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS (CAVEAT)",
+     "pages": 1
+    },
+    {
+     "filed": "07/29/2014",
+     "n": 39,
+     "code": "1128",
+     "desc": "CLAIM AGAINST DECEDENT'S ESTATE - ORIGINALLY FILED ON 07/29/2014 BY AGRICULTURE FEDERAL CREDIT UNION FOR $29,867.31",
+     "pages": 2
+    },
+    {
+     "filed": "07/29/2014",
+     "n": 40,
+     "code": "1259",
+     "desc": "SUBPOENA/SUMMONS ISSUED",
+     "pages": 1
+    },
+    {
+     "filed": "07/29/2014",
+     "n": 41,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    },
+    {
+     "filed": "08/01/2014",
+     "n": 42,
+     "code": "1214",
+     "desc": "ANSWER TO PETITION TO CAVEAT",
+     "pages": 2
+    },
+    {
+     "filed": "08/01/2014",
+     "n": 43,
+     "code": "1259",
+     "desc": "SUBPOENA/SUMMONS REQUESTED (3)",
+     "pages": 4
+    },
+    {
+     "filed": "08/05/2014",
+     "n": 44,
+     "code": "1284",
+     "desc": "ORDER OF COURT REGARDING ANSWER TO CAVEAT",
+     "pages": 1
+    },
+    {
+     "filed": "08/05/2014",
+     "n": 45,
+     "code": "1259",
+     "desc": "SUBPOENA/SUMMONS ISSUED 8/5/2014 HAND DELIVERED TO MR CARRICO FOR SERVICE",
+     "pages": 3
+    },
+    {
+     "filed": "08/05/2014",
+     "n": 46,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    },
+    {
+     "filed": "08/04/2014",
+     "n": 47,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION (PUBLIC NOTICE OF CAVEAT)",
+     "pages": 1
+    },
+    {
+     "filed": "08/15/2014",
+     "n": 48,
+     "code": "1244",
+     "desc": "MISCELLANEOUS MATTERS (PERMANENT RETENTION ITEMS ONLY)",
+     "pages": 3
+    },
+    {
+     "filed": "08/20/2014",
+     "n": 49,
+     "code": "1312",
+     "desc": "CHANGE OF ADDRESS - OTIS BROWN, SR.",
+     "pages": 1
+    },
+    {
+     "filed": "08/20/2014",
+     "n": 50,
+     "code": "1128",
+     "desc": "CLAIM AGAINST DECEDENT'S ESTATE - ORIGINALLY FILED ON 08/20/2014 BY AGRICULTURE FEDERAL CREDIT UNION FOR $28,705.53",
+     "pages": 3
+    },
+    {
+     "filed": "09/03/2014",
+     "n": 51,
+     "code": "1382",
+     "desc": "INVENTORY AMENDED",
+     "pages": 5
+    },
+    {
+     "filed": "09/29/2014",
+     "n": 52,
+     "code": "1202",
+     "desc": "MOTION TO WITHDRAW AS ATTORNEY BY WILMER TICER",
+     "pages": 3
+    },
+    {
+     "filed": "09/30/2014",
+     "n": 53,
+     "code": "1284",
+     "desc": "ORDER OF COURT  APPROVING MOTION TO WITHDRAW",
+     "pages": 1
+    },
+    {
+     "filed": "09/30/2014",
+     "n": 54,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    },
+    {
+     "filed": "10/07/2014",
+     "n": 56,
+     "code": "1287",
+     "desc": "MINUTES OF HEARING - 10:05.50 A.M. TO 10:09.18 A.M.",
+     "pages": 1
+    },
+    {
+     "filed": "10/07/2014",
+     "n": 57,
+     "code": "1284",
+     "desc": "ORDER OF COURT ISSUED DISMISSING CAVEAT AND STATING THAT THE WILL DATED 2/26/2014 REMAINS IN FULL EFFECT",
+     "pages": 1
+    },
+    {
+     "filed": "10/07/2014",
+     "n": 58,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    },
+    {
+     "filed": "10/10/2014",
+     "n": 59,
+     "code": "1331",
+     "desc": "MISCELLANEOUS CORRESPONDENCE RECEIVED",
+     "pages": 1
+    },
+    {
+     "filed": "10/10/2014",
+     "n": 60,
+     "code": "1129",
+     "desc": "NOTICE OF DISALLOWANCE",
+     "pages": 1
+    },
+    {
+     "filed": "10/10/2014",
+     "n": 61,
+     "code": "1129",
+     "desc": "NOTICE OF DISALLOWANCE",
+     "pages": 2
+    },
+    {
+     "filed": "10/21/2014",
+     "n": 62,
+     "code": "1259",
+     "desc": "SUBPOENA/SUMMONS ISSUED",
+     "pages": 1
+    },
+    {
+     "filed": "10/21/2014",
+     "n": 63,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    },
+    {
+     "filed": "01/05/2015",
+     "n": 64,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR FIRST ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "01/30/2015",
+     "n": 65,
+     "code": "1331",
+     "desc": "MISCELLANEOUS CORRESPONDENCE RECEIVED FROM WILLIAM YOUNG-LIST OF PERSONAL BELONGINGS CLAIMED BY WILLIAM YOUNG",
+     "pages": 1
+    },
+    {
+     "filed": "02/19/2015",
+     "n": 66,
+     "code": "1128",
+     "desc": "CLAIM AGAINST DECEDENT'S ESTATE - ORIGINALLY FILED ON 02/19/2015 BY AGRICULTURE FEDERAL CREDIT UNION FOR $16,355.25",
+     "pages": 2
+    },
+    {
+     "filed": "02/27/2015",
+     "n": 67,
+     "code": "1261",
+     "desc": "ORDER TO SHOW CAUSE WHY PERSONAL REPRESENTATIVE SHOULD NOT BE REMOVED FOR FAILURE TO FILE THE ACCOUNT HEARING SCHEDULED FOR 24 MARCH 2015 @ 1:20 PM",
+     "pages": 1
+    },
+    {
+     "filed": "02/27/2015",
+     "n": 68,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    },
+    {
+     "filed": "03/09/2015",
+     "n": 69,
+     "code": "1331",
+     "desc": "MISCELLANEOUS CORRESPONDENCE RECEIVED FROM RUDOLF A CARRICO, JR., ATTORNEY REGARDING LIST OF PROPERTY FROM WILLIAM YOUNG",
+     "pages": 1
+    },
+    {
+     "filed": "03/20/2015",
+     "n": 70,
+     "code": "1261",
+     "desc": "RESCHEDULED ORDER TO SHOW CAUSE WHY PERSONAL REPRESENTATIVE SHOULD NOT BE REMOVED FOR FAILURE TO FILE ACCOUNT HEARING SCHEDULED FOR APRIL 7,",
+     "pages": 2015
+    },
+    {
+     "filed": "03/20/2015",
+     "n": 71,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    },
+    {
+     "filed": "04/08/2015",
+     "n": 72,
+     "code": "1312",
+     "desc": "CHANGE OF ADDRESS FOR OTIS BROWN",
+     "pages": 1
+    },
+    {
+     "filed": "04/07/2015",
+     "n": 74,
+     "code": "1287",
+     "desc": "MINUTES OF HEARING - 11:02.18-11:17.59",
+     "pages": 1
+    },
+    {
+     "filed": "04/07/2015",
+     "n": 75,
+     "code": "1284",
+     "desc": "ORDER OF COURT REGARDING HEARING HELD",
+     "pages": 1
+    },
+    {
+     "filed": "04/07/2015",
+     "n": 76,
+     "code": "1333",
+     "desc": "EXHIBITS",
+     "pages": 2
+    },
+    {
+     "filed": "04/07/2015",
+     "n": 77,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    },
+    {
+     "filed": "04/07/2015",
+     "n": 78,
+     "code": "1244",
+     "desc": "FIRST AND FINAL ACCOUNT",
+     "pages": 5
+    },
+    {
+     "filed": "04/07/2015",
+     "n": 79,
+     "code": "1245",
+     "desc": "PETITION FOR ATTORNEY'S FEE",
+     "pages": 6
+    },
+    {
+     "filed": "04/10/2015",
+     "n": 80,
+     "code": "1129",
+     "desc": "NOTICE OF DISALLOWANCE",
+     "pages": 2
+    },
+    {
+     "filed": "04/13/2015",
+     "n": 81,
+     "code": "1332",
+     "desc": "GENERAL CORRESPONDENCE OF ROW",
+     "pages": 1
+    },
+    {
+     "filed": "04/15/2015",
+     "n": 82,
+     "code": "1331",
+     "desc": "MISCELLANEOUS CORRESPONDENCE RECEIVED",
+     "pages": 1
+    },
+    {
+     "filed": "04/20/2015",
+     "n": 83,
+     "code": "1332",
+     "desc": "GENERAL CORRESPONDENCE OF ROW",
+     "pages": 1
+    },
+    {
+     "filed": "04/22/2015",
+     "n": 84,
+     "code": "1129",
+     "desc": "NOTICE OF DISALLOWANCE AGRICULTURE FED CU 28,705.53",
+     "pages": 1
+    },
+    {
+     "filed": "04/22/2015",
+     "n": 85,
+     "code": "1129",
+     "desc": "NOTICE OF DISALLOWANCE AGRICULTURE FED CU 16,355.25",
+     "pages": 1
+    },
+    {
+     "filed": "04/24/2015",
+     "n": 86,
+     "code": "1122",
+     "desc": "SECOND AMENDED INVENTORY",
+     "pages": 5
+    },
+    {
+     "filed": "04/24/2015",
+     "n": 87,
+     "code": "1244",
+     "desc": "CORRECTED FIRST AND FINAL ACCOUNT",
+     "pages": 5
+    },
+    {
+     "filed": "04/24/2015",
+     "n": 88,
+     "code": "1245",
+     "desc": "PETITION FOR ATTORNEY'S FEE",
+     "pages": 4
+    },
+    {
+     "filed": "05/28/2015",
+     "n": 89,
+     "code": "1244",
+     "desc": "MORTGAGE INFORMATION",
+     "pages": 2
+    },
+    {
+     "filed": "07/23/2015",
+     "n": 90,
+     "code": "1385",
+     "desc": "AMENDED FIRST AND FINAL ACCOUNT",
+     "pages": 5
+    },
+    {
+     "filed": "07/23/2015",
+     "n": 91,
+     "code": "1245",
+     "desc": "PETITION FOR ATTORNEY'S FEE",
+     "pages": 5
+    },
+    {
+     "filed": "08/04/2015",
+     "n": 92,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING FINAL ACCOUNT (DATED JULY 23, 2015)",
+     "pages": 1
+    },
+    {
+     "filed": "08/04/2015",
+     "n": 93,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING COUNSEL FEES",
+     "pages": 1
+    },
+    {
+     "filed": "08/04/2015",
+     "n": 94,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    },
+    {
+     "filed": "08/21/2015",
+     "n": 95,
+     "code": "1253",
+     "desc": "MOTION FOR APPROPRIATE RELIEF AS TO THE DISTRIBUTION AND MOTION FOR AUTHORIZATION TO SELL REAL PROPERTY",
+     "pages": 3
+    },
+    {
+     "filed": "08/21/2015",
+     "n": 96,
+     "code": "1276",
+     "desc": "OBJECTION/OPPOSITION/EXCEPTIONS TO FIRST AND FINAL ACCOUNTING",
+     "pages": 3
+    },
+    {
+     "filed": "09/15/2015",
+     "n": 97,
+     "code": "1260",
+     "desc": "NOTICE OF HEARING DATE SCHEDULED FOR 10/20/2015",
+     "pages": 1
+    },
+    {
+     "filed": "09/15/2015",
+     "n": 98,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    },
+    {
+     "filed": "10/14/2015",
+     "n": 99,
+     "code": "1244",
+     "desc": "REQUEST FOR COPIES BY DAVID THOMAS",
+     "pages": 1
+    },
+    {
+     "filed": "10/20/2015",
+     "n": 100,
+     "code": "1253",
+     "desc": "MOTION  FOR APPROPRIATE RELIEF FILED BY DON ZIMMERMAN ATTY FOR OTIS BROWN",
+     "pages": 8
+    },
+    {
+     "filed": "10/20/2015",
+     "n": 102,
+     "code": "1287",
+     "desc": "MINUTES OF HEARING -11:13.27-11:25.48",
+     "pages": 1
+    },
+    {
+     "filed": "10/21/2015",
+     "n": 103,
+     "code": "1331",
+     "desc": "MISCELLANEOUS CORRESPONDENCE RECEIVED",
+     "pages": 2
+    },
+    {
+     "filed": "10/27/2015",
+     "n": 104,
+     "code": "1284",
+     "desc": "ORDER OF COURT DATED OCTOBER 27,",
+     "pages": 2015
+    },
+    {
+     "filed": "10/28/2015",
+     "n": 105,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    },
+    {
+     "filed": "12/18/2015",
+     "n": 106,
+     "code": "1331",
+     "desc": "LETTER FROM MR CARRICO REGARDING TOTAL EXPENSES DUE TO MR CARRICO REGARDING THE ESTATE",
+     "pages": 4
+    },
+    {
+     "filed": "01/20/2016",
+     "n": 107,
+     "code": "1254",
+     "desc": "LINE TO HAVE THE COURT AUTHORIZE THE SALE OF REAL PROPERTY",
+     "pages": 1
+    },
+    {
+     "filed": "02/02/2016",
+     "n": 108,
+     "code": "1284",
+     "desc": "ORDER OF COURT AUTHORIZING THE SALE OF REAL PROPERTY",
+     "pages": 1
+    },
+    {
+     "filed": "02/02/2016",
+     "n": 109,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    },
+    {
+     "filed": "05/09/2016",
+     "n": 110,
+     "code": "1385",
+     "desc": "SECOND AMENDED FINAL ACCOUNT",
+     "pages": 5
+    },
+    {
+     "filed": "05/09/2016",
+     "n": 111,
+     "code": "1245",
+     "desc": "PETITION FOR ATTORNEY'S FEE",
+     "pages": 6
+    },
+    {
+     "filed": "05/09/2016",
+     "n": 112,
+     "code": "1300",
+     "desc": "REQUEST TO TERMINATE SERVICES OF PERSONAL REPRESENTATIVE AND/OR SUCCESSOR PERSONAL REPRESENTATIVE AND APPOINT OTIS M. BROWN AS PERSONAL REPRESENTATIVE",
+     "pages": 2
+    },
+    {
+     "filed": "05/16/2016",
+     "n": 113,
+     "code": "1245",
+     "desc": "PETITION FOR ATTORNEY'S FEE",
+     "pages": 6
+    },
+    {
+     "filed": "05/16/2016",
+     "n": 114,
+     "code": "1385",
+     "desc": "SECOND AMENDED FINAL ACCOUNT",
+     "pages": 5
+    },
+    {
+     "filed": "06/14/2016",
+     "n": 115,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING FINAL ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "06/14/2016",
+     "n": 116,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING COUNSEL FEES",
+     "pages": 1
+    },
+    {
+     "filed": "06/14/2016",
+     "n": 117,
+     "code": "1284",
+     "desc": "ORDER OF COURT SEE NOTE IN FILE LOG DATED 6/15/2016",
+     "pages": 1
+    },
+    {
+     "filed": "06/14/2016",
+     "n": 118,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    },
+    {
+     "filed": "12/22/2022",
+     "n": 119,
+     "code": "1382",
+     "desc": "INVENTORY SUPPLEMENTAL",
+     "pages": 4
+    },
+    {
+     "filed": "12/22/2022",
+     "n": 120,
+     "code": "1385",
+     "desc": "SUPPLEMENTAL AND FINAL ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "12/22/2022",
+     "n": 121,
+     "code": "1244",
+     "desc": "FAX COVER SHEET TO ARCHIVES",
+     "pages": 1
+    },
+    {
+     "filed": "01/24/2023",
+     "n": 122,
+     "code": "1388",
+     "desc": "SUPPLEMENTAL FINAL ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "01/24/2023",
+     "n": 123,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2023-01-24",
+   "interested_persons": [
+    {
+     "name": "OTIS MCCLAIN BROWN",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    },
+    {
+     "name": "WILLIAM YOUNG-LIST OF PERSONAL BELONGINGS CLAIMED BY WILLIAM YOUNG",
+     "role": "CORRESPONDENT",
+     "source": "docket 65"
+    }
+   ],
+   "death_to_probate_days": 9,
+   "probate_age_days": 812,
+   "days_since_last_docket": 1415,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-09",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1936943042",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1936943042",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "JOYCE E YOUNG"
+  }
+ ]
+}

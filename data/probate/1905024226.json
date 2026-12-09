@@ -1,0 +1,531 @@
+{
+ "account": "1905024226",
+ "estates": [
+  {
+   "estate_number": "86956",
+   "status": "CLOSED",
+   "type": "RE",
+   "date_opened": "03/07/2011",
+   "date_closed": "04/10/2014",
+   "decedent": "MARCO A DECESARIS JR",
+   "date_of_death": "2/6/2011",
+   "date_of_filing": "03/07/2011",
+   "will": "PROBATED",
+   "aliases": "",
+   "attorney": "STEVEN T CAIN [P.O. BOX 74, UPPER MARLBORO, MD 20773]",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "ALBERT  DECESARIS",
+     "address": "3930 PARK PLACE, HUNTINGTOWN, MD 20639"
+    },
+    {
+     "name": "THERESA D MYERS",
+     "address": "1720 EDINBURGH LANE, DUNKIRK, MD 20754"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "03/07/2011",
+     "n": 1,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED 11/17/1999",
+     "pages": 11
+    },
+    {
+     "filed": "03/07/2011",
+     "n": 2,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE",
+     "pages": 3
+    },
+    {
+     "filed": "03/07/2011",
+     "n": 3,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 2
+    },
+    {
+     "filed": "03/08/2011",
+     "n": 4,
+     "code": "1274",
+     "desc": "REGISTER OF WILLS MEMORANDUM- ADDITIONAL REQUIREMENT",
+     "pages": 1
+    },
+    {
+     "filed": "03/09/2011",
+     "n": 5,
+     "code": "1116",
+     "desc": "NOMINAL BOND OF PERSONAL REPRESENTATIVE",
+     "pages": 2
+    },
+    {
+     "filed": "03/09/2011",
+     "n": 6,
+     "code": "1114",
+     "desc": "NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS",
+     "pages": 1
+    },
+    {
+     "filed": "03/09/2011",
+     "n": 7,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER",
+     "pages": 1
+    },
+    {
+     "filed": "03/09/2011",
+     "n": 8,
+     "code": "1278",
+     "desc": "SCHEDULE OF MANDATORY FILING DEADLINES",
+     "pages": 1
+    },
+    {
+     "filed": "03/15/2011",
+     "n": 9,
+     "code": "1425",
+     "desc": "PURPORTED CODICIL DATED 12/112/2008",
+     "pages": 2
+    },
+    {
+     "filed": "04/18/2011",
+     "n": 10,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "05/10/2011",
+     "n": 11,
+     "code": "1380",
+     "desc": "ROW CERTIFICATE OF SERVICE OF NOTICE OF APPOINTMENT (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "05/10/2011",
+     "n": 12,
+     "code": "1302",
+     "desc": "REMINDER NOTICE ISSUED",
+     "pages": 1
+    },
+    {
+     "filed": "06/22/2011",
+     "n": 13,
+     "code": "1261",
+     "desc": "ORDER TO SHOW CAUSE  PERSONAL REPRESENTATIVE FOR INVENTORY AND INFORMATION REPORT   HEARING SCHEDULED FOR 09/27/2011",
+     "pages": 1
+    },
+    {
+     "filed": "06/28/2011",
+     "n": 14,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 2
+    },
+    {
+     "filed": "09/21/2011",
+     "n": 15,
+     "code": "1122",
+     "desc": "INVENTORY",
+     "pages": 37
+    },
+    {
+     "filed": "09/21/2011",
+     "n": 16,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "09/21/2011",
+     "n": 17,
+     "code": "1383",
+     "desc": "FIRST ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "10/05/2011",
+     "n": 18,
+     "code": "1389",
+     "desc": "REGISTER OF WILLS AUDIT REQUEST",
+     "pages": 1
+    },
+    {
+     "filed": "11/03/2011",
+     "n": 19,
+     "code": "1253",
+     "desc": "MOTION TO WAIVE FORMAL APPRAISAL",
+     "pages": 4
+    },
+    {
+     "filed": "11/03/2011",
+     "n": 20,
+     "code": "1384",
+     "desc": "AMENDED FIRST ACCOUNT",
+     "pages": 4
+    },
+    {
+     "filed": "11/03/2011",
+     "n": 21,
+     "code": "1382",
+     "desc": "INVENTORY AMENDED",
+     "pages": 1
+    },
+    {
+     "filed": "11/04/2011",
+     "n": 22,
+     "code": "1389",
+     "desc": "REGISTER OF WILLS AUDIT REQUEST",
+     "pages": 1
+    },
+    {
+     "filed": "11/08/2011",
+     "n": 23,
+     "code": "1331",
+     "desc": "CORRESPONDENCE RECEIVED",
+     "pages": 1
+    },
+    {
+     "filed": "11/17/2011",
+     "n": 24,
+     "code": "1307",
+     "desc": "REGISTER OF WILLS' MEMORANDUM",
+     "pages": 1
+    },
+    {
+     "filed": "11/17/2011",
+     "n": 25,
+     "code": "1284",
+     "desc": "ORDER OF COURT THAT THE MOTION IS GRANTED.",
+     "pages": 1
+    },
+    {
+     "filed": "11/17/2011",
+     "n": 26,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING AMENDED FIRST ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "11/21/2011",
+     "n": 27,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 4
+    },
+    {
+     "filed": "12/14/2011",
+     "n": 28,
+     "code": "1245",
+     "desc": "PETITION FOR ATTORNEY'S FEE",
+     "pages": 2
+    },
+    {
+     "filed": "01/04/2012",
+     "n": 29,
+     "code": "1307",
+     "desc": "REGISTER OF WILLS' MEMORANDUM",
+     "pages": 1
+    },
+    {
+     "filed": "01/04/2012",
+     "n": 30,
+     "code": "1307",
+     "desc": "REGISTER OF WILLS' MEMORANDUM",
+     "pages": 1
+    },
+    {
+     "filed": "01/04/2012",
+     "n": 31,
+     "code": "1284",
+     "desc": "ORDER OF COURT GRANTING ATTY FEES",
+     "pages": 1
+    },
+    {
+     "filed": "01/09/2012",
+     "n": 32,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 3
+    },
+    {
+     "filed": "04/17/2012",
+     "n": 33,
+     "code": "1302",
+     "desc": "REMINDER NOTICE ISSUED",
+     "pages": 1
+    },
+    {
+     "filed": "05/15/2012",
+     "n": 34,
+     "code": "1383",
+     "desc": "SECOND ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "05/18/2012",
+     "n": 35,
+     "code": "1389",
+     "desc": "REGISTER OF WILLS AUDIT REQUEST",
+     "pages": 2
+    },
+    {
+     "filed": "06/18/2012",
+     "n": 36,
+     "code": "1389",
+     "desc": "REGISTER OF WILLS AUDIT REQUEST- 2ND REQUEST",
+     "pages": 1
+    },
+    {
+     "filed": "07/19/2012",
+     "n": 37,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING 2ND ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "07/23/2012",
+     "n": 38,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 3
+    },
+    {
+     "filed": "07/25/2012",
+     "n": 39,
+     "code": "1312",
+     "desc": "CHANGE OF ADDRESS",
+     "pages": 1
+    },
+    {
+     "filed": "12/20/2012",
+     "n": 40,
+     "code": "1302",
+     "desc": "REMINDER NOTICE ISSUED",
+     "pages": 1
+    },
+    {
+     "filed": "01/18/2013",
+     "n": 41,
+     "code": "1383",
+     "desc": "THIRD ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "02/06/2013",
+     "n": 42,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING 3RD ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "02/08/2013",
+     "n": 43,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 3
+    },
+    {
+     "filed": "07/08/2013",
+     "n": 44,
+     "code": "1302",
+     "desc": "REMINDER NOTICE ISSUED",
+     "pages": 1
+    },
+    {
+     "filed": "09/03/2013",
+     "n": 45,
+     "code": "1261",
+     "desc": "ORDER TO SHOW CAUSE  PERSONAL REPRESENTATIVE FOR ACCOUNT   HEARING SCHEDULED FOR 10/16/2013",
+     "pages": 1
+    },
+    {
+     "filed": "09/06/2013",
+     "n": 46,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 2
+    },
+    {
+     "filed": "10/10/2013",
+     "n": 47,
+     "code": "1383",
+     "desc": "FOURTH ACCOUNT",
+     "pages": 4
+    },
+    {
+     "filed": "10/30/2013",
+     "n": 48,
+     "code": "1328",
+     "desc": "DOCUMENTATION FOR ACCOUNT",
+     "pages": 48
+    },
+    {
+     "filed": "10/30/2013",
+     "n": 49,
+     "code": "1280",
+     "desc": "REGISTER OF WILLS NOTICE TO AMEND, COMPLETE OR CORRECT ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "01/02/2014",
+     "n": 50,
+     "code": "1261",
+     "desc": "ORDER TO SHOW CAUSE  PERSONAL REPRESENTATIVE FOR CORRECTED ACCOUNT   HEARING SCHEDULED FOR 02/18/2014",
+     "pages": 1
+    },
+    {
+     "filed": "01/07/2014",
+     "n": 51,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 2
+    },
+    {
+     "filed": "02/11/2014",
+     "n": 52,
+     "code": "1384",
+     "desc": "AMENDED FOURTH AND FINAL ACCOUNT ACCOUNT",
+     "pages": 4
+    },
+    {
+     "filed": "02/11/2014",
+     "n": 53,
+     "code": "1245",
+     "desc": "PETITION FOR ATTORNEY'S FEES AND PERSONAL REPRESENTATIVE'S COMMISSION",
+     "pages": 5
+    },
+    {
+     "filed": "02/11/2014",
+     "n": 54,
+     "code": "1328",
+     "desc": "DOCUMENTATION FOR ACCOUNT",
+     "pages": 8
+    },
+    {
+     "filed": "02/21/2014",
+     "n": 55,
+     "code": "1280",
+     "desc": "REGISTER OF WILLS NOTICE TO AMEND, COMPLETE OR CORRECT ACCOUNT",
+     "pages": 4
+    },
+    {
+     "filed": "03/20/2014",
+     "n": 56,
+     "code": "1384",
+     "desc": "2ND AMENDED FOURTH AND FINAL ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "03/20/2014",
+     "n": 57,
+     "code": "1253",
+     "desc": "PETITION FOR POST-SALE APPROVA OF THE SALES OF THE REAL ESTATE BELOW THEIR PREVIOUSLY APPRAISED VALUES",
+     "pages": 10
+    },
+    {
+     "filed": "03/20/2014",
+     "n": 58,
+     "code": "1328",
+     "desc": "DOCUMENTATION FOR ACCOUNT",
+     "pages": 13
+    },
+    {
+     "filed": "03/21/2014",
+     "n": 59,
+     "code": "1389",
+     "desc": "REGISTER OF WILLS AUDIT REQUEST",
+     "pages": 2
+    },
+    {
+     "filed": "03/27/2014",
+     "n": 60,
+     "code": "1328",
+     "desc": "DOCUMENTATION FOR ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "03/27/2014",
+     "n": 61,
+     "code": "1286",
+     "desc": "ANSWER TO AUDIT REQUEST",
+     "pages": 1
+    },
+    {
+     "filed": "04/09/2014",
+     "n": 62,
+     "code": "1310",
+     "desc": "COURT COSTS/FEES REFUND FORM",
+     "pages": 6
+    },
+    {
+     "filed": "04/10/2014",
+     "n": 63,
+     "code": "1307",
+     "desc": "REGISTER OF WILLS' MEMORANDUM",
+     "pages": 2
+    },
+    {
+     "filed": "04/10/2014",
+     "n": 64,
+     "code": "1307",
+     "desc": "REGISTER OF WILLS' MEMORANDUM",
+     "pages": 1
+    },
+    {
+     "filed": "04/10/2014",
+     "n": 65,
+     "code": "1284",
+     "desc": "ORDER OF COURT GRANTING PR'S COMMISSION",
+     "pages": 1
+    },
+    {
+     "filed": "04/10/2014",
+     "n": 66,
+     "code": "1284",
+     "desc": "ORDER OF COURT THAT THE PETITION IS APPROVED , THAT THE 2ND AMENDED FOURTH AND FINAL ACCOUNT IS APPROVED",
+     "pages": 1
+    },
+    {
+     "filed": "04/10/2014",
+     "n": 67,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING 2ND AMENDED 4TH AND  FINAL ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "04/16/2014",
+     "n": 68,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 4
+    }
+   ],
+   "last_docket_activity": "2014-04-16",
+   "interested_persons": [
+    {
+     "name": "ALBERT DECESARIS",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    },
+    {
+     "name": "THERESA D MYERS",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 29,
+   "probate_age_days": 1130,
+   "days_since_last_docket": 4620,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-09",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1937321690",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1937321690",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "MARCO A DECESARIS"
+  }
+ ]
+}
