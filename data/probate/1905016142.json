@@ -1,0 +1,81 @@
+{
+ "account": "1905016142",
+ "estates": [
+  {
+   "estate_number": "16288",
+   "status": "CLOSED",
+   "type": "SE",
+   "date_opened": "09/11/2013",
+   "date_closed": "09/11/2013",
+   "decedent": "EARL AMBROSE SAGE",
+   "date_of_death": "8/15/2012",
+   "date_of_filing": "09/11/2013",
+   "will": "NO WILL",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "CAROLYN S. SAGE",
+     "address": "29821 OAK ROAD, MECHANICSVILLE, MD 20659"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "09/11/2013",
+     "n": 1,
+     "code": "1103",
+     "desc": "SMALL ESTATE PETITION FOR ADMINISTRATION",
+     "pages": 5
+    },
+    {
+     "filed": "09/11/2013",
+     "n": 2,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "09/11/2013",
+     "n": 3,
+     "code": "1108",
+     "desc": "ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "09/11/2013",
+     "n": 4,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "05/28/2024",
+     "n": 5,
+     "code": "1223",
+     "desc": "SATISFACTION OF CLAIM FILED BY FIRST NATIONAL BANK OF OMAHA FOR THE AMOUNT OF $871.87",
+     "pages": 2
+    }
+   ],
+   "last_docket_activity": "2024-05-28",
+   "interested_persons": [
+    {
+     "name": "CAROLYN S. SAGE",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 392,
+   "probate_age_days": 0,
+   "days_since_last_docket": 926,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-10",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1938303540",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1938303540",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "EARL A SAGE"
+  }
+ ]
+}
