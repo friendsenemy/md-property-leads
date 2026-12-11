@@ -1,9 +1,11 @@
 {
- "generated_at": "2026-12-10T00:35:50+00:00",
+ "generated_at": "2026-12-11T02:59:01+00:00",
  "note": "Fire / vacancy / code-enforcement / foreclosure-registry signals matched to SDAT parcels. A block-level fire lists every candidate parcel and is never a confirmed match.",
  "sources": {
   "osfm": {
-   "fetched": 0
+   "fetched": 9,
+   "matched": 6,
+   "non_residential": 2
   },
   "baltimore_city": {
    "fetched": 0
@@ -13,16 +15,16 @@
    "matched": 295
   },
   "prince_georges": {
-   "fetched": 5072,
-   "matched": 4990
+   "fetched": 5061,
+   "matched": 4980
   },
   "charles_code": {
    "fetched": 2367,
    "matched": 2350
   },
   "accela_code": {
-   "fetched": 11017,
-   "matched": 9424
+   "fetched": 11019,
+   "matched": 9427
   },
   "water_usage": {
    "fetched": 2045,
@@ -30,22 +32,155 @@
    "bare_lot": 78
   }
  },
- "accounts": 14968,
+ "accounts": 14969,
  "kinds": {
   "CODE_VIOLATIONS": 3183,
   "DEMO_PERMIT": 240,
+  "FIRE": 6,
   "FIRE_REPAIR_PERMIT": 1,
-  "FORECLOSURE_REGISTRY": 4992,
-  "NUISANCE_CASE": 3572,
+  "FORECLOSURE_REGISTRY": 4982,
+  "NUISANCE_CASE": 3573,
   "REPEAT_CODE_CASES": 3911,
   "VACANT_NOTICE": 378,
   "WATER_SHUTOFF": 74,
   "ZERO_WATER_USAGE": 1678,
-  "ZONING_CASE": 966,
+  "ZONING_CASE": 968,
   "STALE_TAX_CERT": 596,
   "ZOMBIE_DOT": 10
  },
  "by_account": {
+  "0802016451": [
+   {
+    "kind": "FIRE",
+    "source": "MD State Fire Marshal",
+    "url": "https://firemarshal.maryland.gov/news/investigation-reveals-pattern-fires-residence-shared-96-year-old-mother",
+    "date": "2026-04-10",
+    "published": "2026-04-10",
+    "county": "Cecil",
+    "address": "1100 Middleneck Road",
+    "precision": "block",
+    "detail": "Investigation Reveals Pattern of Fires at Residence Shared with 96-Year-Old Mother",
+    "loss": 1000.0,
+    "residential": true,
+    "fatal": false,
+    "vacant_at_fire": false,
+    "cause": null,
+    "matched_address": "1151 MIDDLENECK RD",
+    "candidates": 1,
+    "days_since": 245,
+    "cooling": false
+   }
+  ],
+  "1007169418": [
+   {
+    "kind": "FIRE",
+    "source": "MD State Fire Marshal",
+    "url": "https://firemarshal.maryland.gov/news/cambridge-man-arrested-2025-arson",
+    "date": "2026-03-19",
+    "published": "2026-03-19",
+    "county": "Dorchester",
+    "address": "510 Academy Street",
+    "precision": "exact",
+    "detail": "Cambridge Man Arrested for 2025 Arson",
+    "loss": 250000.0,
+    "residential": true,
+    "fatal": false,
+    "vacant_at_fire": false,
+    "cause": null,
+    "matched_address": "510 ACADEMY ST",
+    "candidates": 1,
+    "days_since": 267,
+    "cooling": false
+   }
+  ],
+  "2203031209": [
+   {
+    "kind": "FIRE",
+    "source": "MD State Fire Marshal",
+    "url": "https://firemarshal.maryland.gov/news/woman-succumbs-injuries-after-hagerstown-house-fire-teen-remains-hospitalized",
+    "date": "2026-03-17",
+    "published": "2026-03-17",
+    "county": "Washington",
+    "address": "145 S. Prospect Street",
+    "precision": "exact",
+    "detail": "Woman Succumbs to Injuries After Hagerstown House Fire; Teen Remains Hospitalized",
+    "loss": null,
+    "residential": true,
+    "fatal": false,
+    "vacant_at_fire": false,
+    "cause": null,
+    "matched_address": "145 S PROSPECT ST",
+    "candidates": 1,
+    "days_since": 269,
+    "cooling": false
+   }
+  ],
+  "1306013740": [
+   {
+    "kind": "FIRE",
+    "source": "MD State Fire Marshal",
+    "url": "https://firemarshal.maryland.gov/news/early-morning-house-fire-claims-two-lives-harford-county",
+    "date": "2026-03-11",
+    "published": "2026-03-11",
+    "county": "Harford",
+    "address": "860 Erie Street",
+    "precision": "exact",
+    "detail": "Early Morning House Fire Claims Two Lives in Harford County",
+    "loss": null,
+    "residential": true,
+    "fatal": false,
+    "vacant_at_fire": false,
+    "cause": null,
+    "matched_address": "860 ERIE ST",
+    "candidates": 1,
+    "days_since": 275,
+    "cooling": false
+   }
+  ],
+  "1905015383": [
+   {
+    "kind": "FIRE",
+    "source": "MD State Fire Marshal",
+    "url": "https://firemarshal.maryland.gov/news/mechanicsville-house-fire-claims-life-69-year-old-woman",
+    "date": "2026-02-20",
+    "published": "2026-02-20",
+    "county": "St. Mary's",
+    "address": "39580 Walnut Circle",
+    "precision": "exact",
+    "detail": "Mechanicsville House Fire Claims Life of 69-Year-Old Woman",
+    "loss": null,
+    "residential": true,
+    "fatal": true,
+    "vacant_at_fire": false,
+    "cause": null,
+    "matched_address": "39580 WALNUT CIR",
+    "candidates": 1,
+    "days_since": 294,
+    "cooling": false
+   }
+  ],
+  "1507011415": [
+   {
+    "kind": "FIRE",
+    "source": "MD State Fire Marshal",
+    "url": "https://firemarshal.maryland.gov/news/fatal-house-explosion-under-investigation-kent-county",
+    "date": "2026-02-14",
+    "published": "2026-02-15",
+    "county": "Kent",
+    "address": "6904 Pentridge Court",
+    "precision": "exact",
+    "detail": "Fatal House Explosion Under Investigation in Kent County",
+    "loss": 2000000.0,
+    "residential": true,
+    "fatal": true,
+    "vacant_at_fire": false,
+    "cause": null,
+    "matched_address": "6904 PENTRIDGE LN",
+    "candidates": 1,
+    "days_since": 300,
+    "cooling": false
+   }
+  ],
   "161300952388": [
    {
     "kind": "CODE_VIOLATIONS",
@@ -2703,7 +2838,7 @@
     "county": "Montgomery",
     "address": "4601 S CHELSEA LN",
     "precision": "exact",
-    "detail": "Permit 1159156 \u00b7 Issued \u00b7 DEMOLISH \u00b7 Single Family Dwelling",
+    "detail": "Permit 1159156 \u00b7 Finaled \u00b7 DEMOLISH \u00b7 Single Family Dwelling",
     "ref": "1159156",
     "residential": true,
     "matched_address": "4601 S CHELSEA LN",
@@ -3739,7 +3874,7 @@
     "county": "Montgomery",
     "address": "11418 MAPLEVIEW DR",
     "precision": "exact",
-    "detail": "Permit 1169747 \u00b7 Open \u00b7 DEMOLISH \u00b7 Single Family Dwelling",
+    "detail": "Permit 1169747 \u00b7 Issued \u00b7 DEMOLISH \u00b7 Single Family Dwelling",
     "ref": "1169747",
     "residential": true,
     "matched_address": "11418 MAPLEVIEW DR",
@@ -4890,222 +5025,6 @@
     "candidates": 1
    }
   ],
-  "17062803898": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-13",
-    "county": "Prince George's",
-    "address": "6802 Amber  HL",
-    "precision": "exact",
-    "detail": "Registered 2024-12-13 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "1706280",
-    "residential": true,
-    "matched_address": "6802 AMBER HILL CT",
-    "candidates": 1
-   },
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-10",
-    "county": "Prince George's",
-    "address": "6802  Amber  HL",
-    "precision": "exact",
-    "detail": "Registered 2024-12-10 \u00b7 occupied: Unavailable \u00b7 Unavailable",
-    "ref": "2803898",
-    "residential": false,
-    "matched_address": "6802 AMBER HILL CT",
-    "candidates": 1
-   }
-  ],
-  "17030208355": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-10",
-    "county": "Prince George's",
-    "address": "17309 Berndale CT",
-    "precision": "exact",
-    "detail": "Registered 2024-12-10 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "0208355",
-    "residential": true,
-    "matched_address": "17309 BERNDALE CT",
-    "candidates": 1
-   }
-  ],
-  "17030221705": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-12",
-    "county": "Prince George's",
-    "address": "7209 Sheila TURN",
-    "precision": "exact",
-    "detail": "Registered 2024-12-12 \u00b7 occupied: Unavailable \u00b7 Unavailable",
-    "ref": "0221705",
-    "residential": false,
-    "matched_address": "4709 COLONEL DENT CT",
-    "candidates": 1
-   },
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-10",
-    "county": "Prince George's",
-    "address": "6214 Atwood ST",
-    "precision": "exact",
-    "detail": "Registered 2024-12-10 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "0221705",
-    "residential": true,
-    "matched_address": "4709 COLONEL DENT CT",
-    "candidates": 1
-   }
-  ],
-  "17070740423": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-10",
-    "county": "Prince George's",
-    "address": "2743 Woodlake RD",
-    "precision": "exact",
-    "detail": "Registered 2024-12-10 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "740423",
-    "residential": true,
-    "matched_address": "2743 WOODLAKE RD",
-    "candidates": 1
-   }
-  ],
-  "17153074697": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2025-02-12",
-    "county": "Prince George's",
-    "address": "12808 Center Park  WAY",
-    "precision": "exact",
-    "detail": "Registered 2025-02-12 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "074697",
-    "residential": true,
-    "matched_address": "12808 CENTER PARK WAY",
-    "candidates": 1
-   },
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-10",
-    "county": "Prince George's",
-    "address": "12808  Center Park WAY",
-    "precision": "exact",
-    "detail": "Registered 2024-12-10 \u00b7 occupied: Unavailable \u00b7 Unavailable",
-    "ref": "3074697",
-    "residential": false,
-    "matched_address": "12808 CENTER PARK WAY",
-    "candidates": 1
-   }
-  ],
-  "17212327930": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-10",
-    "county": "Prince George's",
-    "address": "4330 Hartwick RD",
-    "precision": "exact",
-    "detail": "Registered 2024-12-10 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "2327930",
-    "residential": true,
-    "matched_address": "4330 HARTWICK RD",
-    "candidates": 1
-   }
-  ],
-  "17093657707": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-10",
-    "county": "Prince George's",
-    "address": "6812  SAND CHERRY WAY WAY",
-    "precision": "exact",
-    "detail": "Registered 2024-12-10 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "0936577",
-    "residential": true,
-    "matched_address": "6812 SAND CHERRY WAY",
-    "candidates": 1
-   }
-  ],
-  "17151779859": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-10",
-    "county": "Prince George's",
-    "address": "8067  Croom RD",
-    "precision": "exact",
-    "detail": "Registered 2024-12-10 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "1779859",
-    "residential": true,
-    "matched_address": "8067 CROOM RD",
-    "candidates": 1
-   }
-  ],
-  "17010058842": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-18",
-    "county": "Prince George's",
-    "address": "11422 Running Bear CT",
-    "precision": "exact",
-    "detail": "Registered 2024-12-18 \u00b7 occupied: Unavailable \u00b7 Unavailable",
-    "ref": "0058842",
-    "residential": false,
-    "matched_address": "11422 RUNNING BEAR CT",
-    "candidates": 1
-   },
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-10",
-    "county": "Prince George's",
-    "address": "11422 Running Bear CT",
-    "precision": "exact",
-    "detail": "Registered 2024-12-10 \u00b7 occupied: Unavailable \u00b7 Unavailable",
-    "ref": "0058842",
-    "residential": false,
-    "matched_address": "11422 RUNNING BEAR CT",
-    "candidates": 1
-   }
-  ],
-  "17182034619": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-10",
-    "county": "Prince George's",
-    "address": "707 Glacier AVE",
-    "precision": "exact",
-    "detail": "Registered 2024-12-10 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "2034619",
-    "residential": true,
-    "matched_address": "707 GLACIER AVE",
-    "candidates": 1
-   }
-  ],
   "17090911438": [
    {
     "kind": "FORECLOSURE_REGISTRY",
@@ -5285,6 +5204,22 @@
     "ref": "0420760",
     "residential": true,
     "matched_address": "2811 WEST AVE",
+    "candidates": 1
+   }
+  ],
+  "17030221705": [
+   {
+    "kind": "FORECLOSURE_REGISTRY",
+    "source": "Prince George's County \u2014 Foreclosed Property Registry",
+    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
+    "date": "2024-12-12",
+    "county": "Prince George's",
+    "address": "7209 Sheila TURN",
+    "precision": "exact",
+    "detail": "Registered 2024-12-12 \u00b7 occupied: Unavailable \u00b7 Unavailable",
+    "ref": "0221705",
+    "residential": false,
+    "matched_address": "4709 COLONEL DENT CT",
     "candidates": 1
    }
   ],
@@ -5813,6 +5748,22 @@
     "ref": "5591615",
     "residential": false,
     "matched_address": "3036 MIA LN",
+    "candidates": 1
+   }
+  ],
+  "17062803898": [
+   {
+    "kind": "FORECLOSURE_REGISTRY",
+    "source": "Prince George's County \u2014 Foreclosed Property Registry",
+    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
+    "date": "2024-12-13",
+    "county": "Prince George's",
+    "address": "6802 Amber  HL",
+    "precision": "exact",
+    "detail": "Registered 2024-12-13 \u00b7 occupied: Unavailable \u00b7 Residential",
+    "ref": "1706280",
+    "residential": true,
+    "matched_address": "6802 AMBER HILL CT",
     "candidates": 1
    }
   ],
@@ -6469,6 +6420,22 @@
     "ref": "3740339",
     "residential": true,
     "matched_address": "548 JURGENSEN PL",
+    "candidates": 1
+   }
+  ],
+  "17010058842": [
+   {
+    "kind": "FORECLOSURE_REGISTRY",
+    "source": "Prince George's County \u2014 Foreclosed Property Registry",
+    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
+    "date": "2024-12-18",
+    "county": "Prince George's",
+    "address": "11422 Running Bear CT",
+    "precision": "exact",
+    "detail": "Registered 2024-12-18 \u00b7 occupied: Unavailable \u00b7 Unavailable",
+    "ref": "0058842",
+    "residential": false,
+    "matched_address": "11422 RUNNING BEAR CT",
     "candidates": 1
    }
   ],
@@ -12055,6 +12022,22 @@
     "ref": "0585539",
     "residential": true,
     "matched_address": "7303 LEONA ST",
+    "candidates": 1
+   }
+  ],
+  "17153074697": [
+   {
+    "kind": "FORECLOSURE_REGISTRY",
+    "source": "Prince George's County \u2014 Foreclosed Property Registry",
+    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
+    "date": "2025-02-12",
+    "county": "Prince George's",
+    "address": "12808 Center Park  WAY",
+    "precision": "exact",
+    "detail": "Registered 2025-02-12 \u00b7 occupied: Unavailable \u00b7 Residential",
+    "ref": "074697",
+    "residential": true,
+    "matched_address": "12808 CENTER PARK WAY",
     "candidates": 1
    }
   ],
@@ -111337,57 +111320,6 @@
     "candidates": 1
    }
   ],
-  "0910017211": [
-   {
-    "kind": "CODE_VIOLATIONS",
-    "source": "Charles County Code Enforcement (Civic Access)",
-    "url": "https://land.charlescountymd.gov/energov_prod/selfservice#/codeCase/015becac-2c3f-426d-b114-a69be425f83c",
-    "date": "2026-11-04",
-    "county": "Charles",
-    "address": "5500 WINSTON VINES PL",
-    "precision": "exact",
-    "ref": "0910017211",
-    "detail": "VIOL-260127 \u00b7 Infrastructure Violation \u00b7 In Progress",
-    "residential": true,
-    "escalated": false,
-    "matched_address": "5500 WINSTON VINES PL",
-    "candidates": 1
-   }
-  ],
-  "0910017203": [
-   {
-    "kind": "CODE_VIOLATIONS",
-    "source": "Charles County Code Enforcement (Civic Access)",
-    "url": "https://land.charlescountymd.gov/energov_prod/selfservice#/codeCase/ef5e76a1-4190-4432-aa1b-01f9ad36fc1d",
-    "date": "2026-11-04",
-    "county": "Charles",
-    "address": "5430 WINSTON VINES PL",
-    "precision": "exact",
-    "ref": "0910017203",
-    "detail": "VIOL-260128 \u00b7 Infrastructure Violation \u00b7 In Progress",
-    "residential": true,
-    "escalated": false,
-    "matched_address": "5430 WINSTON VINES PL",
-    "candidates": 1
-   }
-  ],
-  "0910017238": [
-   {
-    "kind": "CODE_VIOLATIONS",
-    "source": "Charles County Code Enforcement (Civic Access)",
-    "url": "https://land.charlescountymd.gov/energov_prod/selfservice#/codeCase/7e094ee1-9871-4f80-9b5e-6579730d99ee",
-    "date": "2026-11-04",
-    "county": "Charles",
-    "address": "5550 WINSTON VINES PL",
-    "precision": "exact",
-    "ref": "0910017238",
-    "detail": "VIOL-260129 \u00b7 Infrastructure Violation \u00b7 In Progress",
-    "residential": true,
-    "escalated": false,
-    "matched_address": "5550 WINSTON VINES PL",
-    "candidates": 1
-   }
-  ],
   "0907006403": [
    {
     "kind": "CODE_VIOLATIONS",
@@ -112141,23 +112073,6 @@
     "candidates": 1
    }
   ],
-  "0901049313": [
-   {
-    "kind": "ZONING_CASE",
-    "source": "Charles County Code Enforcement (Civic Access)",
-    "url": "https://land.charlescountymd.gov/energov_prod/selfservice#/codeCase/41736a6e-05e6-4b57-b619-86cf28d6621e",
-    "date": "2026-11-30",
-    "county": "Charles",
-    "address": "8980 SPICEWOOD RUN",
-    "precision": "exact",
-    "ref": "0901049313",
-    "detail": "ZV-260236 \u00b7 Zoning \u00b7 In Progress",
-    "residential": true,
-    "escalated": false,
-    "matched_address": "8980 SPICEWOOD RUN",
-    "candidates": 1
-   }
-  ],
   "0906009891": [
    {
     "kind": "CODE_VIOLATIONS",
@@ -112300,6 +112215,23 @@
     "residential": true,
     "escalated": true,
     "matched_address": "5595 WOLFSONG PL",
+    "candidates": 1
+   }
+  ],
+  "0908035784": [
+   {
+    "kind": "NUISANCE_CASE",
+    "source": "Charles County Code Enforcement (Civic Access)",
+    "url": "https://land.charlescountymd.gov/energov_prod/selfservice#/codeCase/b590ee94-57e6-4960-a7bb-dd0cc711eec6",
+    "date": "2026-12-03",
+    "county": "Charles",
+    "address": "5320 DORIS DR",
+    "precision": "exact",
+    "ref": "0908035784",
+    "detail": "NV-260281 \u00b7 Nuisance \u00b7 In Progress",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "5320 DORIS DR",
     "candidates": 1
    }
   ],
@@ -112578,6 +112510,85 @@
     "residential": true,
     "escalated": false,
     "matched_address": "4921 KESWICK CT",
+    "candidates": 1
+   }
+  ],
+  "0906136893": [
+   {
+    "kind": "CODE_VIOLATIONS",
+    "source": "Charles County Code Enforcement (Civic Access)",
+    "url": "https://land.charlescountymd.gov/energov_prod/selfservice#/codeCase/199eaf4b-49c0-446c-80c7-8e9c542ea568",
+    "date": "2026-12-10",
+    "county": "Charles",
+    "address": "11770 BUSINESS PARK DR",
+    "precision": "exact",
+    "ref": "0906136893",
+    "detail": "BCV-261377 \u00b7 Building Code Violation \u00b7 In Progress \u00b7 2 cases at this parcel since 2020",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "11770 BUSINESS PARK DR",
+    "candidates": 1
+   }
+  ],
+  "0906109047": [
+   {
+    "kind": "CODE_VIOLATIONS",
+    "source": "Charles County Code Enforcement (Civic Access)",
+    "url": "https://land.charlescountymd.gov/energov_prod/selfservice#/codeCase/f9d2a648-26bb-4c38-8849-cb7ad1504fcf",
+    "date": "2026-12-10",
+    "county": "Charles",
+    "address": "2854 HADLEY DR",
+    "precision": "exact",
+    "ref": "0906109047",
+    "detail": "BCV-261376 \u00b7 Building Code Violation \u00b7 In Progress \u00b7 21 cases at this parcel since 2020",
+    "residential": true,
+    "escalated": false,
+    "matched_address": null,
+    "candidates": 1
+   },
+   {
+    "kind": "REPEAT_CODE_CASES",
+    "source": "Charles County Code Enforcement (Civic Access)",
+    "url": "https://land.charlescountymd.gov/energov_prod/selfservice#/search",
+    "date": "2026-12-10",
+    "county": "Charles",
+    "address": "2854 HADLEY DR",
+    "precision": "exact",
+    "ref": "0906109047",
+    "detail": "21 code cases at this parcel: BCV-261376 (Building Code Violation, In Progress), BCV-250032 (Building Code Violation, Closed - Unfounded), BCV-240852 (Building Code Violation, Closed - Resolved), BCV-240763 (Building Code Violation, Closed - Resolved), BCV-240643 (Building Code Violation, Closed - Resolved), BCV-240642 (Building Code Violation, Closed - Resolved)",
+    "residential": true,
+    "matched_address": null,
+    "candidates": 1
+   }
+  ],
+  "0906141153": [
+   {
+    "kind": "CODE_VIOLATIONS",
+    "source": "Charles County Code Enforcement (Civic Access)",
+    "url": "https://land.charlescountymd.gov/energov_prod/selfservice#/codeCase/885a2e69-e4e2-4e48-ad17-00a7737e6a93",
+    "date": "2026-12-10",
+    "county": "Charles",
+    "address": "2468 HANOVER CT",
+    "precision": "exact",
+    "ref": "0906141153",
+    "detail": "BCV-261378 \u00b7 Building Code Violation \u00b7 In Progress \u00b7 6 cases at this parcel since 2020",
+    "residential": true,
+    "escalated": false,
+    "matched_address": null,
+    "candidates": 1
+   },
+   {
+    "kind": "REPEAT_CODE_CASES",
+    "source": "Charles County Code Enforcement (Civic Access)",
+    "url": "https://land.charlescountymd.gov/energov_prod/selfservice#/search",
+    "date": "2026-12-10",
+    "county": "Charles",
+    "address": "2468 HANOVER CT",
+    "precision": "exact",
+    "ref": "0906141153",
+    "detail": "6 code cases at this parcel: BCV-261378 (Building Code Violation, In Progress), BCV-260585 (Building Code Violation, Closed - Unfounded), BCV-260249 (Building Code Violation, Closed - Unfounded), BCV-240271 (Building Code Violation, Closed - Unfounded), BCV-230308 (Building Code Violation, Closed - Resolved), BCV-210202 (Building Code Violation, Closed - Resolved)",
+    "residential": true,
+    "matched_address": null,
     "candidates": 1
    }
   ],
@@ -114469,22 +114480,6 @@
     "candidates": 1
    }
   ],
-  "0906109047": [
-   {
-    "kind": "REPEAT_CODE_CASES",
-    "source": "Charles County Code Enforcement (Civic Access)",
-    "url": "https://land.charlescountymd.gov/energov_prod/selfservice#/search",
-    "date": "2025-01-31",
-    "county": "Charles",
-    "address": "2834 HADLEY DR",
-    "precision": "exact",
-    "ref": "0906109047",
-    "detail": "20 code cases at this parcel: BCV-250032 (Building Code Violation, Closed - Unfounded), BCV-240852 (Building Code Violation, Closed - Resolved), BCV-240763 (Building Code Violation, Closed - Resolved), BCV-240643 (Building Code Violation, Closed - Resolved), BCV-240642 (Building Code Violation, Closed - Resolved), BCV-240644 (Building Code Violation, Closed - Resolved)",
-    "residential": true,
-    "matched_address": null,
-    "candidates": 1
-   }
-  ],
   "0906193471": [
    {
     "kind": "REPEAT_CODE_CASES",
@@ -115906,22 +115901,6 @@
     "detail": "5 code cases at this parcel: ZV-220041 (Zoning, Closed - Resolved), ZV-210128 (Zoning, Closed - Resolved), NV-210195 (Nuisance, Closed - Resolved), NV-210184 (Nuisance, Closed - Unfounded), ZV-210120 (Zoning, Closed - Unfounded)",
     "residential": true,
     "matched_address": "8709 FENDLEY WAY",
-    "candidates": 1
-   }
-  ],
-  "0906141153": [
-   {
-    "kind": "REPEAT_CODE_CASES",
-    "source": "Charles County Code Enforcement (Civic Access)",
-    "url": "https://land.charlescountymd.gov/energov_prod/selfservice#/search",
-    "date": "2026-06-04",
-    "county": "Charles",
-    "address": "2643 HATTERAS CIR",
-    "precision": "exact",
-    "ref": "0906141153",
-    "detail": "5 code cases at this parcel: BCV-260585 (Building Code Violation, Closed - Unfounded), BCV-260249 (Building Code Violation, Closed - Unfounded), BCV-240271 (Building Code Violation, Closed - Unfounded), BCV-230308 (Building Code Violation, Closed - Resolved), BCV-210202 (Building Code Violation, Closed - Resolved)",
-    "residential": true,
-    "matched_address": null,
     "candidates": 1
    }
   ],
@@ -233112,22 +233091,6 @@
     "candidates": 1
    }
   ],
-  "020300090007559": [
-   {
-    "kind": "ZONING_CASE",
-    "source": "Anne Arundel County \u2014 Complaints / Violations (Land Use Navigator)",
-    "url": "https://aca-prod.accela.com/AACO/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=024SW&agencyCode=AACO&IsToShowInspection=",
-    "date": "2026-11-24",
-    "county": "Anne Arundel",
-    "address": "200 HOSPITAL DR",
-    "precision": "exact",
-    "detail": "Z-2026-1344 \u00b7 Zoning Enforcement Case \u00b7 Pending",
-    "residential": true,
-    "escalated": false,
-    "matched_address": "200 HOSPITAL DR",
-    "candidates": 1
-   }
-  ],
   "020481590242168": [
    {
     "kind": "ZONING_CASE",
@@ -233153,9 +233116,9 @@
     "county": "Anne Arundel",
     "address": "2122 GENERALS HWY",
     "precision": "exact",
-    "detail": "Z-2026-1341 \u00b7 Zoning Enforcement Case \u00b7 Pending",
+    "detail": "Z-2026-1341 \u00b7 Zoning Enforcement Case \u00b7 In Violation \u00b7 INSPECTOR CONFIRMED",
     "residential": true,
-    "escalated": false,
+    "escalated": true,
     "matched_address": "2122 GENERALS HWY",
     "candidates": 1
    },
@@ -233182,9 +233145,9 @@
     "county": "Anne Arundel",
     "address": "2101 WEST ST",
     "precision": "exact",
-    "detail": "Z-2026-1340 \u00b7 Zoning Enforcement Case \u00b7 Pending",
+    "detail": "Z-2026-1340 \u00b7 Zoning Enforcement Case \u00b7 In Violation \u00b7 INSPECTOR CONFIRMED",
     "residential": true,
-    "escalated": false,
+    "escalated": true,
     "matched_address": "2101 WEST ST",
     "candidates": 1
    },
@@ -234917,22 +234880,6 @@
     "candidates": 1
    }
   ],
-  "020300028751140": [
-   {
-    "kind": "ZONING_CASE",
-    "source": "Anne Arundel County \u2014 Complaints / Violations (Land Use Navigator)",
-    "url": "https://aca-prod.accela.com/AACO/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=026M2&agencyCode=AACO&IsToShowInspection=",
-    "date": "2026-12-04",
-    "county": "Anne Arundel",
-    "address": "350 HOSPITAL DR",
-    "precision": "exact",
-    "detail": "Z-2026-1379 \u00b7 Zoning Enforcement Case \u00b7 Pending",
-    "residential": true,
-    "escalated": false,
-    "matched_address": "350 HOSPITAL DR",
-    "candidates": 1
-   }
-  ],
   "020400005194200": [
    {
     "kind": "ZONING_CASE",
@@ -235747,9 +235694,9 @@
     "county": "Anne Arundel",
     "address": "1145 GREENHILL RD",
     "precision": "exact",
-    "detail": "Z-2026-1391 \u00b7 Zoning Enforcement Case \u00b7 Pending \u00b7 2 cases at this address",
+    "detail": "Z-2026-1391 \u00b7 Zoning Enforcement Case \u00b7 In Violation \u00b7 INSPECTOR CONFIRMED \u00b7 2 cases at this address",
     "residential": true,
-    "escalated": false,
+    "escalated": true,
     "matched_address": "1145 GREENHILL RD",
     "candidates": 1
    }
@@ -236625,9 +236572,9 @@
     "county": "Anne Arundel",
     "address": "400 HEITZMAN RD",
     "precision": "exact",
-    "detail": "Z-2026-1393 \u00b7 Zoning Enforcement Case \u00b7 Pending",
+    "detail": "Z-2026-1393 \u00b7 Zoning Enforcement Case \u00b7 In Violation \u00b7 INSPECTOR CONFIRMED",
     "residential": true,
-    "escalated": false,
+    "escalated": true,
     "matched_address": "400 HEITZMAN RD",
     "candidates": 1
    },
@@ -237337,6 +237284,86 @@
     "residential": true,
     "escalated": false,
     "matched_address": "105 S MEADOW DR",
+    "candidates": 1
+   }
+  ],
+  "020300029307200": [
+   {
+    "kind": "ZONING_CASE",
+    "source": "Anne Arundel County \u2014 Complaints / Violations (Land Use Navigator)",
+    "url": "https://aca-prod.accela.com/AACO/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=027Y6&agencyCode=AACO&IsToShowInspection=",
+    "date": "2026-12-10",
+    "county": "Anne Arundel",
+    "address": "253 BALTIMORE ANNAPOLIS BLVD",
+    "precision": "exact",
+    "detail": "COMPLAINT-26-000152 \u00b7 Zoning Complaint Form - Request for Investigation \u00b7 Pending \u00b7 complaint, not yet inspected",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "253 BALTIMORE ANNAPOLIS BLVD",
+    "candidates": 1
+   }
+  ],
+  "020355428428005": [
+   {
+    "kind": "ZONING_CASE",
+    "source": "Anne Arundel County \u2014 Complaints / Violations (Land Use Navigator)",
+    "url": "https://aca-prod.accela.com/AACO/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=027XJ&agencyCode=AACO&IsToShowInspection=",
+    "date": "2026-12-10",
+    "county": "Anne Arundel",
+    "address": "525 MORNINGSIDE DR",
+    "precision": "exact",
+    "detail": "Z-2026-1410 \u00b7 Zoning Enforcement Case \u00b7 Pending",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "525 MORNINGSIDE DR",
+    "candidates": 1
+   }
+  ],
+  "020300015644500": [
+   {
+    "kind": "ZONING_CASE",
+    "source": "Anne Arundel County \u2014 Complaints / Violations (Land Use Navigator)",
+    "url": "https://aca-prod.accela.com/AACO/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=027PU&agencyCode=AACO&IsToShowInspection=",
+    "date": "2026-12-10",
+    "county": "Anne Arundel",
+    "address": "403 MCLARIN DR",
+    "precision": "exact",
+    "detail": "Z-2026-1409 \u00b7 Zoning Enforcement Case \u00b7 Pending",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "403 MCLARIN DR",
+    "candidates": 1
+   }
+  ],
+  "020513006824100": [
+   {
+    "kind": "ZONING_CASE",
+    "source": "Anne Arundel County \u2014 Complaints / Violations (Land Use Navigator)",
+    "url": "https://aca-prod.accela.com/AACO/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=027PS&agencyCode=AACO&IsToShowInspection=",
+    "date": "2026-12-10",
+    "county": "Anne Arundel",
+    "address": "132 S MEADOW DR",
+    "precision": "exact",
+    "detail": "Z-2026-1407 \u00b7 Zoning Enforcement Case \u00b7 Pending",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "132 S MEADOW DR",
+    "candidates": 1
+   }
+  ],
+  "020337009748200": [
+   {
+    "kind": "ZONING_CASE",
+    "source": "Anne Arundel County \u2014 Complaints / Violations (Land Use Navigator)",
+    "url": "https://aca-prod.accela.com/AACO/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=027PR&agencyCode=AACO&IsToShowInspection=",
+    "date": "2026-12-10",
+    "county": "Anne Arundel",
+    "address": "101 GLENWOOD DR",
+    "precision": "exact",
+    "detail": "Z-2026-1406 \u00b7 Zoning Enforcement Case \u00b7 Pending",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "101 GLENWOOD DR",
     "candidates": 1
    }
   ],
@@ -302694,6 +302721,16 @@
  },
  "unmatched": [
   {
+   "kind": "FIRE",
+   "source": "MD State Fire Marshal",
+   "date": "2026-02-11",
+   "county": "Baltimore",
+   "address": null,
+   "detail": "Baltimore Man Charged Following Bomb Threat to Washington County Circuit Court",
+   "url": "https://firemarshal.maryland.gov/news/baltimore-man-charged-following-bomb-threat-washington-county-circuit-court",
+   "why": "none"
+  },
+  {
    "kind": "CODE_VIOLATIONS",
    "source": "Montgomery County DHCA \u2014 housing code case",
    "date": "2026-02-23",
@@ -302931,16 +302968,6 @@
    "address": "10313 ST ALBANS DR",
    "detail": "Permit 1179275 \u00b7 Open \u00b7 DEMOLISH \u00b7 Single Family Dwelling",
    "url": "https://data.montgomerycountymd.gov/d/b6ht-fw3x",
-   "why": "none"
-  },
-  {
-   "kind": "FORECLOSURE_REGISTRY",
-   "source": "Prince George's County \u2014 Foreclosed Property Registry",
-   "date": "2024-12-10",
-   "county": "Prince George's",
-   "address": "6208 86 AVE",
-   "detail": "Registered 2024-12-10 \u00b7 occupied: Unavailable \u00b7 Residential",
-   "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
    "why": "none"
   },
   {
