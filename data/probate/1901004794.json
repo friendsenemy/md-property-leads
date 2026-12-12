@@ -1,0 +1,74 @@
+{
+ "account": "1901004794",
+ "estates": [
+  {
+   "estate_number": "16667",
+   "status": "CLOSED",
+   "type": "SE",
+   "date_opened": "06/06/2014",
+   "date_closed": "12/01/2014",
+   "decedent": "PETER JOHN RIVERS",
+   "date_of_death": "5/26/2014",
+   "date_of_filing": "06/06/2014",
+   "will": "NO WILL",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "SYLVIA F. RIVERS",
+     "address": "20088 TIPPETT ROAD, LEXINGTON PARK, MD 20653"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "06/06/2014",
+     "n": 1,
+     "code": "1103",
+     "desc": "SMALL ESTATE PETITION FOR ADMINISTRATION",
+     "pages": 9
+    },
+    {
+     "filed": "06/06/2014",
+     "n": 2,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "06/06/2014",
+     "n": 3,
+     "code": "1108",
+     "desc": "ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "06/06/2014",
+     "n": 4,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    }
+   ],
+   "last_docket_activity": "2014-06-06",
+   "interested_persons": [
+    {
+     "name": "SYLVIA F. RIVERS",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 11,
+   "probate_age_days": 178,
+   "days_since_last_docket": 4571,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-11",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1938831833",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1938831833",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "PETER J RIVERS"
+  }
+ ]
+}
