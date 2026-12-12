@@ -14262,6 +14262,21 @@
    "results": 1,
    "status": "NONE FOUND"
   },
+  "NORMAN ALBERT FOX|2012-01-09": {
+   "accounts": [
+    "1903008533"
+   ],
+   "checked": "2026-12-12",
+   "county": "Frederick",
+   "dod": "2012-01-09",
+   "estate_number": "35645",
+   "record_ids": [
+    "1939098416",
+    "1939633740"
+   ],
+   "results": 4,
+   "status": "CLOSED"
+  },
   "NORMAN F GIBBS|2010-11-27": {
    "accounts": [
     "0503098362"
@@ -20143,5 +20158,5 @@
    "status": "NONE FOUND"
   }
  },
- "updated": "2026-12-11"
+ "updated": "2026-12-12"
 }
