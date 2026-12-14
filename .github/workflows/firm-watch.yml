@@ -1,0 +1,43 @@
+name: Firm Watch (Chase/Zukerberg network, statewide)
+
+# One-off/as-needed statewide search of the licensed SDAT feed for parcels tied to
+# the Chase, Chase & Hammerschlag / Zukerberg network. Runs when the trigger file changes.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['data/players/FIRM_RUN']
+
+permissions:
+  contents: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11', cache: pip }
+      - run: pip install requests==2.31.0
+
+      - name: Search statewide
+        env:
+          MD_OPENDATA_USERNAME: ${{ secrets.MD_OPENDATA_USERNAME }}
+          MD_OPENDATA_PASSWORD: ${{ secrets.MD_OPENDATA_PASSWORD }}
+          MD_OPENDATA_APP_TOKEN: ${{ secrets.MD_OPENDATA_APP_TOKEN }}
+        run: python -m engine2.firm_watch
+
+      - name: Commit results
+        run: |
+          git config user.name "md-property-leads bot"
+          git config user.email "actions@users.noreply.github.com"
+          cp data/players/firm_watch.json /tmp/firm_watch.json
+          git fetch origin main
+          git checkout -f -B main origin/main
+          cp /tmp/firm_watch.json data/players/firm_watch.json
+          git add data/players/firm_watch.json
+          if git diff --cached --quiet; then echo "No changes."; exit 0; fi
+          git commit -m "Firm watch: $(python -c "import json;print(json.load(open('data/players/firm_watch.json'))['count'])") parcels"
+          git push origin main
