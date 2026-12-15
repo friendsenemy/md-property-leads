@@ -1,0 +1,176 @@
+{
+ "account": "1902019477",
+ "estates": [
+  {
+   "estate_number": "9429",
+   "status": "CLOSED",
+   "type": "SE",
+   "date_opened": "03/30/1999",
+   "date_closed": "03/21/2000",
+   "decedent": "EDWARD L. SPRINGER SR.",
+   "date_of_death": "9/10/1997",
+   "date_of_filing": "07/13/1998",
+   "will": "UNPROBATED",
+   "aliases": "",
+   "attorney": "CHARLES W. BILLS, ESQ. [9207 OLD GEORGETOWN ROAD, BETHESDA, MD 20814]",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "DOROTHY J. HART",
+     "address": "12854 WALDORF FORREST RD., WALDORF, MD 20601"
+    },
+    {
+     "name": "DALE G. SPRINGER",
+     "address": "12625 BLAKE FARMS LANE, VALLEY LEE, MD 20692"
+    },
+    {
+     "name": "EDWARD L. SPRINGER JR.",
+     "address": "19605 BLAKE FARMS LANE, VALLEY LEE, MD 20692"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "07/13/1998",
+     "n": 1,
+     "code": "1244",
+     "desc": "MISCELLANEOUS MATTERS (PERMANENT RETENTION ITEMS ONLY) DEATH CERTIFICATE REVIEWED AND RETURNED",
+     "pages": 1
+    },
+    {
+     "filed": "07/13/1998",
+     "n": 2,
+     "code": "1331",
+     "desc": "MISCELLANEOUS CORRESPONDENCE RECEIVED",
+     "pages": 1
+    },
+    {
+     "filed": "07/13/1998",
+     "n": 3,
+     "code": "1125",
+     "desc": "APPLICATION TO FIX INHERITANCE TAX ON NON-PROBATE ASSETS",
+     "pages": 1
+    },
+    {
+     "filed": "07/13/1998",
+     "n": 4,
+     "code": "1330",
+     "desc": "DOCUMENTATION FOR APPLICATION TO FIX INHERITANCE TAX FOR NON-PROBATE ASSETS (SUPPORTING INFORMATION)",
+     "pages": 4
+    },
+    {
+     "filed": "07/13/1998",
+     "n": 5,
+     "code": "1330",
+     "desc": "DOCUMENTATION FOR APPLICATION TO FIX INHERITANCE TAX FOR NON-PROBATE ASSETS (TRUST DECLARATION)",
+     "pages": 35
+    },
+    {
+     "filed": "07/13/1998",
+     "n": 6,
+     "code": "1348",
+     "desc": "INVENTORY OF (JOINT/TRANSFERRED/TRUST ASSETS, ETC.) TRUST AND JOINTLY OWNED ASSETS",
+     "pages": 43
+    },
+    {
+     "filed": "07/20/1998",
+     "n": 7,
+     "code": "1354",
+     "desc": "INHERITANCE TAX BILLED ON NON-PROBATE ASSET - INVOICE #",
+     "pages": 2920
+    },
+    {
+     "filed": "08/18/1998",
+     "n": 8,
+     "code": "1336",
+     "desc": "RECEIPTS #4885",
+     "pages": 1
+    },
+    {
+     "filed": "09/09/1998",
+     "n": 9,
+     "code": "1275",
+     "desc": "REGISTER OF WILLS' CERTIFICATION OF MARYLAND ESTATE TAX RETURN -",
+     "pages": 2
+    },
+    {
+     "filed": "03/15/1999",
+     "n": 10,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED 07/29/1999 REGISTER OF WILLS PROOF OF CUSTODY",
+     "pages": 12
+    },
+    {
+     "filed": "03/15/1999",
+     "n": 11,
+     "code": "1103",
+     "desc": "SMALL ESTATE PETITION FOR ADMINISTRATION",
+     "pages": 2
+    },
+    {
+     "filed": "03/15/1999",
+     "n": 12,
+     "code": "1137",
+     "desc": "SCHEDULE B (SMALL ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "03/15/1999",
+     "n": 13,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "03/15/1999",
+     "n": 14,
+     "code": "1108",
+     "desc": "ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "03/15/1999",
+     "n": 15,
+     "code": "1336",
+     "desc": "RECEIPTS #5819",
+     "pages": 1
+    },
+    {
+     "filed": "03/30/1999",
+     "n": 16,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 4
+    }
+   ],
+   "last_docket_activity": "1999-03-30",
+   "interested_persons": [
+    {
+     "name": "DOROTHY J. HART",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    },
+    {
+     "name": "DALE G. SPRINGER",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    },
+    {
+     "name": "EDWARD L. SPRINGER JR",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 566,
+   "probate_age_days": 357,
+   "days_since_last_docket": 10122,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-15",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1940280118",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1940280118",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "EDWARD L SPRINGER JR"
+  }
+ ]
+}
