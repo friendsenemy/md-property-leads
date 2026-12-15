@@ -1,10 +1,10 @@
 {
- "window_from": "2026.03.18",
- "kept": 3946,
+ "window_from": "2026.03.20",
+ "kept": 3906,
  "skipped": {
-  "family": 347,
-  "entity_grantor": 1598,
-  "not_res": 501
+  "family": 342,
+  "entity_grantor": 1587,
+  "not_res": 497
  },
  "method": "how_conveyed = (4) + price >= 40k + person grantor + different surname"
 }
