@@ -1,0 +1,207 @@
+{
+ "account": "0909024301",
+ "estates": [
+  {
+   "estate_number": "18736",
+   "status": "CLOSED",
+   "type": "RE",
+   "date_opened": "09/29/2010",
+   "date_closed": "08/16/2011",
+   "decedent": "CATHERINE AUDREY STEWART",
+   "date_of_death": "9/9/2010",
+   "date_of_filing": "09/28/2010",
+   "will": "PROBATED",
+   "aliases": "",
+   "attorney": "CHARLES R. DASHIELL JR [126 EAST MAIN STREET, SALISBURY, MD 21801]",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "CHARLES R DASHIELL JR",
+     "address": "126 EAST MAIN STREET, SALISBURY, MD 21801"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "09/28/2010",
+     "n": 1,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED DECEMBER 10,",
+     "pages": 2002
+    },
+    {
+     "filed": "09/28/2010",
+     "n": 2,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE & SCHEDULE A",
+     "pages": 3
+    },
+    {
+     "filed": "09/28/2010",
+     "n": 3,
+     "code": "1115",
+     "desc": "BOND OF PERSONAL REPRESENTATIVE",
+     "pages": 2
+    },
+    {
+     "filed": "09/28/2010",
+     "n": 4,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 2
+    },
+    {
+     "filed": "09/28/2010",
+     "n": 5,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "09/28/2010",
+     "n": 6,
+     "code": "1121",
+     "desc": "PERSONAL REPRESENTATIVE'S ACCEPTANCE AND CONSENT",
+     "pages": 1
+    },
+    {
+     "filed": "09/29/2010",
+     "n": 7,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER",
+     "pages": 1
+    },
+    {
+     "filed": "09/29/2010",
+     "n": 8,
+     "code": "1114",
+     "desc": "NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS",
+     "pages": 1
+    },
+    {
+     "filed": "10/22/2010",
+     "n": 9,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION (REGULAR ESTATE)",
+     "pages": 2
+    },
+    {
+     "filed": "10/27/2010",
+     "n": 10,
+     "code": "1110",
+     "desc": "NOTICE TO INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "10/27/2010",
+     "n": 11,
+     "code": "1380",
+     "desc": "REGISTER OF WILLS CERTIFICATE OF SERVICE OF NOTICE OF APPOINTMENT (REGULAR ESTATE)",
+     "pages": 4
+    },
+    {
+     "filed": "11/01/2010",
+     "n": 12,
+     "code": "1246",
+     "desc": "RETURN RECEIPT FOR CERTIFIED/REGISTERED MAIL",
+     "pages": 1
+    },
+    {
+     "filed": "11/09/2010",
+     "n": 13,
+     "code": "1312",
+     "desc": "CHANGE OF ADDRESS - AVERETT UNIVERSITY",
+     "pages": 1
+    },
+    {
+     "filed": "11/15/2010",
+     "n": 14,
+     "code": "1246",
+     "desc": "RETURN RECEIPT FOR CERTIFIED/REGISTERED MAIL",
+     "pages": 1
+    },
+    {
+     "filed": "11/22/2010",
+     "n": 15,
+     "code": "1246",
+     "desc": "RETURN RECEIPT FOR CERTIFIED/REGISTERED MAIL",
+     "pages": 1
+    },
+    {
+     "filed": "11/29/2010",
+     "n": 16,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INVENTORY",
+     "pages": 1
+    },
+    {
+     "filed": "12/29/2010",
+     "n": 17,
+     "code": "1230",
+     "desc": "REGISTER OF WILLS APPROVAL OF EXTENSION OF TIME TO FEBRUARY 10, 2011 FOR FILING INVENTORY",
+     "pages": 1
+    },
+    {
+     "filed": "01/07/2011",
+     "n": 18,
+     "code": "1122",
+     "desc": "INVENTORY",
+     "pages": 10
+    },
+    {
+     "filed": "07/15/2011",
+     "n": 19,
+     "code": "1404",
+     "desc": "PAST DUE NOTICE ISSUED FOR FAILURE TO SUBMIT ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "08/15/2011",
+     "n": 20,
+     "code": "1385",
+     "desc": "FIRST AND FINAL ACCOUNT",
+     "pages": 4
+    },
+    {
+     "filed": "08/15/2011",
+     "n": 21,
+     "code": "1138",
+     "desc": "CONSENT TO COMPENSATION FOR PERSONAL REPRESENTATIVE AND/OR ATTORNEY",
+     "pages": 1
+    },
+    {
+     "filed": "08/16/2011",
+     "n": 22,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING FINAL ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "08/16/2011",
+     "n": 23,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2011-08-16",
+   "interested_persons": [
+    {
+     "name": "CHARLES R DASHIELL JR",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 20,
+   "probate_age_days": 321,
+   "days_since_last_docket": 5601,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-16",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1941252329",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1941252329",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "CATHERINE A STEWART"
+  }
+ ]
+}

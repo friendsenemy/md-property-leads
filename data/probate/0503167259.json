@@ -1,0 +1,102 @@
+{
+ "account": "0503167259",
+ "estates": [
+  {
+   "estate_number": "86545",
+   "status": "CLOSED",
+   "type": "SE",
+   "date_opened": "01/19/2011",
+   "date_closed": "01/28/2011",
+   "decedent": "TIMOTHY JAMES CLARK",
+   "date_of_death": "12/8/2010",
+   "date_of_filing": "01/19/2011",
+   "will": "NO WILL",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "LOIS  STREET",
+     "address": "3420 RICKEY AVE, #126, TEMPLE HILLS, MD 20748"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "01/19/2011",
+     "n": 1,
+     "code": "1103",
+     "desc": "SMALL ESTATE PETITION FOR ADMINISTRATION",
+     "pages": 9
+    },
+    {
+     "filed": "01/19/2011",
+     "n": 2,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "01/19/2011",
+     "n": 3,
+     "code": "1316",
+     "desc": "AFFIDAVIT OF ATTEMPTS TO LOCATE (ADDRESS UNKNOWN)",
+     "pages": 1
+    },
+    {
+     "filed": "01/19/2011",
+     "n": 4,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "01/19/2011",
+     "n": 5,
+     "code": "1274",
+     "desc": "REGISTER OF WILLS MEMORANDUM- ADDITIONAL REQUIREMENT",
+     "pages": 1
+    },
+    {
+     "filed": "01/25/2011",
+     "n": 6,
+     "code": "1104",
+     "desc": "AMENDED LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "01/25/2011",
+     "n": 7,
+     "code": "1316",
+     "desc": "AFFIDAVIT OF ATTEMPTS TO LOCATE (ADDRESS UNKNOWN)",
+     "pages": 1
+    },
+    {
+     "filed": "01/28/2011",
+     "n": 8,
+     "code": "1108",
+     "desc": "ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2011-01-28",
+   "interested_persons": [
+    {
+     "name": "LOIS STREET",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 42,
+   "probate_age_days": 9,
+   "days_since_last_docket": 5801,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-16",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1940902733",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1940902733",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "TIMOTHY J CLARK"
+  }
+ ]
+}

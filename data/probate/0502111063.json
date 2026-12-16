@@ -1,0 +1,256 @@
+{
+ "account": "0502111063",
+ "estates": [
+  {
+   "estate_number": "11084",
+   "status": "CLOSED",
+   "type": "RE",
+   "date_opened": "10/07/2010",
+   "date_closed": "02/14/2012",
+   "decedent": "GEORGIA LEE JONES",
+   "date_of_death": "9/15/2010",
+   "date_of_filing": "10/07/2010",
+   "will": "PROBATED",
+   "aliases": "",
+   "attorney": "R. CALVERT STEUART ESQUIRE [1955 POTTS POINT ROAD, HUNTINGTOWN, MD 20639]",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "DEBORA MICHELLE HARRIS",
+     "address": "1685 JOE HARRIS ROAD, PRINCE FREDERICK, MD 20678"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "10/07/2010",
+     "n": 1,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED  -  JANUARY 14,",
+     "pages": 2009
+    },
+    {
+     "filed": "10/07/2010",
+     "n": 2,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE",
+     "pages": 3
+    },
+    {
+     "filed": "10/07/2010",
+     "n": 3,
+     "code": "1116",
+     "desc": "NOMINAL BOND OF PERSONAL REPRESENTATIVE",
+     "pages": 2
+    },
+    {
+     "filed": "10/07/2010",
+     "n": 4,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 10
+    },
+    {
+     "filed": "10/07/2010",
+     "n": 5,
+     "code": "1114",
+     "desc": "NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS",
+     "pages": 2
+    },
+    {
+     "filed": "10/07/2010",
+     "n": 6,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER",
+     "pages": 1
+    },
+    {
+     "filed": "10/07/2010",
+     "n": 7,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "10/07/2010",
+     "n": 8,
+     "code": "1121",
+     "desc": "PERSONAL REPRESENTATIVE'S ACCEPTANCE AND CONSENT",
+     "pages": 1
+    },
+    {
+     "filed": "10/27/2010",
+     "n": 9,
+     "code": "1380",
+     "desc": "REGISTER OF WILLS CERTIFICATE OF SERVICE OF NOTICE OF APPOINTMENT (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "11/08/2010",
+     "n": 10,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "12/08/2010",
+     "n": 11,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INVENTORY",
+     "pages": 1
+    },
+    {
+     "filed": "01/14/2011",
+     "n": 12,
+     "code": "1122",
+     "desc": "INVENTORY",
+     "pages": 28
+    },
+    {
+     "filed": "06/07/2011",
+     "n": 13,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "07/07/2011",
+     "n": 14,
+     "code": "1383",
+     "desc": "INTERIM ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "07/12/2011",
+     "n": 15,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING INTERIM ACCOUNT - FIRST",
+     "pages": 1
+    },
+    {
+     "filed": "07/12/2011",
+     "n": 16,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    },
+    {
+     "filed": "07/12/2011",
+     "n": 17,
+     "code": "1245",
+     "desc": "PETITION FOR INTERIM PAYMENT OF ATTORNEY'S FEES",
+     "pages": 3
+    },
+    {
+     "filed": "08/09/2011",
+     "n": 18,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING PETITION FOR INTERIM PAYMENT OF ATTORNEY'S FEES",
+     "pages": 1
+    },
+    {
+     "filed": "08/09/2011",
+     "n": 19,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    },
+    {
+     "filed": "12/13/2011",
+     "n": 20,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "02/07/2012",
+     "n": 21,
+     "code": "1245",
+     "desc": "PETITION FOR FINAL PAYMENT OF ATTORNEY FEES",
+     "pages": 3
+    },
+    {
+     "filed": "02/07/2012",
+     "n": 22,
+     "code": "1385",
+     "desc": "SECOND & FINAL ACCOUNT",
+     "pages": 6
+    },
+    {
+     "filed": "02/14/2012",
+     "n": 23,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING PETITION FOR FINAL PAYMENT OF ATTORNEY'S FEES",
+     "pages": 1
+    },
+    {
+     "filed": "02/14/2012",
+     "n": 24,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    },
+    {
+     "filed": "02/14/2012",
+     "n": 25,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING FINAL ACCOUNT - SECOND",
+     "pages": 1
+    },
+    {
+     "filed": "02/14/2012",
+     "n": 26,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    },
+    {
+     "filed": "02/17/2012",
+     "n": 27,
+     "code": "1244",
+     "desc": "WAIVER OF RIGHT TO TAKE EXCEPTION AND APPROVAL OF ACCOUNT FILED BY ALL INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "04/21/2014",
+     "n": 28,
+     "code": "1388",
+     "desc": "SUPPLEMENTAL TO FINAL ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "04/22/2014",
+     "n": 29,
+     "code": "1386",
+     "desc": "ORDER APPROVING SUPPLEMENT TO THE SECOND & FINAL ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "04/22/2014",
+     "n": 30,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2014-04-22",
+   "interested_persons": [
+    {
+     "name": "DEBORA MICHELLE HARRIS",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 22,
+   "probate_age_days": 495,
+   "days_since_last_docket": 4621,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-16",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1940419309",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1940419309",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "GEORGIA L JONES"
+  }
+ ]
+}

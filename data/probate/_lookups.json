@@ -359,7 +359,8 @@
   },
   "ALISSA JONES|2013-03-29": {
    "accounts": [
-    "1906015956"
+    "1906015956",
+    "1903021327"
    ],
    "checked": "2026-12-08",
    "county": "St. Mary's",
@@ -373,11 +374,22 @@
   },
   "ALLAN L CURTIN|1996-05-06": {
    "accounts": [
-    "0503022781"
+    "0503022781",
+    "0503067734",
+    "0503069354"
    ],
    "checked": "2026-11-15",
    "dod": "1996-05-06",
    "results": 0,
+   "status": "NONE FOUND"
+  },
+  "ALLEN EUGENE WOOD|1992-08-26": {
+   "accounts": [
+    "0501146238"
+   ],
+   "checked": "2026-12-16",
+   "dod": "1992-08-26",
+   "results": 5,
    "status": "NONE FOUND"
   },
   "ALLEN H BOWEN JR|2011-09-19": {
@@ -564,6 +576,20 @@
    "dod": "1995-05-25",
    "results": 7,
    "status": "NONE FOUND"
+  },
+  "ANGELA M HARKNESS|2007-03-29": {
+   "accounts": [
+    "0501133187"
+   ],
+   "checked": "2026-12-16",
+   "county": "Calvert",
+   "dod": "2007-03-29",
+   "estate_number": "9674",
+   "record_ids": [
+    "1940438208"
+   ],
+   "results": 1,
+   "status": "CLOSED"
   },
   "ANGELA M THOMAS|2005-01-30": {
    "accounts": [
@@ -1021,6 +1047,20 @@
    "results": 1,
    "status": "NONE FOUND"
   },
+  "ARTHUR PRATT|2004-12-27": {
+   "accounts": [
+    "0501129147"
+   ],
+   "checked": "2026-12-16",
+   "county": "Anne Arundel",
+   "dod": "2004-12-27",
+   "estate_number": "57426",
+   "record_ids": [
+    "1940163660"
+   ],
+   "results": 1,
+   "status": "CLOSED"
+  },
   "ARTHUR R CARSON|2004-03-20": {
    "accounts": [
     "0501047116"
@@ -1037,7 +1077,8 @@
   },
   "ARTHUR W POTTS|1996-07-31": {
    "accounts": [
-    "1906057489"
+    "1906057489",
+    "1906057454"
    ],
    "checked": "2026-12-07",
    "dod": "1996-07-31",
@@ -1622,6 +1663,20 @@
    "results": 1,
    "status": "CLOSED"
   },
+  "BETTY L COX|2004-05-03": {
+   "accounts": [
+    "0502043416"
+   ],
+   "checked": "2026-12-16",
+   "county": "Queen Anne's",
+   "dod": "2004-05-03",
+   "estate_number": "8552",
+   "record_ids": [
+    "1941094096"
+   ],
+   "results": 9,
+   "status": "CLOSED"
+  },
   "BETTY L WEEMS|2004-08-22": {
    "accounts": [
     "0501026569",
@@ -1677,6 +1732,15 @@
    ],
    "results": 2,
    "status": "CLOSED"
+  },
+  "BEULAH MONTGOMERY|2001-08-31": {
+   "accounts": [
+    "0910007739"
+   ],
+   "checked": "2026-12-16",
+   "dod": "2001-08-31",
+   "results": 1,
+   "status": "NONE FOUND"
   },
   "BEVERLY A CLARKE|1985-05-03": {
    "accounts": [
@@ -2033,6 +2097,20 @@
    "results": 1,
    "status": "CLOSED"
   },
+  "CARLOS A VILLAFANE|2009-09-06": {
+   "accounts": [
+    "0909028927"
+   ],
+   "checked": "2026-12-16",
+   "county": "Charles",
+   "dod": "2009-09-06",
+   "estate_number": "16739",
+   "record_ids": [
+    "1940543042"
+   ],
+   "results": 1,
+   "status": "CLOSED"
+  },
   "CARMEN M SMITH|2008-10-28": {
    "accounts": [
     "0909028951"
@@ -2235,6 +2313,20 @@
    "results": 1,
    "status": "CLOSED"
   },
+  "CARROLL BLAINE LUSBY JR|2011-05-09": {
+   "accounts": [
+    "0501178903"
+   ],
+   "checked": "2026-12-16",
+   "county": "Calvert",
+   "dod": "2011-05-09",
+   "estate_number": "11330",
+   "record_ids": [
+    "1940420886"
+   ],
+   "results": 1,
+   "status": "CLOSED"
+  },
   "CARROLL JEFFERSON|2013-03-02": {
    "accounts": [
     "0501013793"
@@ -2336,6 +2428,20 @@
    "dod": "1996-09-15",
    "results": 13,
    "status": "NONE FOUND"
+  },
+  "CATHERINE A STEWART|2010-09-09": {
+   "accounts": [
+    "0909024301"
+   ],
+   "checked": "2026-12-16",
+   "county": "Wicomico",
+   "dod": "2010-09-09",
+   "estate_number": "18736",
+   "record_ids": [
+    "1941252329"
+   ],
+   "results": 8,
+   "status": "CLOSED"
   },
   "CATHERINE ANN STEWART|2001-11-18": {
    "accounts": [
@@ -3563,6 +3669,20 @@
    "results": 0,
    "status": "NONE FOUND"
   },
+  "DALLEN E MAUCK|2010-05-26": {
+   "accounts": [
+    "0501142151"
+   ],
+   "checked": "2026-12-16",
+   "county": "Calvert",
+   "dod": "2010-05-26",
+   "estate_number": "10958",
+   "record_ids": [
+    "1940419718"
+   ],
+   "results": 1,
+   "status": "CLOSED"
+  },
   "DAN TYREE|2005-07-13": {
    "accounts": [
     "0905015642"
@@ -3765,6 +3885,15 @@
    ],
    "results": 2,
    "status": "ARCHIVED"
+  },
+  "DAVID C KELLEY|2012-01-15": {
+   "accounts": [
+    "0501000292"
+   ],
+   "checked": "2026-12-16",
+   "dod": "2012-01-15",
+   "results": 4,
+   "status": "NONE FOUND"
   },
   "DAVID C POLK|2012-01-21": {
    "accounts": [
@@ -4854,6 +4983,20 @@
    "results": 1,
    "status": "CLOSED"
   },
+  "EARL B DIGGS|2007-04-11": {
+   "accounts": [
+    "0910006295"
+   ],
+   "checked": "2026-12-16",
+   "county": "Charles",
+   "dod": "2007-04-11",
+   "estate_number": "15509",
+   "record_ids": [
+    "1940553596"
+   ],
+   "results": 1,
+   "status": "CLOSED"
+  },
   "EARL C BOWEN JR|2000-03-21": {
    "accounts": [
     "0503124444"
@@ -5012,7 +5155,8 @@
   },
   "EDWARD J DUFFY|2011-11-27": {
    "accounts": [
-    "0501138154"
+    "0501138154",
+    "0501053418"
    ],
    "checked": "2026-11-20",
    "county": "Calvert",
@@ -6339,6 +6483,16 @@
    "results": 0,
    "status": "NONE FOUND"
   },
+  "GARY L MARTIN|2013-11-15": {
+   "accounts": [
+    "2212004443",
+    "0502117797"
+   ],
+   "checked": "2026-12-16",
+   "dod": "2013-11-15",
+   "results": 4,
+   "status": "NONE FOUND"
+  },
   "GARY RAY WOOD|2009-05-10": {
    "accounts": [
     "0501202766",
@@ -6697,6 +6851,20 @@
    "results": 0,
    "status": "NONE FOUND"
   },
+  "GEORGIA L JONES|2010-09-15": {
+   "accounts": [
+    "0502111063"
+   ],
+   "checked": "2026-12-16",
+   "county": "Calvert",
+   "dod": "2010-09-15",
+   "estate_number": "11084",
+   "record_ids": [
+    "1940419309"
+   ],
+   "results": 10,
+   "status": "CLOSED"
+  },
   "GERALD E SAAR JR|2007-06-03": {
    "accounts": [
     "0501101102"
@@ -6732,6 +6900,20 @@
     "1918171449"
    ],
    "results": 1,
+   "status": "CLOSED"
+  },
+  "GERALD L GRIFFIN|2009-06-25": {
+   "accounts": [
+    "0501037293"
+   ],
+   "checked": "2026-12-16",
+   "county": "Prince George's",
+   "dod": "2009-06-25",
+   "estate_number": "82204",
+   "record_ids": [
+    "1941057404"
+   ],
+   "results": 7,
    "status": "CLOSED"
   },
   "GERALD RICHARDS|2006-09-07": {
@@ -7167,6 +7349,15 @@
    "results": 1,
    "status": "ARCHIVED"
   },
+  "GREGORY A MILLER|2012-01-03": {
+   "accounts": [
+    "0502063328"
+   ],
+   "checked": "2026-12-16",
+   "dod": "2012-01-03",
+   "results": 8,
+   "status": "NONE FOUND"
+  },
   "GREGORY A WEBB|2007-02-16": {
    "accounts": [
     "0905031192"
@@ -7569,6 +7760,15 @@
    ],
    "results": 1,
    "status": "CLOSED"
+  },
+  "HENRY W TIPPETT JR|2013-03-31": {
+   "accounts": [
+    "0503002756"
+   ],
+   "checked": "2026-12-16",
+   "dod": "2013-03-31",
+   "results": 0,
+   "status": "NONE FOUND"
   },
   "HERBERT F GROTE|2003-08-31": {
    "accounts": [
@@ -8364,6 +8564,20 @@
    "dod": "1995-07-18",
    "results": 4,
    "status": "NONE FOUND"
+  },
+  "JAMES MACKALL|2013-04-03": {
+   "accounts": [
+    "0501017403"
+   ],
+   "checked": "2026-12-16",
+   "county": "Calvert",
+   "dod": "2013-04-03",
+   "estate_number": "12178",
+   "record_ids": [
+    "1940431693"
+   ],
+   "results": 7,
+   "status": "CLOSED"
   },
   "JAMES MERRILL FROST|1993-03-01": {
    "accounts": [
@@ -10501,6 +10715,15 @@
    "results": 15,
    "status": "NONE FOUND"
   },
+  "JOSEPH K NGUYEN|2012-03-31": {
+   "accounts": [
+    "0501103717"
+   ],
+   "checked": "2026-12-16",
+   "dod": "2012-03-31",
+   "results": 0,
+   "status": "NONE FOUND"
+  },
   "JOSEPH L BURCH|2014-05-31": {
    "accounts": [
     "0906154654"
@@ -11376,7 +11599,9 @@
   },
   "KENNETH M BOWEN|2004-08-17": {
    "accounts": [
-    "0502001063"
+    "0502001063",
+    "0502001748",
+    "0502001713"
    ],
    "checked": "2026-11-28",
    "dod": "2004-08-17",
@@ -11413,7 +11638,8 @@
   },
   "KENNETH S MACRAE|1987-03-01": {
    "accounts": [
-    "1908030316"
+    "1908030316",
+    "1908030308"
    ],
    "checked": "2026-12-08",
    "county": "St. Mary's",
@@ -11496,6 +11722,24 @@
    "checked": "2026-11-14",
    "dod": "2014-09-16",
    "results": 2,
+   "status": "NONE FOUND"
+  },
+  "KIMBERLY A STONE|2007-12-05": {
+   "accounts": [
+    "0501145045"
+   ],
+   "checked": "2026-12-16",
+   "dod": "2007-12-05",
+   "results": 1,
+   "status": "NONE FOUND"
+  },
+  "KIMBERLY ANN STONE|2007-12-05": {
+   "accounts": [
+    "0502096722"
+   ],
+   "checked": "2026-12-16",
+   "dod": "2007-12-05",
+   "results": 1,
    "status": "NONE FOUND"
   },
   "KIMBERLY D CARTER|2013-02-19": {
@@ -11932,7 +12176,8 @@
   },
   "LEO W VANBELLEN|2014-10-20": {
    "accounts": [
-    "1909001018"
+    "1909001018",
+    "1908052506"
    ],
    "checked": "2026-12-05",
    "dod": "2014-10-20",
@@ -12163,6 +12408,15 @@
    ],
    "checked": "2026-11-08",
    "dod": "2009-07-01",
+   "results": 0,
+   "status": "NONE FOUND"
+  },
+  "LINDA L ESTEP|2012-12-31": {
+   "accounts": [
+    "0502098695"
+   ],
+   "checked": "2026-12-16",
+   "dod": "2012-12-31",
    "results": 0,
    "status": "NONE FOUND"
   },
@@ -12684,7 +12938,8 @@
   },
   "MARGARET ASHER GUY|2005-01-14": {
    "accounts": [
-    "1905009960"
+    "1905009960",
+    "1905039940"
    ],
    "checked": "2026-12-08",
    "dod": "2005-01-14",
@@ -13678,7 +13933,8 @@
   },
   "MARY LOUISE TROUTMAN|2012-05-31": {
    "accounts": [
-    "1901023519"
+    "1901023519",
+    "1901022164"
    ],
    "checked": "2026-12-08",
    "county": "Anne Arundel",
@@ -14262,6 +14518,20 @@
    "results": 2,
    "status": "CLOSED"
   },
+  "MICHAEL L KIRBY|2000-06-15": {
+   "accounts": [
+    "0501038044"
+   ],
+   "checked": "2026-12-16",
+   "county": "Calvert",
+   "dod": "2000-06-15",
+   "estate_number": "15600",
+   "record_ids": [
+    "1940427583"
+   ],
+   "results": 5,
+   "status": "ARCHIVED"
+  },
   "MICHAEL LECK|2012-12-01": {
    "accounts": [
     "0909016538"
@@ -14531,6 +14801,20 @@
    "results": 1,
    "status": "CLOSED"
   },
+  "NANCY C MCCULLEY|2013-06-25": {
+   "accounts": [
+    "0501176188"
+   ],
+   "checked": "2026-12-16",
+   "county": "Calvert",
+   "dod": "2013-06-25",
+   "estate_number": "12290",
+   "record_ids": [
+    "1940430112"
+   ],
+   "results": 1,
+   "status": "CLOSED"
+  },
   "NANCY HUGHES|2002-04-04": {
    "accounts": [
     "0502064723"
@@ -14684,7 +14968,8 @@
   },
   "NELLIE E CHASE|1995-02-22": {
    "accounts": [
-    "0908033234"
+    "0908033234",
+    "1904002717"
    ],
    "checked": "2026-11-17",
    "dod": "1995-02-22",
@@ -14712,6 +14997,20 @@
     "1910122329"
    ],
    "results": 6,
+   "status": "CLOSED"
+  },
+  "NICHOLAS JOSEPH FERRANTE|2014-02-16": {
+   "accounts": [
+    "0502088959"
+   ],
+   "checked": "2026-12-16",
+   "county": "St. Mary's",
+   "dod": "2014-02-16",
+   "estate_number": "16518",
+   "record_ids": [
+    "1941105607"
+   ],
+   "results": 1,
    "status": "CLOSED"
   },
   "NICHOLAS M S GREEN|2013-05-20": {
@@ -14781,7 +15080,8 @@
   },
   "NORMAN ALBERT FOX|2012-01-09": {
    "accounts": [
-    "1903008533"
+    "1903008533",
+    "1903021874"
    ],
    "checked": "2026-12-12",
    "county": "Frederick",
@@ -15622,7 +15922,7 @@
    "accounts": [
     "0502037777"
    ],
-   "checked": "2026-11-16",
+   "checked": "2026-12-16",
    "county": "Prince George's",
    "dod": "2004-06-14",
    "estate_number": "68473",
@@ -17467,7 +17767,7 @@
    "accounts": [
     "0502019264"
    ],
-   "checked": "2026-11-16",
+   "checked": "2026-12-16",
    "county": "Calvert",
    "dod": "2006-06-19",
    "estate_number": "18499",
@@ -17951,6 +18251,20 @@
    "results": 1,
    "status": "CLOSED"
   },
+  "RUTH A PUCKETT|2004-01-25": {
+   "accounts": [
+    "0501140531"
+   ],
+   "checked": "2026-12-16",
+   "county": "Howard",
+   "dod": "2004-01-25",
+   "estate_number": "16670",
+   "record_ids": [
+    "1940723758"
+   ],
+   "results": 1,
+   "status": "CLOSED"
+  },
   "RUTH ANN WADE|1985-04-19": {
    "accounts": [
     "0903013375"
@@ -18222,7 +18536,8 @@
   },
   "SANDRA L WOOD|2005-12-09": {
    "accounts": [
-    "0905012252"
+    "0905012252",
+    "1905039525"
    ],
    "checked": "2026-11-17",
    "dod": "2005-12-09",
@@ -18316,6 +18631,16 @@
    ],
    "results": 2,
    "status": "CLOSED"
+  },
+  "SHARON A HARRIS|2011-01-18": {
+   "accounts": [
+    "0501135074",
+    "1217004875"
+   ],
+   "checked": "2026-12-16",
+   "dod": "2011-01-18",
+   "results": 6,
+   "status": "NONE FOUND"
   },
   "SHARON A THOMPSON|1981-02-26": {
    "accounts": [
@@ -19185,6 +19510,15 @@
    "results": 1,
    "status": "CLOSED"
   },
+  "THOMAS E GARRISON|2010-07-28": {
+   "accounts": [
+    "0909030913"
+   ],
+   "checked": "2026-12-16",
+   "dod": "2010-07-28",
+   "results": 3,
+   "status": "NONE FOUND"
+  },
   "THOMAS E HARLEY|1978-09-26": {
    "accounts": [
     "0910012147"
@@ -19528,6 +19862,20 @@
    "results": 1,
    "status": "CLOSED"
   },
+  "TIMOTHY J CLARK|2010-12-08": {
+   "accounts": [
+    "0503167259"
+   ],
+   "checked": "2026-12-16",
+   "county": "Prince George's",
+   "dod": "2010-12-08",
+   "estate_number": "86545",
+   "record_ids": [
+    "1940902733"
+   ],
+   "results": 11,
+   "status": "CLOSED"
+  },
   "TIMOTHY W BURDEAUX|2005-01-05": {
    "accounts": [
     "0503107221"
@@ -19639,6 +19987,20 @@
    "dod": "1997-06-11",
    "results": 3,
    "status": "NONE FOUND"
+  },
+  "VERONICA LYNN HARRIS|2008-09-08": {
+   "accounts": [
+    "0501122789"
+   ],
+   "checked": "2026-12-16",
+   "county": "Baltimore City",
+   "dod": "2008-09-08",
+   "estate_number": "84714",
+   "record_ids": [
+    "1941317718"
+   ],
+   "results": 1,
+   "status": "CLOSED"
   },
   "VERONICA M TAYLOR|1997-11-06": {
    "accounts": [
@@ -20030,7 +20392,8 @@
   },
   "WALTER WENDELL REID|1996-03-02": {
    "accounts": [
-    "0502048124"
+    "0502048124",
+    "0502059371"
    ],
    "checked": "2026-11-22",
    "dod": "1996-03-02",
@@ -20804,6 +21167,20 @@
    "results": 1,
    "status": "ARCHIVED"
   },
+  "WILSON L PARRAN|1989-10-04": {
+   "accounts": [
+    "0502017113"
+   ],
+   "checked": "2026-12-16",
+   "county": "Calvert",
+   "dod": "1989-10-04",
+   "estate_number": "4557",
+   "record_ids": [
+    "1940435350"
+   ],
+   "results": 2,
+   "status": "CLOSED"
+  },
   "WINSCO WALLACE|2008-02-01": {
    "accounts": [
     "0502010844"
@@ -20850,5 +21227,5 @@
    "status": "NONE FOUND"
   }
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }
