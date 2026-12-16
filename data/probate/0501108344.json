@@ -1,0 +1,368 @@
+{
+ "account": "0501108344",
+ "estates": [
+  {
+   "estate_number": "73172",
+   "status": "CLOSED",
+   "type": "RE",
+   "date_opened": "09/10/2009",
+   "date_closed": "12/14/2010",
+   "decedent": "JOHN L GLASS",
+   "date_of_death": "9/2/2009",
+   "date_of_filing": "09/10/2009",
+   "will": "PROBATED",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "PAMELA S KIPP",
+     "address": "2211 ABERDEEN DRIVE, CROFTON, MD 21114"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "09/10/2009",
+     "n": 1,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE",
+     "pages": 3
+    },
+    {
+     "filed": "09/10/2009",
+     "n": 2,
+     "code": "1118",
+     "desc": "CONSENT TO APPOINTMENT OF PERSONAL REPRESENTATIVE",
+     "pages": 1
+    },
+    {
+     "filed": "09/10/2009",
+     "n": 3,
+     "code": "1117",
+     "desc": "WAIVER OF BOND",
+     "pages": 1
+    },
+    {
+     "filed": "09/10/2009",
+     "n": 4,
+     "code": "1115",
+     "desc": "BOND OF PERSONAL REPRESENTATIVE",
+     "pages": 2
+    },
+    {
+     "filed": "09/10/2009",
+     "n": 5,
+     "code": "1106",
+     "desc": "APPOINTMENT OF RESIDENT AGENT",
+     "pages": 1
+    },
+    {
+     "filed": "09/10/2009",
+     "n": 6,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 2
+    },
+    {
+     "filed": "09/10/2009",
+     "n": 7,
+     "code": "1114",
+     "desc": "NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS",
+     "pages": 1
+    },
+    {
+     "filed": "09/10/2009",
+     "n": 8,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER",
+     "pages": 1
+    },
+    {
+     "filed": "09/10/2009",
+     "n": 9,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "09/14/2009",
+     "n": 10,
+     "code": "1101",
+     "desc": "WAIVER OF NOTICE (SDB)",
+     "pages": 1
+    },
+    {
+     "filed": "10/06/2009",
+     "n": 11,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED APRIL 25, 1992 (UNPROBATED) (SDB)",
+     "pages": 10
+    },
+    {
+     "filed": "10/06/2009",
+     "n": 12,
+     "code": "1426",
+     "desc": "PETITION TO ADMIT WILL TO PROBATE (SDB)",
+     "pages": 4
+    },
+    {
+     "filed": "10/06/2009",
+     "n": 13,
+     "code": "1391",
+     "desc": "PETITION OF RESIGINATION OF PERSONAL REPRESENTATIVE (SDB)",
+     "pages": 2
+    },
+    {
+     "filed": "10/13/2009",
+     "n": 15,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE",
+     "pages": 3
+    },
+    {
+     "filed": "10/13/2009",
+     "n": 16,
+     "code": "1116",
+     "desc": "NOMINAL BOND OF PERSONAL REPRESENTATIVE",
+     "pages": 3
+    },
+    {
+     "filed": "10/13/2009",
+     "n": 17,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "10/13/2009",
+     "n": 18,
+     "code": "1114",
+     "desc": "NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS (12/04/09 2 CERT MAIL RETURNED RESENT REGULAR MAIL LLL)",
+     "pages": 1
+    },
+    {
+     "filed": "10/13/2009",
+     "n": 19,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER",
+     "pages": 1
+    },
+    {
+     "filed": "10/13/2009",
+     "n": 20,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "10/14/2009",
+     "n": 21,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION (REGULAR ESTATE) (SDB)",
+     "pages": 2
+    },
+    {
+     "filed": "11/13/2009",
+     "n": 22,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION (REGULAR ESTATE) (11/18/09 1 CERT MAIL REC'D LLL) (11/20/09 2 CERT MAIL REC'D LLL) (12/14/09 1 CERT MAIL RET'D RESENT REGULAR MAIL LLL)  (01/13/10, 1 CERT MAIL RET'D RESENT REGULAR MAIL LLL)",
+     "pages": 10
+    },
+    {
+     "filed": "12/18/2009",
+     "n": 23,
+     "code": "1245",
+     "desc": "PETITION FOR ATTORNEY'S FEE - FILED  (LCR)",
+     "pages": 9
+    },
+    {
+     "filed": "01/04/2010",
+     "n": 24,
+     "code": "1110",
+     "desc": "AMENDED NOTICE OF VERIFIED PETITION FOR ALLOWANCE OF ATTORNEY'S FEES (LCR)",
+     "pages": 3
+    },
+    {
+     "filed": "01/08/2010",
+     "n": 26,
+     "code": "1141",
+     "desc": "ELECTION OF PERSONAL REPRESENTATIVE FOR MODIFIED ADMINISTRATION (LCR)",
+     "pages": 2
+    },
+    {
+     "filed": "01/08/2010",
+     "n": 27,
+     "code": "1142",
+     "desc": "(7) CONSENT TO ELECTION FOR MODIFIED ADMINSTRATION (LCR)",
+     "pages": 7
+    },
+    {
+     "filed": "01/12/2010",
+     "n": 28,
+     "code": "1104",
+     "desc": "AMENDED LIST OF INTERESTED PERSONS (LCR)",
+     "pages": 2
+    },
+    {
+     "filed": "01/13/2010",
+     "n": 29,
+     "code": "1331",
+     "desc": "LETTER FROM WALTER S.B. CHILDS, ESQUIRE REQUESTING CHANGE IN NAME OF INTERESTED PERSON (LCR)",
+     "pages": 1
+    },
+    {
+     "filed": "02/01/2010",
+     "n": 30,
+     "code": "1128",
+     "desc": "CLAIM AGAINST DECEDENT'S ESTATE-PASADENA RECEIVABLES, INC. (GA)",
+     "pages": 3
+    },
+    {
+     "filed": "02/01/2010",
+     "n": 31,
+     "code": "1128",
+     "desc": "CLAIM AGAINST DECEDENT'S ESTATE-PASADENA RECEIVABLES, INC. (GA)",
+     "pages": 3
+    },
+    {
+     "filed": "03/15/2010",
+     "n": 32,
+     "code": "1244",
+     "desc": "LETTER FOR UNPAID NOTICE",
+     "pages": 2
+    },
+    {
+     "filed": "04/05/2010",
+     "n": 33,
+     "code": "1128",
+     "desc": "CLAIM AGAINST DECEDENT'S ESTATE-ANNE ARUNDEL MEDICAL CENTER (GA)",
+     "pages": 2
+    },
+    {
+     "filed": "04/15/2010",
+     "n": 34,
+     "code": "1129",
+     "desc": "NOTICE OF DISALLOWANCE - ANNE ARUNDEL MEDICAL CENTER (LCR)",
+     "pages": 3
+    },
+    {
+     "filed": "06/01/2010",
+     "n": 35,
+     "code": "1244",
+     "desc": "PROOF OF NOTICE PAYMENT",
+     "pages": 1
+    },
+    {
+     "filed": "07/14/2010",
+     "n": 36,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR FINAL REPORT UNDER MODIFIED ADMINISTRATION",
+     "pages": 1
+    },
+    {
+     "filed": "07/20/2010",
+     "n": 37,
+     "code": "1312",
+     "desc": "LETTER FROM WALTER SB CHILDS ABOUT CHANGE OF ADDRESS FOR IP",
+     "pages": 1
+    },
+    {
+     "filed": "08/10/2010",
+     "n": 38,
+     "code": "1146",
+     "desc": "(8) CONSENTS TO EXTEND TIME TO FILE FINAL REPORT AND TO MAKE DISTRIBUTION IN A MODIFIED ADMINISTRATION (LCR)",
+     "pages": 9
+    },
+    {
+     "filed": "10/20/2010",
+     "n": 39,
+     "code": "1245",
+     "desc": "PETITION FOR ATTORNEY'S FEE (LCR)",
+     "pages": 20
+    },
+    {
+     "filed": "11/08/2010",
+     "n": 41,
+     "code": "1312",
+     "desc": "CHANGE OF ADDRESSES (LCR)",
+     "pages": 1
+    },
+    {
+     "filed": "11/16/2010",
+     "n": 42,
+     "code": "1202",
+     "desc": "MOTION TO WITHDRAW APPEARANCE",
+     "pages": 4
+    },
+    {
+     "filed": "12/06/2010",
+     "n": 43,
+     "code": "1122",
+     "desc": "INVENTORY (SDB)",
+     "pages": 6
+    },
+    {
+     "filed": "12/07/2010",
+     "n": 44,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING MOTION TO WITHDRAW APPEARANCE - 9 COPIES MAILED 12/7/2010 (KAG)",
+     "pages": 2
+    },
+    {
+     "filed": "12/08/2010",
+     "n": 45,
+     "code": "1385",
+     "desc": "FIRST AND FINAL ACCOUNT (SDB)",
+     "pages": 11
+    },
+    {
+     "filed": "12/09/2010",
+     "n": 46,
+     "code": "1223",
+     "desc": "FAXED SATISFACTION OF CLAIM-PASADENA RECEIVABLES, INC. (LLL)",
+     "pages": 2
+    },
+    {
+     "filed": "12/09/2010",
+     "n": 47,
+     "code": "1223",
+     "desc": "FAXED SATISFACTION OF CLAIM-PASADENA RECEIVABLES, INC. (LLL)",
+     "pages": 2
+    },
+    {
+     "filed": "12/09/2010",
+     "n": 48,
+     "code": "1432",
+     "desc": "REGISTER OF WILLS NOTICE OF REVOCATION OF MODIFIED ADMINISTRATION (JJD)",
+     "pages": 1
+    },
+    {
+     "filed": "12/14/2010",
+     "n": 49,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING FIRST AND FINAL ACCOUNT ON DECEMBER 14, 2010 (8 COPIES MAILED) (SDB)",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2010-12-14",
+   "interested_persons": [
+    {
+     "name": "PAMELA S KIPP",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 8,
+   "probate_age_days": 460,
+   "days_since_last_docket": 5846,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-16",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1940212515",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1940212515",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "JOHN GLASS"
+  }
+ ]
+}

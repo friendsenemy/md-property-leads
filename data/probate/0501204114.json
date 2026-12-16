@@ -1,0 +1,81 @@
+{
+ "account": "0501204114",
+ "estates": [
+  {
+   "estate_number": "12932",
+   "status": "ARCHIVED",
+   "type": "SE",
+   "date_opened": "01/14/2015",
+   "date_closed": "01/14/2015",
+   "decedent": "ALAN J SYLIER",
+   "date_of_death": "2/16/2011",
+   "date_of_filing": "01/14/2015",
+   "will": "NO WILL",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "LANA J SYLIER",
+     "address": "13137 WINDJAMMER AVE, SOLOMONS, MD 20688"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "01/14/2015",
+     "n": 1,
+     "code": "1103",
+     "desc": "SMALL ESTATE PETITION FOR ADMINISTRATION",
+     "pages": 3
+    },
+    {
+     "filed": "01/14/2015",
+     "n": 2,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "01/14/2015",
+     "n": 3,
+     "code": "1108",
+     "desc": "ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "01/14/2015",
+     "n": 4,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "08/28/2019",
+     "n": 5,
+     "code": "1505",
+     "desc": "DOCUMENT DISPOSAL ACTION",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2019-08-28",
+   "interested_persons": [
+    {
+     "name": "LANA J SYLIER",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 1428,
+   "probate_age_days": 0,
+   "days_since_last_docket": 2667,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-16",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1940431392",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1940431392",
+   "title_class": "UNKNOWN",
+   "title_class_label": "Estate status 'ARCHIVED'",
+   "decedent_searched": "ALAN J SYLIER"
+  }
+ ]
+}

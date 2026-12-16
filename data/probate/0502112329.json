@@ -1,0 +1,81 @@
+{
+ "account": "0502112329",
+ "estates": [
+  {
+   "estate_number": "12788",
+   "status": "CLOSED",
+   "type": "SE",
+   "date_opened": "08/26/2014",
+   "date_closed": "08/27/2014",
+   "decedent": "ALFREDA IRENE SMITH",
+   "date_of_death": "7/3/2014",
+   "date_of_filing": "08/26/2014",
+   "will": "UNPROBATED",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "ROY R SMITH",
+     "address": "P.O. BOX 503, HUNTINGTOWN, MD 20639"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "08/26/2014",
+     "n": 1,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED MARCH 04,",
+     "pages": 1997
+    },
+    {
+     "filed": "08/27/2014",
+     "n": 2,
+     "code": "1103",
+     "desc": "SMALL ESTATE PETITION FOR ADMINISTRATION",
+     "pages": 6
+    },
+    {
+     "filed": "08/27/2014",
+     "n": 3,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "08/27/2014",
+     "n": 4,
+     "code": "1108",
+     "desc": "ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "08/27/2014",
+     "n": 5,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    }
+   ],
+   "last_docket_activity": "2014-08-27",
+   "interested_persons": [
+    {
+     "name": "ROY R SMITH",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 54,
+   "probate_age_days": 1,
+   "days_since_last_docket": 4494,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-16",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1940426297",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1940426297",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "ALFREDA IRENE SMITH"
+  }
+ ]
+}
