@@ -1,52 +1,15 @@
 {
- "generated_at": "2026-12-16T05:20:23+00:00",
+ "generated_at": "2026-12-16T20:27:03+00:00",
  "sources": {
   "montgomery": {
-   "checked": "2026-12-16T05:15:00+00:00",
-   "count": 2
+   "checked": "2026-12-16T20:26:05+00:00",
+   "count": 0
   },
   "pasted": {
    "count": 43
   }
  },
  "rows": [
-  {
-   "case": "D-06-CV-25-028378",
-   "source": "montgomery-sheriff",
-   "from": "Montgomery Sheriff sale notice",
-   "notice_url": "https://assets.montgomerycountymd.gov/files/2026-11/2354%20Sun%20Valley%20Circle%2C%20Unit%202-E%2C%20Silver%20Spring%2C%20Maryland%2020906.pdf",
-   "county": "MONT",
-   "court": "Montgomery County",
-   "address": "2354 Sun Valley Circle, Unit 2-E, Silver Spring, Maryland 20906",
-   "city": "",
-   "plaintiff": "Mont - gomery County, Maryland, and to me as Sheriff of said County, directed at the suit of Kimberly Place Condominium",
-   "defendant": "Benjamin and Augustina Sube in the District Court for Montgomery County",
-   "caption": "Mont - gomery County, Maryland, and to me as Sheriff of said County, directed at the suit of Kimberly Place Condominium vs. Benjamin and Augustina Sube in the District Court for Montgomery County",
-   "hoa": true,
-   "sale_date": "1972-02-01",
-   "sale_time": "",
-   "deposit": "",
-   "subject_to": true,
-   "notice_excerpt": "SHERIFF\u2019S SALE VALUABLE REAL PROPERTY STATE OF MARYLAND MONTGOMERY COUNTY , TO WIT: By virtue of a Writ of Execution issued by the District Court for Mont - gomery County, Maryland, and to me as Sheriff of said County, directed at the suit of Kimberly Place Condominium v. Benjamin and Augustina Sube in the District Court for Montgomery County, Maryland Case No. D-06-CV-25-028378 this 13th day of August 2026, seized and taken into execution all the right and title, claim, interest, and estate, at the time the judgment became a lien on the property, both at law and in equity of the said Benjamin and Augustina Sube of, in, to, and about the following described property to wit: Real property of Benjamin and Augustina Sube located at 2354 Sun Valley Circle, Unit 2E, Silver Spring, Maryland 20906 and fur - ther described as Unit Numbered and Letter 2-E in \u201cKimberly Place Condominium\u201d, a horizo",
-   "prop": {
-    "acct": "161301530251",
-    "address": "2354 SUN VALLEY CIR",
-    "city": "SILVER SPRING",
-    "zip": "20906",
-    "ooi": "H",
-    "value": 280000,
-    "tradate": "20091109",
-    "price": 175000,
-    "deed": "38317/0386",
-    "jurs": "MONT",
-    "mail": "2354 SUN VALLEY CIR # 2E, SILVER SPRING",
-    "use": "Residential Condominium",
-    "built": "1971",
-    "sdat": "https://sdat.dat.maryland.gov/RealPropertyAdmin/Pages/view.aspx?County=16&SearchType=ACCT&District=13&AccountNumber=01530251",
-    "matches": 1
-   },
-   "first_seen": "2026-11-25T20:41:28+00:00"
-  },
   {
    "case": "018607",
    "source": "montgomery-sheriff",
