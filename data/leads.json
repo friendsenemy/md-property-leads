@@ -590638,6 +590638,14 @@
  ],
  "runs": [
   {
+   "started_at": "2026-12-17T16:08:21+00:00",
+   "completed_at": "2026-12-17T16:08:22+00:00",
+   "obituaries_scraped": 0,
+   "obituaries_checked": 0,
+   "properties_matched": 0,
+   "leads_created": 0
+  },
+  {
    "started_at": "2026-12-16T19:42:00+00:00",
    "completed_at": "2026-12-16T19:47:13+00:00",
    "obituaries_scraped": 1996,
@@ -591108,23 +591116,15 @@
    "obituaries_checked": 110,
    "properties_matched": 151,
    "leads_created": 45
-  },
-  {
-   "started_at": "2026-10-17T13:18:12+00:00",
-   "completed_at": "2026-10-17T13:25:21+00:00",
-   "obituaries_scraped": 2243,
-   "obituaries_checked": 130,
-   "properties_matched": 110,
-   "leads_created": 46
   }
  ],
- "generated_at": "2026-12-16T19:47:13+00:00",
+ "generated_at": "2026-12-17T16:08:22+00:00",
  "last_run": {
-  "started_at": "2026-12-16T19:42:00+00:00",
-  "completed_at": "2026-12-16T19:47:13+00:00",
-  "obituaries_scraped": 1996,
-  "obituaries_checked": 85,
-  "properties_matched": 145,
-  "leads_created": 31
+  "started_at": "2026-12-17T16:08:21+00:00",
+  "completed_at": "2026-12-17T16:08:22+00:00",
+  "obituaries_scraped": 0,
+  "obituaries_checked": 0,
+  "properties_matched": 0,
+  "leads_created": 0
  }
 }
