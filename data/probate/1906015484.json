@@ -1,0 +1,172 @@
+{
+ "account": "1906015484",
+ "estates": [
+  {
+   "estate_number": "12530",
+   "status": "CLOSED",
+   "type": "MA",
+   "date_opened": "08/29/2005",
+   "date_closed": "06/20/2006",
+   "decedent": "HELEN MARIE HYNSON",
+   "date_of_death": "8/17/2005",
+   "date_of_filing": "08/29/2005",
+   "will": "NO WILL",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "JOHN C. HYNSON",
+     "address": "24611 BLACKISTONE ROAD, HOLLYWOOD, MD 20636"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "08/29/2005",
+     "n": 1,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE",
+     "pages": 3
+    },
+    {
+     "filed": "08/29/2005",
+     "n": 2,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "08/29/2005",
+     "n": 3,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "09/06/2005",
+     "n": 4,
+     "code": "1117",
+     "desc": "WAIVER OF BOND",
+     "pages": 1
+    },
+    {
+     "filed": "09/06/2005",
+     "n": 5,
+     "code": "1115",
+     "desc": "BOND OF PERSONAL REPRESENTATIVE IN THE AMOUNT OF $13,000.00",
+     "pages": 2
+    },
+    {
+     "filed": "09/06/2005",
+     "n": 6,
+     "code": "1101",
+     "desc": "WAIVER OF NOTICE SIGNED BY CHARLES ALFRED HYNSON",
+     "pages": 1
+    },
+    {
+     "filed": "09/06/2005",
+     "n": 7,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER",
+     "pages": 1
+    },
+    {
+     "filed": "09/06/2005",
+     "n": 8,
+     "code": "1278",
+     "desc": "ACKNOWLEDGEMENT OF RECEIPT OR DELIVERY OF SCHEDULE OF MANDATORY FILING DEADLINES, FORMS AND INSTRUCTIONS",
+     "pages": 1
+    },
+    {
+     "filed": "09/06/2005",
+     "n": 9,
+     "code": "1114",
+     "desc": "NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS",
+     "pages": 3
+    },
+    {
+     "filed": "09/06/2005",
+     "n": 10,
+     "code": "1380",
+     "desc": "REGISTER OF WILLS CERTIFICATE OF SERVICE OF NOTICE OF APPOINTMENT (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "09/06/2005",
+     "n": 11,
+     "code": "1141",
+     "desc": "ELECTION OF PERSONAL REPRESENTATIVE FOR MODIFIED ADMINISTRATION",
+     "pages": 1
+    },
+    {
+     "filed": "09/06/2005",
+     "n": 12,
+     "code": "1142",
+     "desc": "CONSENT TO ELECTION FOR MODIFIED ADMINSTRATION",
+     "pages": 1
+    },
+    {
+     "filed": "09/30/2005",
+     "n": 13,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "06/05/2006",
+     "n": 14,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR FINAL REPORT UNDER MODIFIED ADMINISTRATION",
+     "pages": 1
+    },
+    {
+     "filed": "06/20/2006",
+     "n": 15,
+     "code": "1336",
+     "desc": "RECEIPTS #18957",
+     "pages": 1
+    },
+    {
+     "filed": "06/20/2006",
+     "n": 16,
+     "code": "1338",
+     "desc": "DOCUMENTATION FOR MODIFIED ADMINISTRATION",
+     "pages": 17
+    },
+    {
+     "filed": "06/20/2006",
+     "n": 17,
+     "code": "1143",
+     "desc": "FINAL REPORT UNDER MODIFIED ADMINISTRATION",
+     "pages": 4
+    },
+    {
+     "filed": "06/20/2006",
+     "n": 18,
+     "code": "1144",
+     "desc": "CERTIFICATE OF SERVICE OF FINAL REPORT UNDER MODIFIED ADMINISTRATION",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2006-06-20",
+   "interested_persons": [
+    {
+     "name": "JOHN C. HYNSON",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 12,
+   "probate_age_days": 295,
+   "days_since_last_docket": 7487,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-19",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1943210152",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1943210152",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "HELEN MARIE HYNSON"
+  }
+ ]
+}
