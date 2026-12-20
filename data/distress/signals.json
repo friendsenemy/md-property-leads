@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T15:25:04+00:00",
+ "generated_at": "2026-12-20T16:19:12+00:00",
  "note": "Fire / vacancy / code-enforcement / foreclosure-registry signals matched to SDAT parcels. A block-level fire lists every candidate parcel and is never a confirmed match.",
  "sources": {
   "osfm": {
@@ -11,20 +11,20 @@
    "fetched": 0
   },
   "montgomery": {
-   "fetched": 325,
-   "matched": 300
+   "fetched": 323,
+   "matched": 298
   },
   "prince_georges": {
-   "fetched": 5911,
-   "matched": 5810
+   "fetched": 5900,
+   "matched": 5800
   },
   "charles_code": {
    "fetched": 2388,
    "matched": 2371
   },
   "accela_code": {
-   "fetched": 11134,
-   "matched": 9523
+   "fetched": 11143,
+   "matched": 9531
   },
   "water_usage": {
    "fetched": 2045,
@@ -32,19 +32,19 @@
    "bare_lot": 78
   }
  },
- "accounts": 15517,
+ "accounts": 15519,
  "kinds": {
   "CODE_VIOLATIONS": 3201,
-  "DEMO_PERMIT": 248,
+  "DEMO_PERMIT": 247,
   "FIRE": 6,
   "FIRE_REPAIR_PERMIT": 1,
-  "FORECLOSURE_REGISTRY": 5805,
-  "NUISANCE_CASE": 3616,
+  "FORECLOSURE_REGISTRY": 5795,
+  "NUISANCE_CASE": 3622,
   "REPEAT_CODE_CASES": 3936,
   "VACANT_NOTICE": 378,
   "WATER_SHUTOFF": 74,
   "ZERO_WATER_USAGE": 1678,
-  "ZONING_CASE": 994,
+  "ZONING_CASE": 995,
   "STALE_TAX_CERT": 596,
   "ZOMBIE_DOT": 10
  },
@@ -67,7 +67,7 @@
     "cause": null,
     "matched_address": "1151 MIDDLENECK RD",
     "candidates": 1,
-    "days_since": 253,
+    "days_since": 254,
     "cooling": false
    }
   ],
@@ -89,7 +89,7 @@
     "cause": null,
     "matched_address": "510 ACADEMY ST",
     "candidates": 1,
-    "days_since": 275,
+    "days_since": 276,
     "cooling": false
    }
   ],
@@ -111,7 +111,7 @@
     "cause": null,
     "matched_address": "145 S PROSPECT ST",
     "candidates": 1,
-    "days_since": 277,
+    "days_since": 278,
     "cooling": false
    }
   ],
@@ -133,7 +133,7 @@
     "cause": null,
     "matched_address": "860 ERIE ST",
     "candidates": 1,
-    "days_since": 283,
+    "days_since": 284,
     "cooling": false
    }
   ],
@@ -155,7 +155,7 @@
     "cause": null,
     "matched_address": "39580 WALNUT CIR",
     "candidates": 1,
-    "days_since": 302,
+    "days_since": 303,
     "cooling": false
    }
   ],
@@ -177,7 +177,7 @@
     "cause": null,
     "matched_address": "6904 PENTRIDGE LN",
     "candidates": 1,
-    "days_since": 308,
+    "days_since": 309,
     "cooling": false
    }
   ],
@@ -227,23 +227,6 @@
     "residential": true,
     "open": true,
     "matched_address": "12329 LA PLATA ST",
-    "candidates": 1
-   }
-  ],
-  "160800750407": [
-   {
-    "kind": "CODE_VIOLATIONS",
-    "source": "Montgomery County DHCA \u2014 housing code case",
-    "url": "https://data.montgomerycountymd.gov/d/k9nj-z35d",
-    "date": "2025-12-19",
-    "county": "Montgomery",
-    "address": "14709 BAUER DR",
-    "precision": "exact",
-    "detail": "Case 196239 \u00b7 28 item(s): General Condition: Automobile/Vehicle; General Condition: Solid Waste; Grass and Weeds: Yard",
-    "ref": "196239",
-    "residential": true,
-    "open": true,
-    "matched_address": "14709 BAUER DR",
     "candidates": 1
    }
   ],
@@ -1012,23 +995,6 @@
     "candidates": 1
    }
   ],
-  "160700524378": [
-   {
-    "kind": "CODE_VIOLATIONS",
-    "source": "Montgomery County DHCA \u2014 housing code case",
-    "url": "https://data.montgomerycountymd.gov/d/k9nj-z35d",
-    "date": "2026-07-15",
-    "county": "Montgomery",
-    "address": "4900 BATTERY LN",
-    "precision": "exact",
-    "detail": "Case 201131 \u00b7 48 item(s): Cooling/ Heating: HVAC; Door locked: Door; General Condition: Elevator; General Condition: HVAC",
-    "ref": "201131",
-    "residential": true,
-    "open": true,
-    "matched_address": "4900 BATTERY LN",
-    "candidates": 1
-   }
-  ],
   "160901523530": [
    {
     "kind": "CODE_VIOLATIONS",
@@ -1182,19 +1148,20 @@
     "candidates": 3
    }
   ],
-  "160700656667": [
+  "160500366663": [
    {
-    "kind": "DEMO_PERMIT",
-    "source": "Montgomery County DPS \u2014 demolition permit",
-    "url": "https://data.montgomerycountymd.gov/d/b6ht-fw3x",
-    "date": "2025-12-19",
+    "kind": "CODE_VIOLATIONS",
+    "source": "Montgomery County DHCA \u2014 housing code case",
+    "url": "https://data.montgomerycountymd.gov/d/k9nj-z35d",
+    "date": "2026-08-20",
     "county": "Montgomery",
-    "address": "5500 GLENWOOD RD",
+    "address": "14608 STONE HOUSE CT",
     "precision": "exact",
-    "detail": "Permit 1144386 \u00b7 Finaled \u00b7 DEMOLISH \u00b7 Single Family Dwelling",
-    "ref": "1144386",
+    "detail": "Case 201876 \u00b7 8 item(s): General Condition: Accessory Dwelling Unit -Attached; General Condition: Egress/Fire Safety; General Condition: Electrical Outlet; General Condition: Light/ Electrical Fixture",
+    "ref": "201876",
     "residential": true,
-    "matched_address": "5500 GLENWOOD RD",
+    "open": false,
+    "matched_address": "14608 STONE HOUSE CT",
     "candidates": 1
    }
   ],
@@ -5104,320 +5071,6 @@
     "candidates": 1
    }
   ],
-  "17101044122": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2025-05-02",
-    "county": "Prince George's",
-    "address": "7952 Ashford Boulevard Ashford BLVD",
-    "precision": "exact",
-    "detail": "Registered 2025-05-02 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "1044122",
-    "residential": true,
-    "matched_address": "7952 ASHFORD BLVD",
-    "candidates": 1
-   },
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-19",
-    "county": "Prince George's",
-    "address": "7952  Ashford BLVD",
-    "precision": "exact",
-    "detail": "Registered 2024-12-19 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "1044122",
-    "residential": true,
-    "matched_address": "7952 ASHFORD BLVD",
-    "candidates": 1
-   }
-  ],
-  "17121230325": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2025-01-06",
-    "county": "Prince George's",
-    "address": "4713 Summertime DR",
-    "precision": "exact",
-    "detail": "Registered 2025-01-06 \u00b7 occupied: Unavailable \u00b7 Unavailable",
-    "ref": "1212303",
-    "residential": false,
-    "matched_address": "4713 SUMMERTIME DR",
-    "candidates": 1
-   },
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-19",
-    "county": "Prince George's",
-    "address": "4713 Summertime DR",
-    "precision": "exact",
-    "detail": "Registered 2024-12-19 \u00b7 occupied: Unavailable \u00b7 Unavailable",
-    "ref": "1230325",
-    "residential": false,
-    "matched_address": "4713 SUMMERTIME DR",
-    "candidates": 1
-   }
-  ],
-  "17032840007": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-23",
-    "county": "Prince George's",
-    "address": "14402 Town Farm RD",
-    "precision": "exact",
-    "detail": "Registered 2024-12-23 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "2840007",
-    "residential": true,
-    "matched_address": "14402 TOWN FARM RD",
-    "candidates": 1
-   },
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-19",
-    "county": "Prince George's",
-    "address": "14402  Town Farm IRTA 14002 Town Farm RD",
-    "precision": "exact",
-    "detail": "Registered 2024-12-19 \u00b7 occupied: Unavailable \u00b7 Unavailable",
-    "ref": "2840007",
-    "residential": false,
-    "matched_address": "14402 TOWN FARM RD",
-    "candidates": 1
-   }
-  ],
-  "17182054450": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-23",
-    "county": "Prince George's",
-    "address": "7724 Swan TER",
-    "precision": "exact",
-    "detail": "Registered 2024-12-23 \u00b7 occupied: Unavailable \u00b7 Unavailable",
-    "ref": "2054450",
-    "residential": false,
-    "matched_address": "7724 SWAN TER",
-    "candidates": 1
-   },
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-19",
-    "county": "Prince George's",
-    "address": "7724 Swan TER",
-    "precision": "exact",
-    "detail": "Registered 2024-12-19 \u00b7 occupied: Unavailable \u00b7 Unavailable",
-    "ref": "2054450",
-    "residential": false,
-    "matched_address": "7724 SWAN TER",
-    "candidates": 1
-   }
-  ],
-  "17073580081": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2026-03-25",
-    "county": "Prince George's",
-    "address": "13109 F Fox Bow  DR",
-    "precision": "exact",
-    "detail": "Registered 2026-03-25 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "3580081",
-    "residential": true,
-    "matched_address": "13109 FOX BOW DR",
-    "candidates": 1
-   },
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2025-07-09",
-    "county": "Prince George's",
-    "address": "13109 Fox Bow  DR",
-    "precision": "exact",
-    "detail": "Registered 2025-07-09 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "3580081",
-    "residential": true,
-    "matched_address": "13109 FOX BOW DR",
-    "candidates": 1
-   },
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-19",
-    "county": "Prince George's",
-    "address": "13109  Fox Bow DR",
-    "precision": "exact",
-    "detail": "Registered 2024-12-19 \u00b7 occupied: Unavailable \u00b7 Unavailable",
-    "ref": "3580081",
-    "residential": false,
-    "matched_address": "13109 FOX BOW DR",
-    "candidates": 1
-   }
-  ],
-  "17182096501": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2026-05-11",
-    "county": "Prince George's",
-    "address": "922 ABEL  AVE",
-    "precision": "exact",
-    "detail": "Registered 2026-05-11 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "096501",
-    "residential": true,
-    "matched_address": "922 ABEL AVE",
-    "candidates": 1
-   },
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2026-05-05",
-    "county": "Prince George's",
-    "address": "922 ABEL AVE",
-    "precision": "exact",
-    "detail": "Registered 2026-05-05 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "2096501",
-    "residential": true,
-    "matched_address": "922 ABEL AVE",
-    "candidates": 1
-   },
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-19",
-    "county": "Prince George's",
-    "address": "922  ABEL  AVE",
-    "precision": "exact",
-    "detail": "Registered 2024-12-19 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "096501",
-    "residential": true,
-    "matched_address": "922 ABEL AVE",
-    "candidates": 1
-   }
-  ],
-  "17060459974": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-23",
-    "county": "Prince George's",
-    "address": "3728 DIANNA RD",
-    "precision": "exact",
-    "detail": "Registered 2024-12-23 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "0604599",
-    "residential": true,
-    "matched_address": "3728 DIANNA RD",
-    "candidates": 1
-   },
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-19",
-    "county": "Prince George's",
-    "address": "3728  Dianna  RD",
-    "precision": "exact",
-    "detail": "Registered 2024-12-19 \u00b7 occupied: Unavailable \u00b7 Unavailable",
-    "ref": "0459974",
-    "residential": false,
-    "matched_address": "3728 DIANNA RD",
-    "candidates": 1
-   }
-  ],
-  "17121306703": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2025-03-11",
-    "county": "Prince George's",
-    "address": "1109  MARCY  AVE",
-    "precision": "exact",
-    "detail": "Registered 2025-03-11 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "1306703",
-    "residential": true,
-    "matched_address": "1109 MARCY AVE",
-    "candidates": 1
-   },
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-19",
-    "county": "Prince George's",
-    "address": "1109  Marcy AVE",
-    "precision": "exact",
-    "detail": "Registered 2024-12-19 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "1306703",
-    "residential": true,
-    "matched_address": "1109 MARCY AVE",
-    "candidates": 1
-   }
-  ],
-  "17202230738": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-19",
-    "county": "Prince George's",
-    "address": "6511  Fairbanks  ST",
-    "precision": "exact",
-    "detail": "Registered 2024-12-19 \u00b7 occupied: Unavailable \u00b7 Unavailable",
-    "ref": "2230738",
-    "residential": false,
-    "matched_address": "6511 FAIRBANKS ST",
-    "candidates": 1
-   }
-  ],
-  "17073466372": [
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-24",
-    "county": "Prince George's",
-    "address": "12702 Henderson Chapel CT",
-    "precision": "exact",
-    "detail": "Registered 2024-12-24 \u00b7 occupied: Unavailable \u00b7 Unavailable",
-    "ref": "466372",
-    "residential": false,
-    "matched_address": "12702 HENDERSON CHAPEL LN",
-    "candidates": 1
-   },
-   {
-    "kind": "FORECLOSURE_REGISTRY",
-    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-    "date": "2024-12-19",
-    "county": "Prince George's",
-    "address": "12702 Henderson Chapel LN",
-    "precision": "exact",
-    "detail": "Registered 2024-12-19 \u00b7 occupied: Unavailable \u00b7 Residential",
-    "ref": "3466637",
-    "residential": true,
-    "matched_address": "12702 HENDERSON CHAPEL LN",
-    "candidates": 1
-   }
-  ],
   "17050357301": [
    {
     "kind": "FORECLOSURE_REGISTRY",
@@ -5810,6 +5463,22 @@
     "candidates": 1
    }
   ],
+  "17032840007": [
+   {
+    "kind": "FORECLOSURE_REGISTRY",
+    "source": "Prince George's County \u2014 Foreclosed Property Registry",
+    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
+    "date": "2024-12-23",
+    "county": "Prince George's",
+    "address": "14402 Town Farm RD",
+    "precision": "exact",
+    "detail": "Registered 2024-12-23 \u00b7 occupied: Unavailable \u00b7 Residential",
+    "ref": "2840007",
+    "residential": true,
+    "matched_address": "14402 TOWN FARM RD",
+    "candidates": 1
+   }
+  ],
   "17060521104": [
    {
     "kind": "FORECLOSURE_REGISTRY",
@@ -5888,6 +5557,22 @@
     "candidates": 1
    }
   ],
+  "17182054450": [
+   {
+    "kind": "FORECLOSURE_REGISTRY",
+    "source": "Prince George's County \u2014 Foreclosed Property Registry",
+    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
+    "date": "2024-12-23",
+    "county": "Prince George's",
+    "address": "7724 Swan TER",
+    "precision": "exact",
+    "detail": "Registered 2024-12-23 \u00b7 occupied: Unavailable \u00b7 Unavailable",
+    "ref": "2054450",
+    "residential": false,
+    "matched_address": "7724 SWAN TER",
+    "candidates": 1
+   }
+  ],
   "17073923737": [
    {
     "kind": "FORECLOSURE_REGISTRY",
@@ -5950,6 +5635,22 @@
     "candidates": 1
    }
   ],
+  "17060459974": [
+   {
+    "kind": "FORECLOSURE_REGISTRY",
+    "source": "Prince George's County \u2014 Foreclosed Property Registry",
+    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
+    "date": "2024-12-23",
+    "county": "Prince George's",
+    "address": "3728 DIANNA RD",
+    "precision": "exact",
+    "detail": "Registered 2024-12-23 \u00b7 occupied: Unavailable \u00b7 Residential",
+    "ref": "0604599",
+    "residential": true,
+    "matched_address": "3728 DIANNA RD",
+    "candidates": 1
+   }
+  ],
   "17121348804": [
    {
     "kind": "FORECLOSURE_REGISTRY",
@@ -6007,6 +5708,22 @@
     "ref": "0422543",
     "residential": true,
     "matched_address": "2610 PHELPS AVE",
+    "candidates": 1
+   }
+  ],
+  "17073466372": [
+   {
+    "kind": "FORECLOSURE_REGISTRY",
+    "source": "Prince George's County \u2014 Foreclosed Property Registry",
+    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
+    "date": "2024-12-24",
+    "county": "Prince George's",
+    "address": "12702 Henderson Chapel CT",
+    "precision": "exact",
+    "detail": "Registered 2024-12-24 \u00b7 occupied: Unavailable \u00b7 Unavailable",
+    "ref": "466372",
+    "residential": false,
+    "matched_address": "12702 HENDERSON CHAPEL LN",
     "candidates": 1
    }
   ],
@@ -7313,6 +7030,22 @@
     "ref": "0201657",
     "residential": true,
     "matched_address": "14318 MEDWICK RD",
+    "candidates": 1
+   }
+  ],
+  "17121230325": [
+   {
+    "kind": "FORECLOSURE_REGISTRY",
+    "source": "Prince George's County \u2014 Foreclosed Property Registry",
+    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
+    "date": "2025-01-06",
+    "county": "Prince George's",
+    "address": "4713 Summertime DR",
+    "precision": "exact",
+    "detail": "Registered 2025-01-06 \u00b7 occupied: Unavailable \u00b7 Unavailable",
+    "ref": "1212303",
+    "residential": false,
+    "matched_address": "4713 SUMMERTIME DR",
     "candidates": 1
    }
   ],
@@ -14081,6 +13814,22 @@
     "ref": "3742509",
     "residential": true,
     "matched_address": "12617 NEW RELIEF TER",
+    "candidates": 1
+   }
+  ],
+  "17121306703": [
+   {
+    "kind": "FORECLOSURE_REGISTRY",
+    "source": "Prince George's County \u2014 Foreclosed Property Registry",
+    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
+    "date": "2025-03-11",
+    "county": "Prince George's",
+    "address": "1109  MARCY  AVE",
+    "precision": "exact",
+    "detail": "Registered 2025-03-11 \u00b7 occupied: Unavailable \u00b7 Residential",
+    "ref": "1306703",
+    "residential": true,
+    "matched_address": "1109 MARCY AVE",
     "candidates": 1
    }
   ],
@@ -20859,6 +20608,22 @@
     "ref": "3117942",
     "residential": true,
     "matched_address": "3909 ELMCREST LN",
+    "candidates": 1
+   }
+  ],
+  "17101044122": [
+   {
+    "kind": "FORECLOSURE_REGISTRY",
+    "source": "Prince George's County \u2014 Foreclosed Property Registry",
+    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
+    "date": "2025-05-02",
+    "county": "Prince George's",
+    "address": "7952 Ashford Boulevard Ashford BLVD",
+    "precision": "exact",
+    "detail": "Registered 2025-05-02 \u00b7 occupied: Unavailable \u00b7 Residential",
+    "ref": "1044122",
+    "residential": true,
+    "matched_address": "7952 ASHFORD BLVD",
     "candidates": 1
    }
   ],
@@ -30121,6 +29886,36 @@
     "ref": "1751759",
     "residential": true,
     "matched_address": "9045 FLORIN WAY",
+    "candidates": 1
+   }
+  ],
+  "17073580081": [
+   {
+    "kind": "FORECLOSURE_REGISTRY",
+    "source": "Prince George's County \u2014 Foreclosed Property Registry",
+    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
+    "date": "2026-03-25",
+    "county": "Prince George's",
+    "address": "13109 F Fox Bow  DR",
+    "precision": "exact",
+    "detail": "Registered 2026-03-25 \u00b7 occupied: Unavailable \u00b7 Residential",
+    "ref": "3580081",
+    "residential": true,
+    "matched_address": "13109 FOX BOW DR",
+    "candidates": 1
+   },
+   {
+    "kind": "FORECLOSURE_REGISTRY",
+    "source": "Prince George's County \u2014 Foreclosed Property Registry",
+    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
+    "date": "2025-07-09",
+    "county": "Prince George's",
+    "address": "13109 Fox Bow  DR",
+    "precision": "exact",
+    "detail": "Registered 2025-07-09 \u00b7 occupied: Unavailable \u00b7 Residential",
+    "ref": "3580081",
+    "residential": true,
+    "matched_address": "13109 FOX BOW DR",
     "candidates": 1
    }
   ],
@@ -67627,6 +67422,36 @@
     "ref": "1659150",
     "residential": false,
     "matched_address": "12910 9TH ST",
+    "candidates": 1
+   }
+  ],
+  "17182096501": [
+   {
+    "kind": "FORECLOSURE_REGISTRY",
+    "source": "Prince George's County \u2014 Foreclosed Property Registry",
+    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
+    "date": "2026-05-11",
+    "county": "Prince George's",
+    "address": "922 ABEL  AVE",
+    "precision": "exact",
+    "detail": "Registered 2026-05-11 \u00b7 occupied: Unavailable \u00b7 Residential",
+    "ref": "096501",
+    "residential": true,
+    "matched_address": "922 ABEL AVE",
+    "candidates": 1
+   },
+   {
+    "kind": "FORECLOSURE_REGISTRY",
+    "source": "Prince George's County \u2014 Foreclosed Property Registry",
+    "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
+    "date": "2026-05-05",
+    "county": "Prince George's",
+    "address": "922 ABEL AVE",
+    "precision": "exact",
+    "detail": "Registered 2026-05-05 \u00b7 occupied: Unavailable \u00b7 Residential",
+    "ref": "2096501",
+    "residential": true,
+    "matched_address": "922 ABEL AVE",
     "candidates": 1
    }
   ],
@@ -226357,6 +226182,20 @@
    {
     "kind": "ZONING_CASE",
     "source": "Anne Arundel County \u2014 Complaints / Violations (Land Use Navigator)",
+    "url": "https://aca-prod.accela.com/AACO/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=029KG&agencyCode=AACO&IsToShowInspection=",
+    "date": "2026-12-19",
+    "county": "Anne Arundel",
+    "address": "8 Pride LN",
+    "precision": "exact",
+    "detail": "COMPLAINT-26-000153 \u00b7 Zoning Complaint Form - Request for Investigation \u00b7 Pending \u00b7 complaint, not yet inspected",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "8 PRIDE LN",
+    "candidates": 1
+   },
+   {
+    "kind": "ZONING_CASE",
+    "source": "Anne Arundel County \u2014 Complaints / Violations (Land Use Navigator)",
     "url": "https://aca-prod.accela.com/AACO/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01VXV&agencyCode=AACO&IsToShowInspection=",
     "date": "2026-10-15",
     "county": "Anne Arundel",
@@ -251493,6 +251332,144 @@
     "candidates": 1
    }
   ],
+  "04152500012441": [
+   {
+    "kind": "CODE_VIOLATIONS",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=020L3&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-12-20",
+    "county": "Baltimore County",
+    "address": "601 BACK RIVER NECK RD",
+    "precision": "exact",
+    "detail": "CB2600848 \u00b7 Building Complaint \u00b7 Pending \u00b7 complaint, not yet inspected \u00b7 Description: construction of two story outbuilding on far right hand rear side of property w/o permits. OneView Id: 320790 Device Type: Apple Device Model: iPhone Approximate Address: 601 BACK RIVER NECK RD, ESSEX, MD, 2 \u00b7 2 cases at this address",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "601 BACK RIVER NECK RD",
+    "candidates": 1
+   }
+  ],
+  "04022300007223": [
+   {
+    "kind": "NUISANCE_CASE",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=020KY&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-12-20",
+    "county": "Baltimore County",
+    "address": "8050 LIBERTY RD",
+    "precision": "exact",
+    "detail": "CC2618055 \u00b7 Constituent Complaint \u00b7 Pending \u00b7 complaint, not yet inspected \u00b7 Description: Uncollected trash and debris on property. System does not allow more than four picture uploads. OneView Id: 320789 Device Type: Android Device Model: sun Approximate Address: 8050 LIBERTY RD, WINDSOR MILL, M \u00b7 18 cases at this address",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "8050 LIBERTY RD",
+    "candidates": 1
+   },
+   {
+    "kind": "REPEAT_CODE_CASES",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=020KY&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-12-20",
+    "county": "Baltimore County",
+    "address": "8050 LIBERTY RD",
+    "precision": "exact",
+    "detail": "18 code cases at this address: CC2618055 (Constituent Complaint, Pending), CC2617607 (Constituent Complaint, Duplicate Reviewed), CC2616807 (Constituent Complaint, Duplicate Reviewed), CC2616612 (Constituent Complaint, Closed), CC2614607 (Constituent Complaint, Duplicate Reviewed), CC2614604 (Constituent Complaint, Duplicate Reviewed)",
+    "residential": true,
+    "matched_address": "8050 LIBERTY RD",
+    "candidates": 1
+   }
+  ],
+  "04151506100780": [
+   {
+    "kind": "NUISANCE_CASE",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=020KS&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-12-20",
+    "county": "Baltimore County",
+    "address": "307 LAMBSON CT",
+    "precision": "exact",
+    "detail": "CC2618054 \u00b7 Constituent Complaint \u00b7 Pending \u00b7 complaint, not yet inspected \u00b7 Description: There is a Volvo parked at this location with no license plates on the vehicle. The owner does not reside at this location. This is a Baltimore county code violation. OneView Id: 320786 Device Type: Apple De",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "307 LAMBSON CT",
+    "candidates": 1
+   }
+  ],
+  "04121216046620": [
+   {
+    "kind": "NUISANCE_CASE",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=020KP&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-12-19",
+    "county": "Baltimore County",
+    "address": "6942 GERMAN HILL RD",
+    "precision": "exact",
+    "detail": "CC2618053 \u00b7 Constituent Complaint \u00b7 Pending \u00b7 complaint, not yet inspected \u00b7 Description: Multiple vehicles in back yard that are not driven. Pickup truck full of trash. Potential rat infestation. OneView Id: 320783 Device Type: HTML5 Device Model: BaltimoreCountyMd Approximate Address: 6942 GERM",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "6942 GERMAN HILL RD",
+    "candidates": 1
+   }
+  ],
+  "04141406010225": [
+   {
+    "kind": "NUISANCE_CASE",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=020KO&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-12-19",
+    "county": "Baltimore County",
+    "address": "3034 LAVENDER AVE",
+    "precision": "exact",
+    "detail": "CC2618052 \u00b7 Constituent Complaint \u00b7 Pending \u00b7 complaint, not yet inspected \u00b7 Description: Vehicle is parked along curb on street, all tires are flat and it has not moved in months. OneView Id: 320781 Device Type: HTML5 Device Model: BaltimoreCountyMd Approximate Address: 3034 LAVENDER AVE, PARKVI",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "3034 LAVENDER AVE",
+    "candidates": 1
+   }
+  ],
+  "04151511150972": [
+   {
+    "kind": "NUISANCE_CASE",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=020I3&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-12-19",
+    "county": "Baltimore County",
+    "address": "103 BACK RIVER NECK RD",
+    "precision": "exact",
+    "detail": "CC2618051 \u00b7 Constituent Complaint \u00b7 Pending \u00b7 complaint, not yet inspected \u00b7 Description: untagged vehicles. open dump / junkyard conditions in rear of building. tires piled up along front. OneView Id: 320776 Device Type: Apple Device Model: iPhone Approximate Address: 103 BACK RIVER NECK RD, ESS",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "103 BACK RIVER NECK RD",
+    "candidates": 1
+   }
+  ],
+  "04151513552990": [
+   {
+    "kind": "NUISANCE_CASE",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=020HC&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-12-19",
+    "county": "Baltimore County",
+    "address": "503 WELBROOK RD",
+    "precision": "exact",
+    "detail": "CC2618049 \u00b7 Constituent Complaint \u00b7 Pending \u00b7 complaint, not yet inspected \u00b7 Description: dog owner letting dogs poop on my yard and other neighbors yards and the county property behind our house where the kids play. leaving mounds of poop ,not picking any of it up,I'm tired of stepping in it One \u00b7 6 cases at this address",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "503 WELBROOK RD",
+    "candidates": 1
+   },
+   {
+    "kind": "REPEAT_CODE_CASES",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=020HC&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-12-19",
+    "county": "Baltimore County",
+    "address": "503 WELBROOK RD",
+    "precision": "exact",
+    "detail": "6 code cases at this address: CC2618049 (Constituent Complaint, Pending), CC2610735 (Constituent Complaint, Duplicate Reviewed), CC2610353 (Constituent Complaint, In Compliance), CC2608748 (Constituent Complaint, Duplicate Reviewed), CC2608626 (Constituent Complaint, In Compliance), CC2604696 (Constituent Complaint, In Compliance)",
+    "residential": true,
+    "matched_address": "503 WELBROOK RD",
+    "candidates": 1
+   }
+  ],
   "04121213010870": [
    {
     "kind": "REPEAT_CODE_CASES",
@@ -254445,21 +254422,6 @@
     "detail": "11 code cases at this address: CC2617168 (Constituent Complaint, Pre Hearing Insp Complete), CC2617169 (Constituent Complaint, Duplicate Reviewed), CC2614625 (Constituent Complaint, No Violation), CC2610011 (Constituent Complaint, Duplicate Reviewed), CC2609957 (Constituent Complaint, Dismissed by Inspector), CC2603267 (Constituent Complaint, Closed)",
     "residential": true,
     "matched_address": "6909 HOLABIRD AVE",
-    "candidates": 1
-   }
-  ],
-  "04022300007223": [
-   {
-    "kind": "REPEAT_CODE_CASES",
-    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
-    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=01WTW&agencyCode=BALTCO&IsToShowInspection=",
-    "date": "2026-12-02",
-    "county": "Baltimore County",
-    "address": "8050 LIBERTY RD",
-    "precision": "exact",
-    "detail": "17 code cases at this address: CC2617607 (Constituent Complaint, Duplicate Reviewed), CC2616807 (Constituent Complaint, Duplicate Reviewed), CC2616612 (Constituent Complaint, Closed), CC2614607 (Constituent Complaint, Duplicate Reviewed), CC2614604 (Constituent Complaint, Duplicate Reviewed), CC2613634 (Constituent Complaint, Duplicate Reviewed)",
-    "residential": true,
-    "matched_address": "8050 LIBERTY RD",
     "candidates": 1
    }
   ],
@@ -278850,21 +278812,6 @@
     "detail": "4 code cases at this address: CC2616347 (Constituent Complaint, No Violation), CB2600732 (Building Complaint, Duplicate Reviewed), CC2607578 (Constituent Complaint, Duplicate Reviewed), CC2604815 (Constituent Complaint, In Compliance)",
     "residential": true,
     "matched_address": "31 DALLINGTON CT",
-    "candidates": 1
-   }
-  ],
-  "04151513552990": [
-   {
-    "kind": "REPEAT_CODE_CASES",
-    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
-    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=016RD&agencyCode=BALTCO&IsToShowInspection=",
-    "date": "2026-07-24",
-    "county": "Baltimore County",
-    "address": "503 WELBROOK RD",
-    "precision": "exact",
-    "detail": "5 code cases at this address: CC2610735 (Constituent Complaint, Duplicate Reviewed), CC2610353 (Constituent Complaint, In Compliance), CC2608748 (Constituent Complaint, Duplicate Reviewed), CC2608626 (Constituent Complaint, In Compliance), CC2604696 (Constituent Complaint, In Compliance)",
-    "residential": true,
-    "matched_address": "503 WELBROOK RD",
     "candidates": 1
    }
   ],
@@ -317274,16 +317221,6 @@
   {
    "kind": "FORECLOSURE_REGISTRY",
    "source": "Prince George's County \u2014 Foreclosed Property Registry",
-   "date": "2024-12-19",
-   "county": "Prince George's",
-   "address": "6308 Hil Mar  DR",
-   "detail": "Registered 2024-12-19 \u00b7 occupied: Unavailable \u00b7 Residential",
-   "url": "https://data.princegeorgescountymd.gov/d/cni6-nr5g",
-   "why": "ambiguous"
-  },
-  {
-   "kind": "FORECLOSURE_REGISTRY",
-   "source": "Prince George's County \u2014 Foreclosed Property Registry",
    "date": "2024-12-21",
    "county": "Prince George's",
    "address": "7506 clinton vista  LN",
@@ -321010,6 +320947,16 @@
    "detail": "CRH2500913 \u00b7 Rental Registration Compliance \u00b7 Order Filed \u00b7 EXPIRED RENTAL",
    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=25CAP&capID2=00000&capID3=00KHJ&agencyCode=BALTCO&IsToShowInspection=",
    "why": "none"
+  },
+  {
+   "kind": "CODE_VIOLATIONS",
+   "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+   "date": "2025-05-30",
+   "county": "Baltimore County",
+   "address": "130 SLADE AVE",
+   "detail": "CRH2500899 \u00b7 Rental Registration Compliance \u00b7 Order Filed \u00b7 MAIL RETURNED - NO FORWARDING ADDRESS 06/26/2025 EXPIRED RENTAL \u00b7 4 cases at this address",
+   "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=25CAP&capID2=00000&capID3=00KGW&agencyCode=BALTCO&IsToShowInspection=",
+   "why": "ambiguous"
   }
  ]
 }
