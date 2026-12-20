@@ -1,0 +1,179 @@
+{
+ "account": "1906056881",
+ "estates": [
+  {
+   "estate_number": "16431",
+   "status": "CLOSED",
+   "type": "RE",
+   "date_opened": "12/19/2013",
+   "date_closed": "03/25/2014",
+   "decedent": "JAMES K. HEARD JR.",
+   "date_of_death": "10/24/2002",
+   "date_of_filing": "10/19/2013",
+   "will": "PROBATED",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "JAMES K. HEARD III",
+     "address": "25664 RICKY DRIVE, HOLLYWOOD, MD 20636"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "12/20/2013",
+     "n": 1,
+     "code": "1428",
+     "desc": "PROOF OF CUSTODY OF PURPORTED WILL AND/OR CODICIL",
+     "pages": 1
+    },
+    {
+     "filed": "12/20/2013",
+     "n": 2,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED MARCH 16,",
+     "pages": 1977
+    },
+    {
+     "filed": "12/20/2013",
+     "n": 3,
+     "code": "1118",
+     "desc": "CONSENT TO APPOINTMENT OF PERSONAL REPRESENTATIVE SIGNED BY MARY ANN BEAN",
+     "pages": 1
+    },
+    {
+     "filed": "12/23/2013",
+     "n": 4,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE",
+     "pages": 3
+    },
+    {
+     "filed": "12/23/2013",
+     "n": 5,
+     "code": "1115",
+     "desc": "BOND OF PERSONAL REPRESENTATIVE",
+     "pages": 3
+    },
+    {
+     "filed": "12/23/2013",
+     "n": 6,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "12/23/2013",
+     "n": 7,
+     "code": "1114",
+     "desc": "NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS",
+     "pages": 3
+    },
+    {
+     "filed": "12/23/2013",
+     "n": 8,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER",
+     "pages": 1
+    },
+    {
+     "filed": "12/23/2013",
+     "n": 9,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "12/23/2013",
+     "n": 10,
+     "code": "1122",
+     "desc": "INVENTORY",
+     "pages": 5
+    },
+    {
+     "filed": "01/09/2014",
+     "n": 11,
+     "code": "1110",
+     "desc": "NOTICE TO INTERESTED PERSONS",
+     "pages": 2
+    },
+    {
+     "filed": "01/09/2014",
+     "n": 12,
+     "code": "1380",
+     "desc": "REGISTER OF WILLS CERTIFICATE OF SERVICE OF NOTICE OF APPOINTMENT (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "01/13/2014",
+     "n": 13,
+     "code": "1246",
+     "desc": "RETURN RECEIPT FOR CERTIFIED/REGISTERED MAIL",
+     "pages": 2
+    },
+    {
+     "filed": "01/21/2014",
+     "n": 14,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION (REGULAR ESTATE)",
+     "pages": 2
+    },
+    {
+     "filed": "01/30/2014",
+     "n": 15,
+     "code": "1332",
+     "desc": "CORRESPONDENCE OF ROW TO DHMH RE: OVERPAYMENT",
+     "pages": 8
+    },
+    {
+     "filed": "03/19/2014",
+     "n": 16,
+     "code": "1385",
+     "desc": "FIRST AND FINAL ADMINISTRATION ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "03/25/2014",
+     "n": 17,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING THE FIRST AND FINAL ACCOUNT (DATED MARCH 19, 2014)",
+     "pages": 1
+    },
+    {
+     "filed": "03/25/2014",
+     "n": 18,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING THE FIRST AND FINAL ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "03/25/2014",
+     "n": 19,
+     "code": "1307",
+     "desc": "REGISTER OF WILLS' MEMORANDUM REGARDING PARTIAL RELEASE FROM STATE OF MARYLAND",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2014-03-25",
+   "interested_persons": [
+    {
+     "name": "JAMES K. HEARD III",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 4074,
+   "probate_age_days": 96,
+   "days_since_last_docket": 4653,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-20",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1943206542",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1943206542",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "JAMES K HEARD III"
+  }
+ ]
+}

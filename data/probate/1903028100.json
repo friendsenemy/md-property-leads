@@ -1,0 +1,114 @@
+{
+ "account": "1903028100",
+ "estates": [
+  {
+   "estate_number": "13950",
+   "status": "CLOSED",
+   "type": "SE",
+   "date_opened": "11/10/2008",
+   "date_closed": "12/10/2008",
+   "decedent": "MARVIN EDWARD WHITE",
+   "date_of_death": "10/27/2008",
+   "date_of_filing": "11/10/2008",
+   "will": "NO WILL",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "PATRICIA L. THOMPSON",
+     "address": "27216 HOLLY LANE, MECHANICSVILLE, MD 20659"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "11/10/2008",
+     "n": 1,
+     "code": "1103",
+     "desc": "SMALL ESTATE PETITION FOR ADMINISTRATION",
+     "pages": 5
+    },
+    {
+     "filed": "11/10/2008",
+     "n": 2,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 2
+    },
+    {
+     "filed": "11/10/2008",
+     "n": 3,
+     "code": "1108",
+     "desc": "ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "11/10/2008",
+     "n": 4,
+     "code": "1278",
+     "desc": "ACKNOWLEDGEMENT OF RECEIPT OR DELIVERY OF SCHEDULE OF MANDATORY FILING DEADLINES, FORMS AND INSTRUCTIONS",
+     "pages": 1
+    },
+    {
+     "filed": "11/10/2008",
+     "n": 5,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "12/08/2008",
+     "n": 6,
+     "code": "1331",
+     "desc": "CORRESPONDENCE RECEIVED FROM DEPT. OF HEALTH AND MENTAL HYGIENE",
+     "pages": 1
+    },
+    {
+     "filed": "12/10/2008",
+     "n": 7,
+     "code": "1137",
+     "desc": "AMENDED SCHEDULE B (SMALL ESTATE)",
+     "pages": 2
+    },
+    {
+     "filed": "02/13/2009",
+     "n": 8,
+     "code": "1137",
+     "desc": "SECOND AMENDED SCHEDULE B (SMALL ESTATE)",
+     "pages": 2
+    },
+    {
+     "filed": "03/05/2009",
+     "n": 9,
+     "code": "1128",
+     "desc": "CLAIM AGAINST DECEDENT'S ESTATE FILED BY MD DEPARTMENT OF HEALTH AND MENTAL HYGIENE",
+     "pages": 2
+    }
+   ],
+   "last_docket_activity": "2009-03-05",
+   "interested_persons": [
+    {
+     "name": "PATRICIA L. THOMPSON",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    },
+    {
+     "name": "DEPT. OF HEALTH AND MENTAL HYGIENE",
+     "role": "CORRESPONDENT",
+     "source": "docket 6"
+    }
+   ],
+   "death_to_probate_days": 14,
+   "probate_age_days": 30,
+   "days_since_last_docket": 6499,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-20",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1943214279",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1943214279",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "MARVIN E WHITE"
+  }
+ ]
+}
