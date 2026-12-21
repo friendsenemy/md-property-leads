@@ -1,0 +1,478 @@
+{
+ "account": "1908032165",
+ "estates": [
+  {
+   "estate_number": "15968",
+   "status": "CLOSED",
+   "type": "RE",
+   "date_opened": "04/11/2008",
+   "date_closed": "04/13/2010",
+   "decedent": "SANDRA D JENSEN",
+   "date_of_death": "3/27/2008",
+   "date_of_filing": "04/10/2008",
+   "will": "PROBATED",
+   "aliases": "",
+   "attorney": "ALAN M SCHWARTZ [6383 WIND RIDER WAY, COLUMBIA, MD 21045]",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "ALAN M SCHWARTZ",
+     "address": "6383 WIND RIDER WAY, COLUMBIA, MD 21045"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "04/10/2008",
+     "n": 1,
+     "code": "1331",
+     "desc": "MISCELLANEOUS CORRESPONDENCE RECEIVED",
+     "pages": 2
+    },
+    {
+     "filed": "04/10/2008",
+     "n": 2,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED 06/12/1985",
+     "pages": 20
+    },
+    {
+     "filed": "04/10/2008",
+     "n": 3,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE",
+     "pages": 2
+    },
+    {
+     "filed": "04/10/2008",
+     "n": 4,
+     "code": "1136",
+     "desc": "SCHEDULE A (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "04/10/2008",
+     "n": 5,
+     "code": "1121",
+     "desc": "PERSONAL REPRESENTATIVE'S ACCEPTANCE AND CONSENT",
+     "pages": 1
+    },
+    {
+     "filed": "04/10/2008",
+     "n": 6,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "04/10/2008",
+     "n": 7,
+     "code": "1116",
+     "desc": "NOMINAL BOND OF PERSONAL REPRESENTATIVE",
+     "pages": 2
+    },
+    {
+     "filed": "04/10/2008",
+     "n": 8,
+     "code": "1114",
+     "desc": "NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS",
+     "pages": 2
+    },
+    {
+     "filed": "04/11/2008",
+     "n": 9,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER",
+     "pages": 1
+    },
+    {
+     "filed": "04/14/2008",
+     "n": 10,
+     "code": "1120",
+     "desc": "LETTERS OF ADMINISTRATION -",
+     "pages": 12
+    },
+    {
+     "filed": "04/16/2008",
+     "n": 11,
+     "code": "1110",
+     "desc": "NOTICE TO INTERESTED PERSONS - JUDITH MILLIGAN",
+     "pages": 1
+    },
+    {
+     "filed": "04/16/2008",
+     "n": 12,
+     "code": "1380",
+     "desc": "REGISTER OF WILLS CERTIFICATE OF SERVICE OF NOTICE OF APPOINTMENT (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "04/23/2008",
+     "n": 13,
+     "code": "1246",
+     "desc": "RETURN RECEIPT FOR CERTIFIED/REGISTERED MAIL - JUDITH MILLIGAN",
+     "pages": 1
+    },
+    {
+     "filed": "05/12/2008",
+     "n": 14,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "06/11/2008",
+     "n": 15,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INFORMATION REPORT AND INVENTORY",
+     "pages": 1
+    },
+    {
+     "filed": "07/10/2008",
+     "n": 16,
+     "code": "1122",
+     "desc": "INVENTORY",
+     "pages": 54
+    },
+    {
+     "filed": "07/10/2008",
+     "n": 17,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "07/30/2008",
+     "n": 18,
+     "code": "1128",
+     "desc": "CLAIM AGAINST DECEDENT'S ESTATE - FEE PAID RECEIPT # 22090 WILLIE AND DORIS CARTER",
+     "pages": 43
+    },
+    {
+     "filed": "10/24/2008",
+     "n": 19,
+     "code": "1331",
+     "desc": "MISCELLANEOUS CORRESPONDENCE RECEIVED - LETTER REQUESTING LETTERS",
+     "pages": 1
+    },
+    {
+     "filed": "10/24/2008",
+     "n": 20,
+     "code": "1120",
+     "desc": "LETTERS OF ADMINISTRATION -",
+     "pages": 6
+    },
+    {
+     "filed": "11/13/2008",
+     "n": 21,
+     "code": "1130",
+     "desc": "PETITION AND ORDER FOR FUNERAL EXPENSES",
+     "pages": 8
+    },
+    {
+     "filed": "11/18/2008",
+     "n": 22,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING FUNERAL EXPENSES",
+     "pages": 1
+    },
+    {
+     "filed": "11/18/2008",
+     "n": 23,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    },
+    {
+     "filed": "12/12/2008",
+     "n": 24,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR FIRST ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "01/12/2009",
+     "n": 25,
+     "code": "1331",
+     "desc": "MISCELLANEOUS CORRESPONDENCE RECEIVED",
+     "pages": 1
+    },
+    {
+     "filed": "01/12/2009",
+     "n": 26,
+     "code": "1244",
+     "desc": "NOTICE",
+     "pages": 1
+    },
+    {
+     "filed": "01/12/2009",
+     "n": 27,
+     "code": "1383",
+     "desc": "FIRST ADMINISTRATION ACCOUNT/CERTIFICATE AND VERFICATION",
+     "pages": 21
+    },
+    {
+     "filed": "02/17/2009",
+     "n": 28,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING FIRST ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "02/17/2009",
+     "n": 29,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    },
+    {
+     "filed": "04/13/2009",
+     "n": 30,
+     "code": "1331",
+     "desc": "MISCELLANEOUS CORRESPONDENCE RECEIVED - COVER LETTER FOR RELEASE OF CLAIM",
+     "pages": 1
+    },
+    {
+     "filed": "04/13/2009",
+     "n": 31,
+     "code": "1223",
+     "desc": "LINE OF RELEASE OF PROBATED CLAIM",
+     "pages": 2
+    },
+    {
+     "filed": "06/25/2009",
+     "n": 32,
+     "code": "1312",
+     "desc": "CHANGE OF ADDRESS OF ATTORNEY",
+     "pages": 1
+    },
+    {
+     "filed": "06/30/2009",
+     "n": 33,
+     "code": "1275",
+     "desc": "REGISTER OF WILLS' CERTIFICATION OF MARYLAND ESTATE TAX RETURN - MET RECEIVED JUNE 30, 2009  WITH ATTACHMENT NUMEROUS  AMOUNT OF INHERITANCE TAX PAID AS CERTIFIED ON RETURN $0.00",
+     "pages": 1
+    },
+    {
+     "filed": "07/20/2009",
+     "n": 34,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR SECOND ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "08/24/2009",
+     "n": 35,
+     "code": "1261",
+     "desc": "ORDER TO SHOW CAUSE WHY PERSONAL REPRESENTATIVE SHOULD NOT BE REMOVED FOR FAILURE TO FILE SECOND ADMINISTRATION ACCOUNT HEARING SCHEDULED FOR 15 SEPTEMBER 2009 @ 1:10 PM",
+     "pages": 1
+    },
+    {
+     "filed": "08/24/2009",
+     "n": 36,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    },
+    {
+     "filed": "08/25/2009",
+     "n": 37,
+     "code": "1244",
+     "desc": "FAXED COPY OF SECOND ACCOUNT",
+     "pages": 25
+    },
+    {
+     "filed": "08/24/2009",
+     "n": 38,
+     "code": "1244",
+     "desc": "SECOND ACCOUNTING RECEIVED 8/26/09  UNDER AUDIT INCORRECT",
+     "pages": 22
+    },
+    {
+     "filed": "09/03/2009",
+     "n": 39,
+     "code": "1331",
+     "desc": "MISCELLANEOUS CORRESPONDENCE RECEIVED",
+     "pages": 1
+    },
+    {
+     "filed": "09/03/2009",
+     "n": 40,
+     "code": "1383",
+     "desc": "REVISED SECOND ADMINISTRATION ACCOUNT",
+     "pages": 21
+    },
+    {
+     "filed": "08/28/2009",
+     "n": 41,
+     "code": "1331",
+     "desc": "MISCELLANEOUS CORRESPONDENCE RECEIVED - ALAN SCHWARTZ",
+     "pages": 1
+    },
+    {
+     "filed": "09/10/2009",
+     "n": 42,
+     "code": "1332",
+     "desc": "GENERAL CORRESPONDENCE OF ROW",
+     "pages": 1
+    },
+    {
+     "filed": "10/05/2009",
+     "n": 43,
+     "code": "1331",
+     "desc": "MISCELLANEOUS CORRESPONDENCE RECEIVED",
+     "pages": 1
+    },
+    {
+     "filed": "10/05/2009",
+     "n": 44,
+     "code": "1247",
+     "desc": "PETITION FOR APPROVAL OF DISTRIBUTION OF CERTAIN REAL PROPERTY TO THE MARYLAND LIMITED LIABILITY COMPANY OWNED  BY THE SOLE BENEFICIARY UNDER DECEDENT'S WILL, JUDITH MILLIGAN, IN LIEU OF DISTRIBUTION OF THE REAL PROPERTY DIRCETLY TO JUDITH MILLIGAN",
+     "pages": 15
+    },
+    {
+     "filed": "10/05/2009",
+     "n": 45,
+     "code": "1331",
+     "desc": "MISCELLANEOUS CORRESPONDENCE RECEIVED",
+     "pages": 1
+    },
+    {
+     "filed": "10/05/2009",
+     "n": 46,
+     "code": "1267",
+     "desc": "CONSENT OF JUDITH MILLIGAN",
+     "pages": 1
+    },
+    {
+     "filed": "10/05/2009",
+     "n": 47,
+     "code": "1331",
+     "desc": "FAXED CORRESPONDENCE",
+     "pages": 18
+    },
+    {
+     "filed": "10/13/2009",
+     "n": 48,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING REVISED SECOND ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "10/13/2009",
+     "n": 49,
+     "code": "1284",
+     "desc": "ORDER OF COURT DENYING REQUEST TO DISTRIBUTE REAL PROPERTY DIRECTLY TO LLC ETC.",
+     "pages": 1
+    },
+    {
+     "filed": "10/13/2009",
+     "n": 50,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    },
+    {
+     "filed": "10/19/2009",
+     "n": 51,
+     "code": "1331",
+     "desc": "MISCELLANEOUS CORRESPONDENCE RECEIVED FROM ALAN SCHWARTZ",
+     "pages": 1
+    },
+    {
+     "filed": "10/19/2009",
+     "n": 52,
+     "code": "1383",
+     "desc": "AMENDED REVISED SECOND ACCOUNT/NOTICE",
+     "pages": 21
+    },
+    {
+     "filed": "11/10/2009",
+     "n": 53,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING AMENDED REVISED SECOND ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "11/10/2009",
+     "n": 54,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    },
+    {
+     "filed": "12/14/2009",
+     "n": 55,
+     "code": "1331",
+     "desc": "MISCELLANEOUS CORRESPONDENCE RECEIVED - REGARDING ADDRESS CHANGE",
+     "pages": 1
+    },
+    {
+     "filed": "01/13/2010",
+     "n": 56,
+     "code": "1331",
+     "desc": "MISCELLANEOUS CORRESPONDENCE RECEIVED",
+     "pages": 1
+    },
+    {
+     "filed": "01/13/2010",
+     "n": 57,
+     "code": "1138",
+     "desc": "CONSENT TO COMPENSATION FOR PERSONAL REPRESENTATIVE AND/OR ATTORNEY",
+     "pages": 1
+    },
+    {
+     "filed": "03/01/2010",
+     "n": 58,
+     "code": "1331",
+     "desc": "MISCELLANEOUS CORRESPONDENCE RECEIVED",
+     "pages": 1
+    },
+    {
+     "filed": "03/01/2010",
+     "n": 59,
+     "code": "1385",
+     "desc": "THIRD AND FINAL ACCOUNT AUDITED",
+     "pages": 21
+    },
+    {
+     "filed": "04/13/2010",
+     "n": 60,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING FINAL ACCOUNT (DATED MARCH 1, 2010)",
+     "pages": 1
+    },
+    {
+     "filed": "04/13/2010",
+     "n": 61,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2010-04-13",
+   "interested_persons": [
+    {
+     "name": "ALAN M SCHWARTZ",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    },
+    {
+     "name": "ALAN SCHWARTZ",
+     "role": "CORRESPONDENT",
+     "source": "docket 51"
+    }
+   ],
+   "death_to_probate_days": 15,
+   "probate_age_days": 732,
+   "days_since_last_docket": 6096,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-21",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1942633376",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1942633376",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "SANDRA M JENSEN"
+  }
+ ]
+}

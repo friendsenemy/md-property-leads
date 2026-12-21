@@ -1,0 +1,929 @@
+{
+ "account": "1907006306",
+ "estates": [
+  {
+   "estate_number": "11006",
+   "status": "OPEN",
+   "type": "RE",
+   "date_opened": "06/18/2002",
+   "date_closed": "",
+   "decedent": "FRANCIS AUBREY DICKERSON SR.",
+   "date_of_death": "2/24/1993",
+   "date_of_filing": "06/17/2002",
+   "will": "PROBATED",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "CLAUDETTE  BENNETT",
+     "address": "22015 VALLEY ESTATES DRIV, LEXINGTON PARK, MD 20653"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "06/17/2002",
+     "n": 1,
+     "code": "1103",
+     "desc": "SMALL ESTATE PETITION FOR ADMINISTRATION",
+     "pages": 3
+    },
+    {
+     "filed": "06/17/2002",
+     "n": 2,
+     "code": "1109",
+     "desc": "SMALL ESTATE NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS",
+     "pages": 3
+    },
+    {
+     "filed": "06/17/2002",
+     "n": 3,
+     "code": "1108",
+     "desc": "ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "06/17/2002",
+     "n": 4,
+     "code": "1336",
+     "desc": "RECEIPTS #11419",
+     "pages": 1
+    },
+    {
+     "filed": "06/18/2002",
+     "n": 5,
+     "code": "1107",
+     "desc": "LETTER OF ADMINISTRATION OF SMALL ESTATE (2)",
+     "pages": 1
+    },
+    {
+     "filed": "06/18/2002",
+     "n": 6,
+     "code": "1110",
+     "desc": "NOTICE TO INTERESTED PERSONS",
+     "pages": 2
+    },
+    {
+     "filed": "06/18/2002",
+     "n": 7,
+     "code": "1407",
+     "desc": "REGISTER OF WILLS CERTIFICATE OF SERVICE OF NOTICE OF APPOINTMENT (SMALL ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "06/27/2002",
+     "n": 8,
+     "code": "1402",
+     "desc": "CERTIFICATE OF PUBLICATION (SMALL ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "07/24/2002",
+     "n": 9,
+     "code": "1246",
+     "desc": "RETURN RECEIPT FOR CERTIFIED/REGISTERED MAIL",
+     "pages": 6
+    },
+    {
+     "filed": "06/13/2003",
+     "n": 10,
+     "code": "1331",
+     "desc": "MISCELLANEOUS CORRESPONDENCE RECEIVED FROM LAW OFFICE OF PETER G. ANGELOS",
+     "pages": 1
+    },
+    {
+     "filed": "06/13/2003",
+     "n": 11,
+     "code": "1403",
+     "desc": "SMALL ESTATE CERTIFICATE OF COMPLIANCE (FINAL)",
+     "pages": 1
+    },
+    {
+     "filed": "10/13/2004",
+     "n": 12,
+     "code": "1332",
+     "desc": "GENERAL CORRESPONDENCE OF ROW TO PERSONAL REPRESENTATIVE REGARDING STATUS OF ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "12/10/2004",
+     "n": 13,
+     "code": "1331",
+     "desc": "MISCELLANEOUS CORRESPONDENCE RECEIVED FROM PETER ANGELOS OFFICE RE: STATUS OF ASBESTOS CASE",
+     "pages": 1
+    },
+    {
+     "filed": "12/13/2004",
+     "n": 14,
+     "code": "1277",
+     "desc": "NOTICE OF DELINQUENT ESTATE FOR INFORMATION REPORT",
+     "pages": 1
+    },
+    {
+     "filed": "12/14/2004",
+     "n": 15,
+     "code": "1124",
+     "desc": "INFORMATION REPORT (COPY OF ORIGINAL INFORMATION REPORT FILED 2/13/1998)",
+     "pages": 1
+    },
+    {
+     "filed": "12/27/2004",
+     "n": 16,
+     "code": "1331",
+     "desc": "MISCELLANEOUS CORRESPONDENCE RECEIVED FROM LAW OFFICE OF PETER G. ANGELOS",
+     "pages": 1
+    },
+    {
+     "filed": "12/27/2004",
+     "n": 17,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "08/09/2005",
+     "n": 18,
+     "code": "1312",
+     "desc": "CHANGE OF ADDRESS FOR SHIRLEY T. DICKERSON",
+     "pages": 1
+    },
+    {
+     "filed": "08/08/2005",
+     "n": 19,
+     "code": "1428",
+     "desc": "PROOF OF CUSTODY OF PURPORTED WILL AND/OR CODICIL (ESTATE NO. 8550)",
+     "pages": 1
+    },
+    {
+     "filed": "08/08/2005",
+     "n": 20,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED APRIL 22, 1992 (COPY FROM ESTATE NO. 8550)",
+     "pages": 8
+    },
+    {
+     "filed": "08/08/2005",
+     "n": 21,
+     "code": "1425",
+     "desc": "PURPORTED CODICIL DATED DECEMBER 7, 1992 (COPY FROM ESTATE NO. 8550)",
+     "pages": 1
+    },
+    {
+     "filed": "08/08/2005",
+     "n": 22,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE",
+     "pages": 3
+    },
+    {
+     "filed": "08/08/2005",
+     "n": 23,
+     "code": "1116",
+     "desc": "NOMINAL BOND OF PERSONAL REPRESENTATIVE",
+     "pages": 2
+    },
+    {
+     "filed": "08/08/2005",
+     "n": 24,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 2
+    },
+    {
+     "filed": "08/08/2005",
+     "n": 25,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "08/08/2005",
+     "n": 26,
+     "code": "1122",
+     "desc": "INVENTORY",
+     "pages": 1
+    },
+    {
+     "filed": "08/08/2005",
+     "n": 27,
+     "code": "1123",
+     "desc": "INVENTORY SUPPORTING SCHEDULE C",
+     "pages": 1
+    },
+    {
+     "filed": "08/08/2005",
+     "n": 28,
+     "code": "1336",
+     "desc": "RECEIPTS #17194",
+     "pages": 1
+    },
+    {
+     "filed": "08/08/2005",
+     "n": 29,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER",
+     "pages": 1
+    },
+    {
+     "filed": "08/23/2005",
+     "n": 30,
+     "code": "1114",
+     "desc": "NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS",
+     "pages": 3
+    },
+    {
+     "filed": "08/31/2005",
+     "n": 31,
+     "code": "1110",
+     "desc": "NOTICE TO INTERESTED PERSONS",
+     "pages": 2
+    },
+    {
+     "filed": "08/31/2005",
+     "n": 32,
+     "code": "1380",
+     "desc": "REGISTER OF WILLS CERTIFICATE OF SERVICE OF NOTICE OF APPOINTMENT (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "09/02/2005",
+     "n": 33,
+     "code": "1331",
+     "desc": "CORRESPONDENCE RECEIVED FROM KATHY SHANAHAN, LAW OFFICES OF PETER G. ANGELOS",
+     "pages": 1
+    },
+    {
+     "filed": "09/12/2005",
+     "n": 34,
+     "code": "1312",
+     "desc": "CHANGE OF ADDRESS FOR NORMAN DICKERSON",
+     "pages": 2
+    },
+    {
+     "filed": "09/15/2005",
+     "n": 35,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "10/04/2005",
+     "n": 36,
+     "code": "1246",
+     "desc": "RETURN RECEIPT FOR CERTIFIED/REGISTERED MAIL",
+     "pages": 6
+    },
+    {
+     "filed": "11/02/2005",
+     "n": 37,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INVENTORY FOR REGULAR ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "11/09/2005",
+     "n": 38,
+     "code": "1331",
+     "desc": "CORRESPONDENCE RECEIVED FROM LAW OFFICES OF PETER G. ANGELOS REGARDING INVENTORY",
+     "pages": 4
+    },
+    {
+     "filed": "03/01/2006",
+     "n": 39,
+     "code": "1331",
+     "desc": "MISCELLANEOUS CORRESPONDENCE RECEIVED FROM THE LAW OFFICE OF PETER G. ANGELOS",
+     "pages": 1
+    },
+    {
+     "filed": "03/01/2006",
+     "n": 40,
+     "code": "1245",
+     "desc": "PETITION FOR ATTORNEY'S FEE",
+     "pages": 3
+    },
+    {
+     "filed": "03/01/2006",
+     "n": 41,
+     "code": "1385",
+     "desc": "FIRST AND FINAL ADMINISTRATION ACCOUNT",
+     "pages": 4
+    },
+    {
+     "filed": "03/01/2006",
+     "n": 42,
+     "code": "1336",
+     "desc": "RECEIPTS #18346",
+     "pages": 1
+    },
+    {
+     "filed": "03/14/2006",
+     "n": 43,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING THE PETITION FOR ATTORNEY'S FEE",
+     "pages": 1
+    },
+    {
+     "filed": "03/14/2006",
+     "n": 44,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING THE FIRST AND FINAL ADMINISTRATION ACCOUNT (DATED MARCH 1, 2006)",
+     "pages": 1
+    },
+    {
+     "filed": "03/14/2006",
+     "n": 45,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING THE PETITION FOR ATTORNEY'S FEE",
+     "pages": 1
+    },
+    {
+     "filed": "03/14/2006",
+     "n": 46,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING THE FIRST AND FINAL ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "11/27/2006",
+     "n": 47,
+     "code": "1336",
+     "desc": "RECEIPTS #19792",
+     "pages": 1
+    },
+    {
+     "filed": "11/27/2006",
+     "n": 48,
+     "code": "1388",
+     "desc": "SECOND AND FINAL ADMINISTRATION ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "11/27/2006",
+     "n": 49,
+     "code": "1245",
+     "desc": "PETITION FOR THE ALLOWANCE OF COUNSEL FEE",
+     "pages": 3
+    },
+    {
+     "filed": "11/28/2006",
+     "n": 50,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING SECOND AND FINAL ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "11/28/2006",
+     "n": 51,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING SECOND AND FINAL ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "11/28/2006",
+     "n": 52,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING PETITION FOR ATTORNEY FEES",
+     "pages": 1
+    },
+    {
+     "filed": "11/28/2006",
+     "n": 53,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING PETITION FOR ATTORNEY FEES",
+     "pages": 1
+    },
+    {
+     "filed": "03/26/2009",
+     "n": 54,
+     "code": "1388",
+     "desc": "THIRD AND FINAL ADMINISTRATION ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "03/26/2009",
+     "n": 55,
+     "code": "1245",
+     "desc": "PETITION FOR ATTORNEY'S FEE",
+     "pages": 3
+    },
+    {
+     "filed": "04/14/2009",
+     "n": 56,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING THE THIRD AND FINAL ACCOUNT (DATED MARCH 26, 2009)",
+     "pages": 1
+    },
+    {
+     "filed": "04/14/2009",
+     "n": 57,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING THE PETITION FOR COUNSEL FEES",
+     "pages": 1
+    },
+    {
+     "filed": "04/14/2009",
+     "n": 58,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING THE THIRD AND FINAL ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "04/14/2009",
+     "n": 59,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING THE PETITION FOR COUNSEL FEES",
+     "pages": 1
+    },
+    {
+     "filed": "05/17/2010",
+     "n": 60,
+     "code": "1245",
+     "desc": "PETITION FOR ALLOWANCE OF COUNSEL FEES",
+     "pages": 3
+    },
+    {
+     "filed": "05/17/2010",
+     "n": 61,
+     "code": "1388",
+     "desc": "FOURTH AND FINAL ADMINISTRATION  ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "05/25/2010",
+     "n": 62,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING PETITION FOR ALLOWANCE OF COUNSEL FEE",
+     "pages": 1
+    },
+    {
+     "filed": "05/25/2010",
+     "n": 63,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING THE PETITION FOR ALLOWANCE OF COUNSEL FEE",
+     "pages": 1
+    },
+    {
+     "filed": "05/25/2010",
+     "n": 64,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING FOURTH AND FINAL ADMINISTRATION ACCOUNT (DATED MAY 17, 2010)",
+     "pages": 1
+    },
+    {
+     "filed": "05/25/2010",
+     "n": 65,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING THE FOURTH AND FINAL ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "03/07/2011",
+     "n": 66,
+     "code": "1332",
+     "desc": "CORRESPONDENCE MAILED TO CAROLYN NAZELROD, ESQ. FOLLOWING UP ON STATUS OF ESTATE.",
+     "pages": 1
+    },
+    {
+     "filed": "03/31/2011",
+     "n": 67,
+     "code": "1385",
+     "desc": "FIFTH AND FINAL ADMINISTRATION ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "03/31/2011",
+     "n": 68,
+     "code": "1245",
+     "desc": "PETITION AND PERSONAL REPRESENTATIVE'S CONSENT FOR COUNSEL FEES",
+     "pages": 3
+    },
+    {
+     "filed": "04/12/2011",
+     "n": 69,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING THE FIFTH AND FINAL ACCOUNT (DATED MARCH 31, 2011)",
+     "pages": 1
+    },
+    {
+     "filed": "04/12/2011",
+     "n": 70,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING THE FIFTH AND FINAL ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "04/12/2011",
+     "n": 71,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING THE PETITION FOR ALLOWANCE OF COUNSEL FEE",
+     "pages": 1
+    },
+    {
+     "filed": "04/12/2011",
+     "n": 72,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING THE PETITION FOR ALLOWANCE OF COUNSEL FEE",
+     "pages": 1
+    },
+    {
+     "filed": "01/25/2013",
+     "n": 73,
+     "code": "1385",
+     "desc": "SIXTH AND FINAL ADMINISTRATION ACCOUNT",
+     "pages": 5
+    },
+    {
+     "filed": "02/12/2013",
+     "n": 74,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING THE SIXTH AND FINAL ACCOUNT (DATED JANUARY 26, 2013)",
+     "pages": 1
+    },
+    {
+     "filed": "02/12/2013",
+     "n": 75,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING THE SIXTH AND FINAL ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "09/19/2013",
+     "n": 76,
+     "code": "1385",
+     "desc": "SEVENTH AND FINAL ADMINISTRATION ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "10/08/2013",
+     "n": 77,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING THE SEVENTH AND FINAL ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "10/08/2013",
+     "n": 78,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS ORDER APPROVING THE SEVENTH AND FINAL ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "06/10/2014",
+     "n": 79,
+     "code": "1385",
+     "desc": "EIGHTH AND FINAL ADMINISTRATION ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "06/24/2014",
+     "n": 80,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING THE EIGHTH AND FINAL ACCOUNT (DATED JUNE 10, 2014)",
+     "pages": 1
+    },
+    {
+     "filed": "06/24/2014",
+     "n": 81,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING THE EIGHTH AND FINAL ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "12/20/2017",
+     "n": 82,
+     "code": "1385",
+     "desc": "NINTH AND FINAL ADMINISTRATION ACCOUNT FILED BY SHIRLEY DICKERSON THROUGH ATTY. CAROLYN W. NAZELROD",
+     "pages": 3
+    },
+    {
+     "filed": "01/09/2018",
+     "n": 83,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING THE NINTH AND FINAL ADMINISTRATION ACCOUNT (DATED DECEMBER 20, 2017)",
+     "pages": 1
+    },
+    {
+     "filed": "01/09/2018",
+     "n": 84,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING THE NINTH AND FINAL ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "01/18/2024",
+     "n": 85,
+     "code": "1376",
+     "desc": "PETITION TO (OR FOR)  APPOINTMENT OF SUCCESSOR PERSONAL REPRESENTATIVE",
+     "pages": 2
+    },
+    {
+     "filed": "01/25/2024",
+     "n": 86,
+     "code": "1285",
+     "desc": "AMENDED CERTIFICATE OF SERVICE",
+     "pages": 1
+    },
+    {
+     "filed": "01/26/2024",
+     "n": 87,
+     "code": "1312",
+     "desc": "CHANGE OF ADDRESS FOR SHIRLEY T. DICKERSON",
+     "pages": 1
+    },
+    {
+     "filed": "02/13/2024",
+     "n": 88,
+     "code": "1270",
+     "desc": "ORDER TO SET HEARING",
+     "pages": 1
+    },
+    {
+     "filed": "02/13/2024",
+     "n": 89,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER TO SET HEARING",
+     "pages": 1
+    },
+    {
+     "filed": "03/27/2024",
+     "n": 90,
+     "code": "1287",
+     "desc": "MINUTES FOR HEARING HELD MARCH 26,",
+     "pages": 2024
+    },
+    {
+     "filed": "04/05/2024",
+     "n": 91,
+     "code": "1331",
+     "desc": "MISCELLANEOUS CORRESPONDENCE RECEIVED FROM CLAUDETTE L. BENNETT",
+     "pages": 1
+    },
+    {
+     "filed": "04/09/2024",
+     "n": 92,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPOINTING CLAUDETTE BENNETT AS SUCCESSOR PERSONAL REPRESENTATIVE UPON POSTING A BOND",
+     "pages": 1
+    },
+    {
+     "filed": "04/09/2024",
+     "n": 93,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER OF COURT APPOINTING CLAUDETTE BENNETT AS SUCCESSOR PERSONAL REPRESENTATIVE UPON POSTING A BOND",
+     "pages": 1
+    },
+    {
+     "filed": "05/02/2024",
+     "n": 94,
+     "code": "1115",
+     "desc": "BOND OF SUCCESSOR PERSONAL REPRESENTATIVE FOR $25,000.00",
+     "pages": 2
+    },
+    {
+     "filed": "05/02/2024",
+     "n": 95,
+     "code": "1373",
+     "desc": "JUDICIAL PROBATE ORDER DATED APRIL 9,2024 FOR APPOINTMENT OF SUCCESSOR PERSONAL REPRESENTATIVE AND APPOINTING CLAUDETTE  AS SUCCESSOR PERSONAL REPRESENTATIVE POSTING BOND IN THE AMOUNT OF $25,000.00",
+     "pages": 1
+    },
+    {
+     "filed": "08/01/2024",
+     "n": 96,
+     "code": "1331",
+     "desc": "COPY OF  CORRESPONDENCE TO CLAUDETTE BENNETT FROM GARY S. TOSADORI, ESQUIRE WITH COPY OF SETTLEMENT CHECKS",
+     "pages": 6
+    },
+    {
+     "filed": "09/18/2024",
+     "n": 97,
+     "code": "1383",
+     "desc": "FIRST ADMINISTRATION ACCOUNT OF SUCCESSOR PERSONAL REPRESENTATIVE",
+     "pages": 4
+    },
+    {
+     "filed": "09/24/2024",
+     "n": 98,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING FIRST ADMINISTRATION ACCOUNT OF SUCCESSOR PERSONAL REPRESENTATIVE",
+     "pages": 1
+    },
+    {
+     "filed": "09/24/2024",
+     "n": 99,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER OF COURT APPROVING FIRST ADMINISTRATION ACCOUNT OF SUCCESSOR PERSONAL REPRESENTATIVE",
+     "pages": 1
+    },
+    {
+     "filed": "02/24/2025",
+     "n": 100,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR SECOND ADMINISTRATION ACCOUNT OF SUCCESSOR PERSONAL REPRESENTATIVE",
+     "pages": 1
+    },
+    {
+     "filed": "03/20/2025",
+     "n": 101,
+     "code": "1383",
+     "desc": "SECOND ADMINISTRATION ACCOUNT OF SUCCESSOR PERSONAL REPRESENTATIVE",
+     "pages": 3
+    },
+    {
+     "filed": "03/25/2025",
+     "n": 102,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING SECOND ADMINISTRATION ACCOUNT OF SUCCESSOR PERSONAL REPRESENTATIVE",
+     "pages": 1
+    },
+    {
+     "filed": "03/25/2025",
+     "n": 103,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER OF COURT APPROVING SECOND ADMINISTRATION ACCOUNT OF SUCCESSOR PERSONAL REPRESENTATIVE",
+     "pages": 1
+    },
+    {
+     "filed": "08/26/2025",
+     "n": 104,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR THIRD ADMINISTRATION ACCOUNT OF SUCCESSOR PERSONAL REPRESENTATIVE",
+     "pages": 1
+    },
+    {
+     "filed": "09/19/2025",
+     "n": 105,
+     "code": "1383",
+     "desc": "THIRD ADMINISTRATION ACCOUNT OF SUCCESSOR PERSONAL REPRESENTATIVE",
+     "pages": 3
+    },
+    {
+     "filed": "10/14/2025",
+     "n": 106,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING THIRD ADMINISTRATION ACCOUNT OF SUCCESSOR PERSONAL REPRESENTATIVE",
+     "pages": 1
+    },
+    {
+     "filed": "10/14/2025",
+     "n": 107,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER OF COURT APPROVING THIRD ADMINISTRATION ACCOUNT OF SUCCESSOR PERSONAL REPRESENTATIVE",
+     "pages": 1
+    },
+    {
+     "filed": "03/16/2026",
+     "n": 108,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR FOURTH ADMINISTRATION ACCOUNT OF SUCCESSOR PERSONAL REPRESENTATIVE",
+     "pages": 1
+    },
+    {
+     "filed": "04/10/2026",
+     "n": 109,
+     "code": "1383",
+     "desc": "FOURTH ADMINISTRATION ACCOUNT OF SUCCESSOR PERSONAL REPRESENTATIVE",
+     "pages": 3
+    },
+    {
+     "filed": "04/14/2026",
+     "n": 110,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING FOURTH ADMINISTRATION ACCOUNT OF SUCCESSOR PERSONAL REPRESENTATIVE",
+     "pages": 1
+    },
+    {
+     "filed": "04/14/2026",
+     "n": 111,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER OF COURT APPROVING FOURTH ADMINISTRATION ACCOUNT OF SUCCESSOR PERSONAL REPRESENTATIVE",
+     "pages": 1
+    },
+    {
+     "filed": "09/14/2026",
+     "n": 112,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR FIFTH ADMINISTRATION ACCOUNT OF SUCCESSOR PERSONAL REPRESENTATIVE",
+     "pages": 1
+    },
+    {
+     "filed": "10/14/2026",
+     "n": 113,
+     "code": "1228",
+     "desc": "LETTER FOR EXTENSION OF TIME FOR FILING FIFTH ADMINISTRATION ACCOUNT OF SUCCESSOR PERSONAL REPRESENTATIVE",
+     "pages": 1
+    },
+    {
+     "filed": "10/14/2026",
+     "n": 114,
+     "code": "1230",
+     "desc": "REGISTER OF WILLS APPROVAL OF EXTENSION OF TIME FOR FILING FIFTH ADMINISTRATION ACCOUNT OF SUCCESSOR PERSONAL REPRESENTATIVE",
+     "pages": 1
+    },
+    {
+     "filed": "10/14/2026",
+     "n": 115,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR REGISTER OF WILLS APPROVAL OF EXTENSION OF TIME FOR FILING FIFTH ADMINISTRATION ACCOUNT OF SUCCESSOR PERSONAL REPRESENTATIVE",
+     "pages": 1
+    },
+    {
+     "filed": "11/12/2026",
+     "n": 116,
+     "code": "1383",
+     "desc": "FIFTH ADMINISTRATION ACCOUNT OF SUCCESSOR PERSONAL REPRESENTATIVE",
+     "pages": 4
+    },
+    {
+     "filed": "11/24/2026",
+     "n": 117,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING FIFTH ADMINISTRATION ACCOUNT OF SUCCESSOR PERSONAL REPRESENTATIVE",
+     "pages": 1
+    },
+    {
+     "filed": "11/24/2026",
+     "n": 118,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER OF COURT APPROVING FIFTH ADMINISTRATION ACCOUNT OF SUCCESSOR PERSONAL REPRESENTATIVE",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2026-11-24",
+   "interested_persons": [
+    {
+     "name": "CLAUDETTE BENNETT",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    },
+    {
+     "name": "LAW OFFICE OF PETER G. ANGELOS",
+     "role": "CORRESPONDENT",
+     "source": "docket 10"
+    },
+    {
+     "name": "LAW OFFICES OF PETER G. ANGELOS REGARDING INVENTORY",
+     "role": "CORRESPONDENT",
+     "source": "docket 38"
+    },
+    {
+     "name": "THE LAW OFFICE OF PETER G. ANGELOS",
+     "role": "CORRESPONDENT",
+     "source": "docket 39"
+    },
+    {
+     "name": "CLAUDETTE L. BENNETT",
+     "role": "CORRESPONDENT",
+     "source": "docket 91"
+    }
+   ],
+   "death_to_probate_days": 3401,
+   "probate_age_days": 8952,
+   "days_since_last_docket": 27,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-21",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1943215013",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1943215013",
+   "title_class": "D2-S",
+   "title_class_label": "Estate open and stale",
+   "decedent_searched": "FRANCIS A DICKERSON"
+  },
+  {
+   "estate_number": "8550",
+   "status": "CLOSED",
+   "type": "SE",
+   "date_opened": "",
+   "date_closed": "06/13/2003",
+   "decedent": "FRANCIS AUBREY DICKERSON SR.",
+   "date_of_death": "2/24/1993",
+   "date_of_filing": "03/05/1996",
+   "will": "UNPROBATED",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [],
+   "docket": [
+    {
+     "filed": "06/14/1999",
+     "n": 1,
+     "code": "1244",
+     "desc": "MISCELLANEOUS MATTERS (PERMANENT RETENTION ITEMS ONLY)",
+     "pages": 34
+    }
+   ],
+   "last_docket_activity": "1999-06-14",
+   "interested_persons": [],
+   "death_to_probate_days": 1105,
+   "probate_age_days": 2656,
+   "days_since_last_docket": 10052,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-21",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1943209838",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1943209838",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "FRANCIS A DICKERSON"
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "account": "1907011407",
+ "estates": [
+  {
+   "estate_number": "41953",
+   "status": "CLOSED",
+   "type": "SE",
+   "date_opened": "06/17/2009",
+   "date_closed": "08/16/2019",
+   "decedent": "VIRGINIA A RICHARDS",
+   "date_of_death": "5/5/2009",
+   "date_of_filing": "06/17/2009",
+   "will": "PROBATED",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "JENNIFER RICHARDS GRUBB",
+     "address": "67 DAVE MOORE BLVD., NORTH EAST, MD 21901"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "06/17/2009",
+     "n": 1,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED NOVEMBER 8,",
+     "pages": 2000
+    },
+    {
+     "filed": "07/07/2009",
+     "n": 2,
+     "code": "1103",
+     "desc": "SMALL ESTATE PETITION FOR ADMINISTRATION",
+     "pages": 2
+    },
+    {
+     "filed": "07/07/2009",
+     "n": 3,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "07/07/2009",
+     "n": 4,
+     "code": "1108",
+     "desc": "ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "07/07/2009",
+     "n": 5,
+     "code": "1124",
+     "desc": "INFORMATION REPORT- NO TAXABLE ASSETS",
+     "pages": 2
+    },
+    {
+     "filed": "07/07/2009",
+     "n": 6,
+     "code": "1137",
+     "desc": "SCHEDULE B (SMALL ESTATE ) $675.20",
+     "pages": 1
+    },
+    {
+     "filed": "07/26/2019",
+     "n": 7,
+     "code": "1312",
+     "desc": "CHANGE OF ADDRESS- JENNIFER RICHARDS",
+     "pages": 1
+    },
+    {
+     "filed": "07/26/2019",
+     "n": 8,
+     "code": "1137",
+     "desc": "SCHEDULE B (SMALL ESTATE)-SUPPLEMENTAL",
+     "pages": 2
+    },
+    {
+     "filed": "07/29/2019",
+     "n": 9,
+     "code": "1109",
+     "desc": "SMALL ESTATE NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS",
+     "pages": 1
+    },
+    {
+     "filed": "07/29/2019",
+     "n": 10,
+     "code": "1407",
+     "desc": "REGISTER OF WILLS CERTIFICATE OF SERVICE OF NOTICE OF APPOINTMENT (SMALL ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "07/30/2019",
+     "n": 11,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER",
+     "pages": 1
+    },
+    {
+     "filed": "08/15/2019",
+     "n": 12,
+     "code": "1402",
+     "desc": "CERTIFICATE OF PUBLICATION (SMALL ESTATE)",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2019-08-15",
+   "interested_persons": [
+    {
+     "name": "JENNIFER RICHARDS GRUBB",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 43,
+   "probate_age_days": 3712,
+   "days_since_last_docket": 2685,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-21",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1942772586",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1942772586",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "VIRGINIA ANN RICHARDS"
+  }
+ ]
+}
