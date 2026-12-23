@@ -1,0 +1,42 @@
+{
+ "account": "1902008424",
+ "estates": [
+  {
+   "estate_number": "34428",
+   "status": "CLOSED",
+   "type": "SE",
+   "date_opened": "07/02/1986",
+   "date_closed": "07/02/1986",
+   "decedent": "DOROTHY ANN GOODWIN",
+   "date_of_death": "3/19/1986",
+   "date_of_filing": "07/02/1986",
+   "will": "UNPROBATED",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [],
+   "docket": [
+    {
+     "filed": "07/02/1986",
+     "n": 1,
+     "code": "1244",
+     "desc": "ESTATE PAPERS FILED",
+     "pages": 8
+    }
+   ],
+   "last_docket_activity": "1986-07-02",
+   "interested_persons": [],
+   "death_to_probate_days": 105,
+   "probate_age_days": 0,
+   "days_since_last_docket": 14784,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-23",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1944772603",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1944772603",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "DOROTHY ANN GOODWIN"
+  }
+ ]
+}
