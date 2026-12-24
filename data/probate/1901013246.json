@@ -1,0 +1,109 @@
+{
+ "account": "1901013246",
+ "estates": [
+  {
+   "estate_number": "14473",
+   "status": "CLOSED",
+   "type": "SE",
+   "date_opened": "12/08/2009",
+   "date_closed": "04/16/2010",
+   "decedent": "THOMAS CHARLES LANCASTER SR.",
+   "date_of_death": "10/11/2009",
+   "date_of_filing": "12/08/2009",
+   "will": "UNPROBATED",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "ELIZABETH L. LANCASTER",
+     "address": "50101 RALEY ROAD, DAMERON, MD 20628"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "12/08/2009",
+     "n": 1,
+     "code": "1428",
+     "desc": "PROOF OF CUSTODY OF PURPORTED WILL AND/OR CODICIL",
+     "pages": 1
+    },
+    {
+     "filed": "12/08/2009",
+     "n": 2,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED AUGUST 23, 1996 (FILED AUGUST 28, 1996) - DUPLICATE ORIGINAL WILLS FILED",
+     "pages": 5
+    },
+    {
+     "filed": "12/08/2009",
+     "n": 3,
+     "code": "1428",
+     "desc": "PROOF OF CUSTODY OF PURPORTED WILL AND/OR CODICIL",
+     "pages": 1
+    },
+    {
+     "filed": "12/08/2009",
+     "n": 4,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED AUGUST 23, 1996 (FILED MARCH 5, 2007) - DUPLICATE ORIGINAL WILLS FILED",
+     "pages": 5
+    },
+    {
+     "filed": "12/08/2009",
+     "n": 5,
+     "code": "1103",
+     "desc": "SMALL ESTATE PETITION FOR ADMINISTRATION",
+     "pages": 5
+    },
+    {
+     "filed": "12/08/2009",
+     "n": 6,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "12/08/2009",
+     "n": 7,
+     "code": "1108",
+     "desc": "ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "12/08/2009",
+     "n": 8,
+     "code": "1278",
+     "desc": "ACKNOWLEDGEMENT OF RECEIPT OR DELIVERY OF SCHEDULE OF MANDATORY FILING DEADLINES, FORMS AND INSTRUCTIONS",
+     "pages": 1
+    },
+    {
+     "filed": "12/08/2009",
+     "n": 9,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    }
+   ],
+   "last_docket_activity": "2009-12-08",
+   "interested_persons": [
+    {
+     "name": "ELIZABETH L. LANCASTER",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 58,
+   "probate_age_days": 129,
+   "days_since_last_docket": 6225,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-24",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1945497696",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1945497696",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "THOMAS C LANCASTER JR"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "account": "1904004086",
+ "estates": [
+  {
+   "estate_number": "53654",
+   "status": "CLOSED",
+   "type": "SE",
+   "date_opened": "10/07/2003",
+   "date_closed": "10/07/2003",
+   "decedent": "CHARLES MARION KNOTT",
+   "date_of_death": "9/3/2003",
+   "date_of_filing": "10/07/2003",
+   "will": "UNPROBATED",
+   "aliases": "",
+   "attorney": "WILLIAM N SCHERER SR [24 CRAIN HWY SW, GLEN BURNIE, MD 21061]",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "CHARLES EDWARD KNOTT",
+     "address": "418 MILLER RD, CROWNSVILLE, MD 21032"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "10/07/2003",
+     "n": 1,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED 06-08-1982 (UNPROBATED)",
+     "pages": 3
+    },
+    {
+     "filed": "10/07/2003",
+     "n": 2,
+     "code": "1103",
+     "desc": "SMALL ESTATE PETITION FOR ADMINISTRATION",
+     "pages": 5
+    },
+    {
+     "filed": "10/07/2003",
+     "n": 3,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "10/07/2003",
+     "n": 4,
+     "code": "1108",
+     "desc": "ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "10/07/2003",
+     "n": 5,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    }
+   ],
+   "last_docket_activity": "2003-10-07",
+   "interested_persons": [
+    {
+     "name": "CHARLES EDWARD KNOTT",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 34,
+   "probate_age_days": 0,
+   "days_since_last_docket": 8479,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-24",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1944627375",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1944627375",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "CHARLES M KNOTT"
+  }
+ ]
+}

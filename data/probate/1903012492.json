@@ -1,0 +1,186 @@
+{
+ "account": "1903012492",
+ "estates": [
+  {
+   "estate_number": "1993-0183",
+   "status": "CLOSED",
+   "type": "RE",
+   "date_opened": "01/26/1993",
+   "date_closed": "05/17/1994",
+   "decedent": "CHARLES  RALEY",
+   "date_of_death": "1/19/1993",
+   "date_of_filing": "01/26/1993",
+   "will": "PROBATED",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "JEAN A RALEY",
+     "address": "3808 KING WILLIAM DRIVE, OLNEY, MD 20832"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "01/26/1993",
+     "n": 1,
+     "code": "1244",
+     "desc": "PROOF OF CUSTODY",
+     "pages": 0
+    },
+    {
+     "filed": "01/26/1993",
+     "n": 2,
+     "code": "1424",
+     "desc": "LAST WILL AND TESTAMENT DATED FEBRUARY 14,",
+     "pages": 1966
+    },
+    {
+     "filed": "01/26/1993",
+     "n": 3,
+     "code": "1103",
+     "desc": "PETITION OF ADMINISTRATION OF A SMALL ESTATE",
+     "pages": 0
+    },
+    {
+     "filed": "01/26/1993",
+     "n": 4,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 0
+    },
+    {
+     "filed": "01/26/1993",
+     "n": 5,
+     "code": "1108",
+     "desc": "ORDER LETTERS ISSUED (1)",
+     "pages": 0
+    },
+    {
+     "filed": "01/26/1993",
+     "n": 6,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 0
+    },
+    {
+     "filed": "06/29/1993",
+     "n": 7,
+     "code": "1112",
+     "desc": "PETITION FOR PROBATE",
+     "pages": 0
+    },
+    {
+     "filed": "06/29/1993",
+     "n": 8,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS (1)",
+     "pages": 0
+    },
+    {
+     "filed": "06/29/1993",
+     "n": 9,
+     "code": "1114",
+     "desc": "NOTICE OF APPOINTMENT - NOTICE TO CREDITORS - NOTICE TO UNKNOWN HEIRS GAZETTE",
+     "pages": 0
+    },
+    {
+     "filed": "06/29/1993",
+     "n": 10,
+     "code": "1116",
+     "desc": "NOMINAL BOND OF PERSONAL REPRESENTATIVE AETNA $3,000.00 EVA $226,981.31",
+     "pages": 0
+    },
+    {
+     "filed": "06/29/1993",
+     "n": 11,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER LETTERS ISSUED (4)",
+     "pages": 0
+    },
+    {
+     "filed": "07/22/1993",
+     "n": 12,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION: GAZETTE",
+     "pages": 0
+    },
+    {
+     "filed": "08/03/1993",
+     "n": 13,
+     "code": "1379",
+     "desc": "PUBLISHED NOTICE RECEIVED FOR MAILING BY THE REGISTER OF WILLS",
+     "pages": 0
+    },
+    {
+     "filed": "08/04/1993",
+     "n": 14,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 0
+    },
+    {
+     "filed": "08/09/1993",
+     "n": 15,
+     "code": "1122",
+     "desc": "INVENTORY $125,000.00",
+     "pages": 0
+    },
+    {
+     "filed": "05/10/1994",
+     "n": 16,
+     "code": "1277",
+     "desc": "DELINQUENCY LETTER MAILED. FILE THE FIRST ACCOUNTING BY MAY 20,1994",
+     "pages": 0
+    },
+    {
+     "filed": "05/17/1994",
+     "n": 17,
+     "code": "1385",
+     "desc": "1ST AND FINAL ACCOUNT",
+     "pages": 0
+    },
+    {
+     "filed": "05/31/1994",
+     "n": 18,
+     "code": "1336",
+     "desc": "PAYMENT OF INHERITANCE TAX - [DIRECT $1,122.17] #95476",
+     "pages": 0
+    },
+    {
+     "filed": "06/08/1994",
+     "n": 19,
+     "code": "1386",
+     "desc": "ORDER OF COURT DATED 6/7/94 PASSING FINAL ACCOUNT GROSS ESTATE $223,285.27",
+     "pages": 0
+    },
+    {
+     "filed": "06/08/1994",
+     "n": 20,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS",
+     "pages": 0
+    }
+   ],
+   "last_docket_activity": "1994-06-08",
+   "interested_persons": [
+    {
+     "name": "JEAN A RALEY",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 7,
+   "probate_age_days": 476,
+   "days_since_last_docket": 11887,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-24",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1945230722",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1945230722",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "CHARLES R RALEY"
+  }
+ ]
+}
