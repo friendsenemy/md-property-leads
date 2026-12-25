@@ -1,0 +1,151 @@
+{
+ "account": "1906001025",
+ "estates": [
+  {
+   "estate_number": "33682",
+   "status": "CLOSED",
+   "type": "RE",
+   "date_opened": "05/02/2001",
+   "date_closed": "10/22/2004",
+   "decedent": "JOSEPH LEROY PILKERTON",
+   "date_of_death": "4/23/2001",
+   "date_of_filing": "05/02/2001",
+   "will": "PROBATED",
+   "aliases": "",
+   "attorney": "LEE R. JACOBSON ESQUIRE [502 WASHINGTON AVENUE, SUITE 320, TOWSON, MD 21204]",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "ANN MARIE PILKERTON",
+     "address": "405 BRAXTON COURT, JOPPA, MD 21085"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "05/11/2001",
+     "n": 1,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED-NOV. 11TH,2000",
+     "pages": 4
+    },
+    {
+     "filed": "05/11/2001",
+     "n": 2,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE",
+     "pages": 2
+    },
+    {
+     "filed": "05/11/2001",
+     "n": 3,
+     "code": "1136",
+     "desc": "SCHEDULE A (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "05/11/2001",
+     "n": 4,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "05/11/2001",
+     "n": 5,
+     "code": "1114",
+     "desc": "NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS",
+     "pages": 1
+    },
+    {
+     "filed": "05/11/2001",
+     "n": 6,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER",
+     "pages": 1
+    },
+    {
+     "filed": "05/11/2001",
+     "n": 7,
+     "code": "1124",
+     "desc": "INFORMATION REPORT-NO JOINT ASSETS",
+     "pages": 2
+    },
+    {
+     "filed": "05/11/2001",
+     "n": 8,
+     "code": "1116",
+     "desc": "NOMINAL BOND OF PERSONAL REPRESENTATIVE-$18,000.00",
+     "pages": 2
+    },
+    {
+     "filed": "05/11/2001",
+     "n": 9,
+     "code": "1122",
+     "desc": "INVENTORY-$60,735.00",
+     "pages": 2
+    },
+    {
+     "filed": "09/02/2004",
+     "n": 10,
+     "code": "1260",
+     "desc": "NOTICE OF HEARING DATE SCHEDULED FOR THURSDAY, OCTOBER 28, 2004 AT 11 A.M. BEFORE JUDGE PLITT ON STATUS OF ESTATE- NOTE: HRG. CANCELLED AS OF 10/8/2004 - ACCOUNT FILED - NOTIFIED JUDGE'S OFC",
+     "pages": 2
+    },
+    {
+     "filed": "10/08/2004",
+     "n": 11,
+     "code": "1336",
+     "desc": "RECEIPTS=$215.84-$200.00-PROBATE FEE & $15.84-CERTIFIED NOTICIES",
+     "pages": 1
+    },
+    {
+     "filed": "10/08/2004",
+     "n": 12,
+     "code": "1122",
+     "desc": "INVENTORY=$54,996.30-AMENDED",
+     "pages": 2
+    },
+    {
+     "filed": "10/08/2004",
+     "n": 13,
+     "code": "1385",
+     "desc": "FINAL ACCOUNT=FIRST & FINAL ADMINISTRATION ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "10/22/2004",
+     "n": 14,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING FINAL ACCOUNT (DATED 10/22/04",
+     "pages": 1
+    },
+    {
+     "filed": "11/03/2004",
+     "n": 15,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION (REGULAR ESTATE)- THIS ORIGINALY RAN 6/6/01; THEY NOW JUST PAID.",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2004-11-03",
+   "interested_persons": [
+    {
+     "name": "ANN MARIE PILKERTON",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 9,
+   "probate_age_days": 1269,
+   "days_since_last_docket": 8087,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-25",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1945664498",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1945664498",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "JOSEPH LOUIS PILKERTON"
+  }
+ ]
+}

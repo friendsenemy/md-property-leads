@@ -1,0 +1,77 @@
+{
+ "account": "1902032457",
+ "estates": [
+  {
+   "estate_number": "10447",
+   "status": "CLOSED",
+   "type": "UN",
+   "date_opened": "05/23/2000",
+   "date_closed": "06/19/2000",
+   "decedent": "DON E. ANDERSON",
+   "date_of_death": "5/17/2000",
+   "date_of_filing": "05/23/2000",
+   "will": "UNPROBATED",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [],
+   "docket": [
+    {
+     "filed": "05/23/2000",
+     "n": 1,
+     "code": "1135",
+     "desc": "WILL - NO ESTATE",
+     "pages": 2
+    },
+    {
+     "filed": "05/23/2000",
+     "n": 2,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED  APRIL 9,",
+     "pages": 1998
+    },
+    {
+     "filed": "05/23/2000",
+     "n": 3,
+     "code": "1125",
+     "desc": "APPLICATION TO FIX INHERITANCE TAX ON NON-PROBATE ASSETS",
+     "pages": 1
+    },
+    {
+     "filed": "05/23/2000",
+     "n": 4,
+     "code": "1330",
+     "desc": "DOCUMENTATION FOR  APPLICATION TO FIX INHERITANCE TAX FOR NON-PROBATE ASSETS",
+     "pages": 1
+    },
+    {
+     "filed": "05/23/2000",
+     "n": 5,
+     "code": "1345",
+     "desc": "NON-PROBATE INVOICE TO JOAN CONNER, $364.75",
+     "pages": 1
+    },
+    {
+     "filed": "06/19/2000",
+     "n": 6,
+     "code": "1336",
+     "desc": "RECEIPTS  -  # 2284 NON-PROBATE INH. TAX .9% ON $40,526.08 = $ 364.75",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2000-06-19",
+   "interested_persons": [],
+   "death_to_probate_days": 6,
+   "probate_age_days": 27,
+   "days_since_last_docket": 9685,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-25",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1945754396",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1945754396",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "DON EUGENE ANDERSON"
+  }
+ ]
+}

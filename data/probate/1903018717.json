@@ -1,0 +1,146 @@
+{
+ "account": "1903018717",
+ "estates": [
+  {
+   "estate_number": "10208",
+   "status": "CLOSED",
+   "type": "SE",
+   "date_opened": "07/14/2000",
+   "date_closed": "07/28/2000",
+   "decedent": "JOSEPH BENEDICT NEAL",
+   "date_of_death": "8/20/1999",
+   "date_of_filing": "07/14/2000",
+   "will": "UNPROBATED",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "SARAH B. MOORE",
+     "address": "1082 PEMBERTON LANE, LOTHIAN, MD 20711"
+    },
+    {
+     "name": "DIANE M. NEAL",
+     "address": "22787 POINT LOOKOUT ROAD, LEONARDTOWN, MD 20650"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "09/03/1999",
+     "n": 1,
+     "code": "1128",
+     "desc": "CLAIM AGAINST DECEDENT'S ESTATE FILED BY THE FIRST NATIONAL BANK OF ST. MARY'S",
+     "pages": 1
+    },
+    {
+     "filed": "09/03/1999",
+     "n": 2,
+     "code": "1336",
+     "desc": "RECEIPTS - #6772",
+     "pages": 1
+    },
+    {
+     "filed": "07/14/2000",
+     "n": 3,
+     "code": "1428",
+     "desc": "PROOF OF CUSTODY OF PURPORTED WILL AND/OR CODICIL",
+     "pages": 1
+    },
+    {
+     "filed": "07/14/2000",
+     "n": 4,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED MAY 1, 1998 REGISTER OF WILLS PROOF OF CUSTODY",
+     "pages": 3
+    },
+    {
+     "filed": "07/14/2000",
+     "n": 5,
+     "code": "1103",
+     "desc": "SMALL ESTATE PETITION FOR ADMINISTRATION",
+     "pages": 2
+    },
+    {
+     "filed": "07/14/2000",
+     "n": 6,
+     "code": "1137",
+     "desc": "SCHEDULE B (SMALL ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "07/14/2000",
+     "n": 7,
+     "code": "1329",
+     "desc": "DOCUMENTATION FOR SMALL ESTATE",
+     "pages": 2
+    },
+    {
+     "filed": "07/14/2000",
+     "n": 8,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 2
+    },
+    {
+     "filed": "07/14/2000",
+     "n": 9,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "07/14/2000",
+     "n": 10,
+     "code": "1125",
+     "desc": "APPLICATION TO FIX INHERITANCE TAX ON NON-PROBATE ASSETS FILED W/SARAH B. MOORE AND DIANE M. NEAL",
+     "pages": 5
+    },
+    {
+     "filed": "07/14/2000",
+     "n": 11,
+     "code": "1107",
+     "desc": "LETTER OF ADMINISTRATION OF SMALL ESTATE - NO. OF LETTERS ISSUED - (4)",
+     "pages": 1
+    },
+    {
+     "filed": "07/14/2000",
+     "n": 12,
+     "code": "1108",
+     "desc": "ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "07/28/2000",
+     "n": 13,
+     "code": "1336",
+     "desc": "RECEIPTS #8295",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2000-07-28",
+   "interested_persons": [
+    {
+     "name": "SARAH B. MOORE",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    },
+    {
+     "name": "DIANE M. NEAL",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 329,
+   "probate_age_days": 14,
+   "days_since_last_docket": 9646,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-25",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1946127654",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1946127654",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "JOSEPH BENEDICT NEAL"
+  }
+ ]
+}
