@@ -4,7 +4,7 @@
   "WORK": 161,
   "PARK": 39,
   "GO": 14,
-  "KILL": 14
+  "KILL": 15
  },
  "by_account": {
   "04082000009657": {
@@ -2747,6 +2747,19 @@
    ],
    "numbers": "n/a \u2014 occupied, living owner, open 2022 loan.",
    "next": "None. Fix in the tool: the death index should not match when the owner signs instruments after the death date."
+  },
+  "0323060993047": {
+   "verdict": "KILL",
+   "confidence": "HIGH",
+   "checked": "2026-12-25",
+   "play": "Owner is ALIVE \u2014 wrong death match (the index hit is Ann MARGARET Snyder, d. 2002, Baltimore County). This is a Federal Hill landlord's rental, free & clear.",
+   "reason": "1450 S Charles St, Baltimore 21230 (13x70 rowhouse, 1900, assessed $311,700). Ann M. Snyder bought it 6/14/2001 for $145,000 from 1450 South Charles Street LLC (BC Liber 1448/201) \u2014 then signed deeds of trust on it on 2/28/2002 (2221/459), 6/19/2002 (2595/301), 7/1/2003 (3981/465), 8/3/2004 (5862/286) and 8/12/2005 (6694/830), all AFTER the 2/21/2002 death date in the index. She also bought 1410 Patapsco St on 8/8/2005 (6682/129), refinanced it 1/10/2007 and paid it off (certificate of satisfaction 6/21/2010). The 1450 S Charles loans were released 2/28/2018 (19950/468) and 3/28/2023 (25727/161). Tax bills go to Apple Tree Ct, Catonsville (Baltimore County) \u2014 a landlord with two Federal Hill rentals, not a dead owner and not distress. No homestead because it's a rental.",
+   "title": "Ann M. Snyder, sole owner, BC 1448/201 (2001). Every DOT of record released; last release 3/28/2023 \u2192 free & clear of record. No estate (no Ann M. Snyder estate matching this woman).",
+   "contacts": [
+    "Ann M. Snyder \u2014 living investor-owner, Catonsville (tax-bill address in the tool)"
+   ],
+   "numbers": "n/a \u2014 living investor-owner, no distress. If Ray wants rentals: a plain buyer letter; expect retail.",
+   "next": "None as a title lead. Filter note: five instruments signed after the death date \u2014 the proof-of-life check will drop this automatically."
   }
  }
 }
