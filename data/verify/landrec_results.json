@@ -1,0 +1,435 @@
+{
+ "_note": "Land Records proof-of-life pass, Baltimore City, 2026-12-25: 120 death-matched owners searched by property address in Ray's logged-in tab; only owners with an instrument after the index death date are listed. Ingest with python -m engine2.proof_of_life.",
+ "0312043635 013|JOSEPH J BEMBENEK": {
+  "acct": "0312043635 013",
+  "cc": "03",
+  "name": "JOSEPH J BEMBENEK",
+  "death": "2000-10-04",
+  "tier": "HIGH",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "2007-07-11 Grantor: BEMBENEK, JOSEPH J DEED OF TRUST Book 9690"
+  ]
+ },
+ "0312183726 002|ANDREW JACKSON BOYD": {
+  "acct": "0312183726 002",
+  "cc": "03",
+  "name": "ANDREW JACKSON BOYD",
+  "death": "2008-12-28",
+  "tier": "MEDIUM",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "2009-07-08 Grantor: BOYD, ANDREW J REFINANCE MORTGAGE OR DEED TR Book 11811"
+  ]
+ },
+ "0312183726 002|LINDA M BOYD": {
+  "acct": "0312183726 002",
+  "cc": "03",
+  "name": "LINDA M BOYD",
+  "death": "2011-08-16",
+  "tier": "MEDIUM",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "2012-12-11 Grantor: BOYD, LINDA M REFINANCE MORTGAGE OR DEED TR Book 14786"
+  ]
+ },
+ "0328057955B005|DORIS H BROOKS": {
+  "acct": "0328057955B005",
+  "cc": "03",
+  "name": "DORIS H BROOKS",
+  "death": "1993-07-11",
+  "tier": "MEDIUM",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "1995-10-04 Grantor: BROOKS, DORIS H MORTGAGE Book 5127"
+  ]
+ },
+ "0327675020 001|WILLIAM R HERZOG": {
+  "acct": "0327675020 001",
+  "cc": "03",
+  "name": "WILLIAM R HERZOG",
+  "death": "1998-02-09",
+  "tier": "HIGH",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "1999-02-11 Grantor: HERZOG, WILLIAM R MORTGAGE Book 8144"
+  ]
+ },
+ "0327224203 287|RONALD J COHEN": {
+  "acct": "0327224203 287",
+  "cc": "03",
+  "name": "RONALD J COHEN",
+  "death": "2006-08-04",
+  "tier": "HIGH",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "2008-05-23 Grantor: COHEN, RONALD J DEED OF TRUST Book 10722"
+  ]
+ },
+ "0327224203 287|MARGARET C COHEN": {
+  "acct": "0327224203 287",
+  "cc": "03",
+  "name": "MARGARET C COHEN",
+  "death": "1990-03-17",
+  "tier": "MEDIUM",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "1998-04-21 Grantor: COHEN, MARGARET C MORTGAGE Book 7255"
+  ]
+ },
+ "0327355488 020|RICHARD RIHA": {
+  "acct": "0327355488 020",
+  "cc": "03",
+  "name": "RICHARD RIHA",
+  "death": "1997-04-03",
+  "tier": "MEDIUM",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "1997-08-19 Grantor: RIHA, RICHARD DEED Book 6610"
+  ]
+ },
+ "0327224358 011|SIDNEY WHITE": {
+  "acct": "0327224358 011",
+  "cc": "03",
+  "name": "SIDNEY WHITE",
+  "death": "2011-12-06",
+  "tier": "MEDIUM",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "2012-09-21 Grantor: WHITE, SIDNEY REFINANCE MORTGAGE OR DEED TR Book 14589"
+  ]
+ },
+ "0327224358 011|SUSAN WHITE": {
+  "acct": "0327224358 011",
+  "cc": "03",
+  "name": "SUSAN WHITE",
+  "death": "2009-05-27",
+  "tier": "MEDIUM",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "2012-09-21 Grantor: WHITE, SUSAN REFINANCE MORTGAGE OR DEED TR Book 14589"
+  ]
+ },
+ "0327224339 028|SANDRA KLEIN": {
+  "acct": "0327224339 028",
+  "cc": "03",
+  "name": "SANDRA KLEIN",
+  "death": "2013-05-24",
+  "tier": "MEDIUM",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "2023-11-13 Grantor: KLEIN, SANDRA DOT, MORTGAGE/REFINANCE Book 26399"
+  ]
+ },
+ "0324081942 014|DORIS M ZEMAN": {
+  "acct": "0324081942 014",
+  "cc": "03",
+  "name": "DORIS M ZEMAN",
+  "death": "2011-10-23",
+  "tier": "MEDIUM",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "2015-05-13 Grantor: ZEMAN, DORIS DEED OF TRUST Book 17152"
+  ]
+ },
+ "0324010937 071|RONALD C OWENS": {
+  "acct": "0324010937 071",
+  "cc": "03",
+  "name": "RONALD C OWENS",
+  "death": "1992-08-23",
+  "tier": "MEDIUM",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "2001-10-25 Grantor: OWENS, RONALD C MORTGAGE Book 1850"
+  ]
+ },
+ "0327694756B022|JOYCE M MORRIS": {
+  "acct": "0327694756B022",
+  "cc": "03",
+  "name": "JOYCE M MORRIS",
+  "death": "2006-08-14",
+  "tier": "MEDIUM",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "2010-06-15 Grantor: MORRIS, JOYCE REFINANCE MORTGAGE OR DEED TR Book 12705"
+  ]
+ },
+ "0313113446 004|GERALDINE R WALTERS": {
+  "acct": "0313113446 004",
+  "cc": "03",
+  "name": "GERALDINE R WALTERS",
+  "death": "2001-07-20",
+  "tier": "MEDIUM",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "2007-02-13 Grantor: WALTERS, GERALDINE B DEED OF TRUST Book 9048"
+  ]
+ },
+ "0320042244A020|ROBERT L MERCER": {
+  "acct": "0320042244A020",
+  "cc": "03",
+  "name": "ROBERT L MERCER",
+  "death": "1993-03-11",
+  "tier": "HIGH",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "1996-05-29 Grantor: MERCER, ROBERT L MORTGAGE Book 5585"
+  ]
+ },
+ "0315022733 001|WILLIAM R HOBBS": {
+  "acct": "0315022733 001",
+  "cc": "03",
+  "name": "WILLIAM R HOBBS",
+  "death": "2004-04-20",
+  "tier": "MEDIUM",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "2004-06-29 Grantor: HOBBS, WILLIAM R REFINANCE MORTGAGE OR DEED TR Book 5689"
+  ]
+ },
+ "0327565138A009F|TYRONE H GIBSON": {
+  "acct": "0327565138A009F",
+  "cc": "03",
+  "name": "TYRONE H GIBSON",
+  "death": "2005-10-07",
+  "tier": "MEDIUM",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "2014-11-24 Grantor: GIBSON, TYRONE H ASSIGNMENT OF DEED OF TRUST Book 16726"
+  ]
+ },
+ "0327565138A009F|ANNE F GIBSON": {
+  "acct": "0327565138A009F",
+  "cc": "03",
+  "name": "ANNE F GIBSON",
+  "death": "2011-01-31",
+  "tier": "MEDIUM",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "2014-11-24 Grantor: GIBSON, ANNE F ASSIGNMENT OF DEED OF TRUST Book 16726"
+  ]
+ },
+ "0327224355 004|PATRICIA A BUTLER": {
+  "acct": "0327224355 004",
+  "cc": "03",
+  "name": "PATRICIA A BUTLER",
+  "death": "2012-09-14",
+  "tier": "MEDIUM",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "2016-09-02 Grantor: BUTLER, PATRICIA A DOT, MORTGAGE/REFINANCE Book 18425"
+  ]
+ },
+ "0327144932 010|DEBORAH C CORNISH": {
+  "acct": "0327144932 010",
+  "cc": "03",
+  "name": "DEBORAH C CORNISH",
+  "death": "1993-09-23",
+  "tier": "MEDIUM",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "2002-07-08 Grantor: CORNISH, DEBORAH C MORTGAGE Book 2656"
+  ]
+ },
+ "0327565138A133|THELMA E KELLEY": {
+  "acct": "0327565138A133",
+  "cc": "03",
+  "name": "THELMA E KELLEY",
+  "death": "2014-08-20",
+  "tier": "HIGH",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "2025-01-29 Grantor: KELLEY, THELMA E Capacity: DECEASED AGREEMENT"
+  ]
+ },
+ "0327393971C055|FRANCINE M BROWN": {
+  "acct": "0327393971C055",
+  "cc": "03",
+  "name": "FRANCINE M BROWN",
+  "death": "2012-02-07",
+  "tier": "HIGH",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "2017-10-31 Grantor: BROWN, FRANCINE M DOT, MORTGAGE/REFINANCE Book 19631"
+  ]
+ },
+ "0324112005 081|JAMES H NEILL": {
+  "acct": "0324112005 081",
+  "cc": "03",
+  "name": "JAMES H NEILL",
+  "death": "1994-12-10",
+  "tier": "HIGH",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "1996-07-12 Grantor: NEILL, JAMES H MORTGAGE Book 5695"
+  ]
+ },
+ "0328028243 037|PAMELA A DAVIS": {
+  "acct": "0328028243 037",
+  "cc": "03",
+  "name": "PAMELA A DAVIS",
+  "death": "2002-02-14",
+  "tier": "HIGH",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "2005-12-05 Grantor: DAVIS, PAMELA A DEED OF TRUST Book 7065"
+  ]
+ },
+ "0324051934 012|DORIS KOLLER": {
+  "acct": "0324051934 012",
+  "cc": "03",
+  "name": "DORIS KOLLER",
+  "death": "1989-02-12",
+  "tier": "MEDIUM",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "1997-01-15 Grantor: KOLLER, DORIS L MORTGAGE Book 6099"
+  ]
+ },
+ "0327134792 019|ANDREW P COOK": {
+  "acct": "0327134792 019",
+  "cc": "03",
+  "name": "ANDREW P COOK",
+  "death": "1991-08-08",
+  "tier": "MEDIUM",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "2009-01-05 Grantor: COOK, ANDREW P DEED OF TRUST Book 11266"
+  ]
+ },
+ "0327134792 019|DEBORAH L COOK": {
+  "acct": "0327134792 019",
+  "cc": "03",
+  "name": "DEBORAH L COOK",
+  "death": "1998-11-12",
+  "tier": "MEDIUM",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "2009-01-05 Grantor: COOK, DEBORAH L DEED OF TRUST Book 11266"
+  ]
+ },
+ "0327134965C021|CARL ROBBINS": {
+  "acct": "0327134965C021",
+  "cc": "03",
+  "name": "CARL ROBBINS",
+  "death": "2008-02-28",
+  "tier": "MEDIUM",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "2008-11-07 Grantor: ROBBINS, CARL DEED OF TRUST Book 11125"
+  ]
+ },
+ "0301071788 020|ZENONA D PASKA": {
+  "acct": "0301071788 020",
+  "cc": "03",
+  "name": "ZENONA D PASKA",
+  "death": "2013-07-10",
+  "tier": "HIGH",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "2013-10-10 Grantor: PASKA, ZENONA D ASSIGNMENT OF DEED OF TRUST Book 15700"
+  ]
+ },
+ "0306011694 049|JUDITH S HARDY": {
+  "acct": "0306011694 049",
+  "cc": "03",
+  "name": "JUDITH S HARDY",
+  "death": "2009-05-05",
+  "tier": "HIGH",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "2009-05-20 Grantor: HARDY, JUDITH S REFINANCE MORTGAGE OR DEED TR Book 11665"
+  ]
+ },
+ "0313043395 002|PHYLLIS M MISTER": {
+  "acct": "0313043395 002",
+  "cc": "03",
+  "name": "PHYLLIS M MISTER",
+  "death": "2014-06-20",
+  "tier": "HIGH",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "2020-02-28 Grantor: MISTER, PHYLLIS M ASSIGNMENT OF DOT/MTG Book 21897"
+  ]
+ },
+ "0325017654G168L|PURNELL R RICHARDSON": {
+  "acct": "0325017654G168L",
+  "cc": "03",
+  "name": "PURNELL R RICHARDSON",
+  "death": "1998-09-13",
+  "tier": "HIGH",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "2001-02-22 Grantor: RICHARDSON, PURNELL MORTGAGE Book 1106"
+  ]
+ },
+ "0315043033 043|LARRY A HICKS": {
+  "acct": "0315043033 043",
+  "cc": "03",
+  "name": "LARRY A HICKS",
+  "death": "2011-04-09",
+  "tier": "MEDIUM",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "2019-02-25 Grantor: HICKS, LARRY A ASSIGNMENT OF DOT/MTG Book 20902"
+  ]
+ },
+ "0315043033 043|CAROLYN L HICKS": {
+  "acct": "0315043033 043",
+  "cc": "03",
+  "name": "CAROLYN L HICKS",
+  "death": "1996-12-13",
+  "tier": "MEDIUM",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "1997-01-28 Grantor: HICKS, CAROLYN L MORTGAGE Book 6122"
+  ]
+ },
+ "0313113443 059|AARON K STEWART": {
+  "acct": "0313113443 059",
+  "cc": "03",
+  "name": "AARON K STEWART",
+  "death": "1995-11-14",
+  "tier": "MEDIUM",
+  "by": "address",
+  "checked": "2026-12-25",
+  "after_death": [
+   "1999-04-20 Grantor: STEWART, AARON K MORTGAGE Book 8351"
+  ]
+ }
+}

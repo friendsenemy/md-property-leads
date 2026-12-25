@@ -8,7 +8,7 @@ Output: data/overrides/alive_auto.json — parcels whose "dead" owner signed som
         (the lead stays in the tool as an ordinary stale/absentee candidate, just not a dead-owner lead).
 
 Rules (conservative — the goal is to stop lying about living owners, not to invent new dead ones):
-  ALIVE   if, after the death date, there is a DEED, DEED OF TRUST, MORTGAGE, REFINANCE, HELOC/LINE OF CREDIT,
+  ALIVE   if, after the death date, the owner is GRANTOR on a DEED, DEED OF TRUST, MORTGAGE, REFINANCE, HELOC/LINE OF CREDIT,
           POWER OF ATTORNEY or ASSIGNMENT OF RENTS row that does NOT mention an estate / personal representative /
           executor / trustee-in-foreclosure / tax sale. Those are things only a living signer does.
   DEAD    (not written here, just reported) if any later row says ESTATE / PERS REP / PR DEED / EXECUTOR — that is
@@ -37,9 +37,13 @@ def classify(rows):
         if DEATH_WORDS.search(r):
             death_rows.append(r)
             continue
+        if re.search(r"\bASSIGN|\bASGN", r, re.I):
+            continue   # an assignment of the loan is the lender's paper, even though the index lists the borrower as grantor
         if PASSIVE_WORDS.search(r) and not re.search(r"\bDEED OF TRUST\b", r, re.I):
             continue
-        if ALIVE_TYPES.search(r):
+        # only a row where the owner is the GRANTOR counts: they signed it. A grantee row after death can be a
+        # release to a dead borrower's name or a same-named heir taking title.
+        if ALIVE_TYPES.search(r) and re.search(r"\bGrantor:", r):
             alive_rows.append(r)
     if death_rows:
         return "DEAD", death_rows

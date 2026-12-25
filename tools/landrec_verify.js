@@ -28,6 +28,36 @@
   const PACE_MS = 2500;
   let stopFlag = false;
 
+  function splitAddress(addr) {
+    // "1601 BEASON ST" -> {no:"1601", street:"BEASON"} (street name without the suffix; the site matches on it)
+    const m = (addr || "").trim().match(/^(\d+[A-Z]?)\s+(?:[NSEW]\s+)?([A-Z' ]+?)(?:\s+(ST|AVE|RD|DR|LN|CT|TER|PL|WAY|BLVD|PKWY|HWY|CIR|SQ|ALY|PIKE|RUN|HTS))?$/i);
+    return m ? { no: m[1], street: m[2].trim() } : null;
+  }
+
+  // Baltimore City indexes by address, which ties every instrument to THIS parcel (no same-name risk).
+  async function searchAddress(cid, addr) {
+    const a = splitAddress(addr);
+    if (!a) return { error: "unparseable address" };
+    const f = document.createElement("iframe");
+    f.style.display = "none";
+    document.body.appendChild(f);
+    await new Promise((r) => { f.onload = r; f.src = "/Pages/Search.aspx?cid=" + cid; });
+    const g = (k) => f.contentDocument.getElementById("body_" + k);
+    if (!g("btnSubmit")) { f.remove(); return { error: "no search form (logged out or throttled)" }; }
+    const base = { tbRefBook: "", tbRefPage: "", tbjtnvBook: "", tbjtnvPage: "", tbLastName: "", tbFirstName: "",
+                   tbMiddleName: "", tbHouseNo: a.no, tbAddressSearchStreet: a.street };
+    for (const [k, v] of Object.entries(base)) if (g(k)) g(k).value = v;
+    if (g("ddlSortByID")) g("ddlSortByID").value = "2";
+    await new Promise((r) => { f.onload = r; g("btnSubmit").click(); });
+    const body = f.contentDocument.body.innerText;
+    const rows = [...f.contentDocument.querySelectorAll("tr")]
+      .map((t) => t.innerText.replace(/\s+/g, " ").trim())
+      .filter((x) => /^\d{4}-\d{2}-\d{2}/.test(x));
+    const tot = (body.match(/Displaying \d+ records of \d+|No matches/) || [""])[0];
+    f.remove();
+    return { tot, rows, by: "address" };
+  }
+
   async function search(cid, last, first, mi) {
     const f = document.createElement("iframe");
     f.style.display = "none";
@@ -74,11 +104,16 @@
       if (out[key]) continue;
       const cid = SITE[r.cc];
       if (!cid || !r.last) { out[key] = { acct: r.acct, name: r.name, skipped: "no county/last name" }; continue; }
-      const s = await search(cid, r.last, r.first, "");
+      let s = cid === "BC" && r.address ? await searchAddress(cid, r.address) : { error: "n/a" };
+      if (s.error || /No matches/.test(s.tot || "")) s = await search(cid, r.last, r.first, "");   // address not indexed → name search
       if (s.error) { console.warn("STOP:", s.error); out["_error"] = s.error; break; }
-      const after = instrumentsAfter(s.rows, r.death);
+      // name search: keep only rows naming this owner (last + first); address search already ties rows to the parcel
+      // keep only rows naming THIS owner ("LAST, FIRST…"): a spouse's refinance is not this owner's proof of life
+      const nm = (r.last + ", " + (r.first || "").split(" ")[0]).toUpperCase();
+      const mine = s.rows.filter((x) => x.toUpperCase().includes(nm));
+      const after = instrumentsAfter(mine, r.death);
       out[key] = { acct: r.acct, cc: r.cc, name: r.name, death: r.death, tier: r.tier, address: r.address,
-                   searched: s.tot, after_death: after.slice(0, 12), alive: after.length > 0,
+                   searched: s.tot, by: s.by || "name", after_death: after.slice(0, 12), alive: after.length > 0,
                    checked: new Date().toISOString().slice(0, 10) };
       n++;
       console.log(`${n}/${rows.length} ${r.name} (${r.death}) → ${after.length ? "ALIVE? " + after.length + " instruments after death" : "none after death"}  [${s.tot}]`);
