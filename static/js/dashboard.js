@@ -58,7 +58,7 @@ const App = {
             _equity: primary.estimated_equity != null ? parseFloat(primary.estimated_equity) : null,
             _search: [
                 lead.full_name, lead.city, lead.survived_by,
-                ...props.map((p) => `${p.property_address} ${p.city} ${p.county} ${p.owner_name}`),
+                ...props.map((p) => `${p.property_address} ${p.city} ${p.zip_code || ""} ${p.county} ${p.owner_name}`),
             ].join(" ").toLowerCase(),
         });
     },

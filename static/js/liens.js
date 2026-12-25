@@ -36,7 +36,7 @@ const LiensApp = {
         r.tags = r.tags || []; r.cautions = r.cautions || []; r.judgments = r.judgments || [];
         r._high = r.judgments.some((j) => j.confidence === "HIGH");
         r._oldest = Math.max(0, ...r.judgments.map((j) => j.age_years || 0));
-        r._blob = [r.address, r.city, r.county, r.owner, r.owner2, r.account, r.legal,
+        r._blob = [r.address, r.city, r.zip, r.county, r.owner, r.owner2, r.account, r.legal,
             ...r.judgments.map((j) => `${j.case} ${j.creditor} ${j.debtor}`)].filter(Boolean).join(" ").toLowerCase();
         return r;
     },

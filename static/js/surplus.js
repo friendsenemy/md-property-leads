@@ -55,7 +55,7 @@ const SurplusApp = {
         r._bid = Number(r.winning_bid || 0);
         r._consid = Number(r.consideration || 0);
         r._assessed = Number(r.assessed_value || 0);
-        r._blob = [r.address, r.city, r.county, r.owner_of_record, r.owner_at_sale, r.former_owner, r.sold_to, r.account]
+        r._blob = [r.address, r.city, r.zip, r.county, r.owner_of_record, r.owner_at_sale, r.former_owner, r.sold_to, r.account]
             .filter(Boolean).join(" ").toLowerCase();
         return r;
     },
@@ -77,7 +77,7 @@ const SurplusApp = {
         a.days_since_sale = a.sale_date ? Math.round((Date.now() - new Date(a.sale_date)) / 86400000) : 0;
         a.former_owner = a.former_owner || a.owner_of_record;
         a.conveyance_kind = "LENDER";
-        a._blob = [a.address, a.city, a.county, a.owner_of_record, a.owner2, a.mail, a.account, "auction", a.tier]
+        a._blob = [a.address, a.city, a.zip, a.county, a.owner_of_record, a.owner2, a.mail, a.account, "auction", a.tier]
             .filter(Boolean).join(" ").toLowerCase();
         return a;
     },

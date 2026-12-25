@@ -41,7 +41,7 @@ const LandApp = {
         r._seller = r.tags.some((t) => this.SELLER_TAGS.includes(t));
         r.distress = r.distress || []; r.distress_detail = r.distress_detail || [];
         r._lookup = this.lookupId(r);
-        r._blob = [r.address, r.city, r.county, r.owner, r.owner2, r.account, r.zoning, r.gen_zone, r.tier, r._lookup, r.legal]
+        r._blob = [r.address, r.city, r.zip, r.county, r.owner, r.owner2, r.account, r.zoning, r.gen_zone, r.tier, r._lookup, r.legal]
             .filter(Boolean).join(" ").toLowerCase();
         return r;
     },

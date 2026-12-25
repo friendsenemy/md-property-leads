@@ -8,6 +8,11 @@ const TitleApp = {
     rows: [],
     local: {},
     usps: {},
+    // Statewide search index (data/title/all/*.json): every kept candidate, sharded by zip prefix.
+    // The county shards only hold the top-scoring rows, so a zip/owner search reads these instead.
+    slim: { zips: null, shards: {}, loading: 0 },
+    extraRows: [],          // slim rows matching the current search that are not in this.rows
+    searchSeq: 0,
     state: { scope: "top", preset: "", search: "", minPriority: 0, status: "all", vacantOnly: false, sort: "priority", dir: -1, page: 1, perPage: 25 },
 
     async init() {
@@ -57,6 +62,7 @@ const TitleApp = {
         document.getElementById("titleRunInfo").innerHTML =
             `Scan: ${this.fmtDT(s.generated_at)} · ${Number(s.index_rows || 0).toLocaleString()} parcels indexed · ${Number(s.candidates || 0).toLocaleString()} candidates`;
         document.getElementById("tstatCandidates").textContent = Number(s.candidates || 0).toLocaleString();
+        this.loadZips();
         document.getElementById("tstatEstate").textContent = Number((s.classes || {}).E1 || 0 + 0).toLocaleString();
         const est = ["E1", "E2", "E3", "E4", "E5", "D1", "D4", "D5"].reduce((n, k) => n + ((s.classes || {})[k] || 0), 0);
         document.getElementById("tstatEstate").textContent = est.toLocaleString();
@@ -100,10 +106,10 @@ const TitleApp = {
     _sharedHook: document.addEventListener("mdpl:notes-loaded", () => { try { if (TitleApp.rows.length) TitleApp.render(); } catch {} }),
 
     bindEvents() {
-        document.getElementById("titleScope").addEventListener("change", (e) => { this.state.scope = e.target.value; this.loadScope(); });
+        document.getElementById("titleScope").addEventListener("change", (e) => { this.state.scope = e.target.value; this.loadScope().then(() => this.runSearch()); });
         let t;
         document.getElementById("titleSearch").addEventListener("input", (e) => {
-            clearTimeout(t); t = setTimeout(() => { this.state.search = e.target.value.trim().toLowerCase(); this.state.page = 1; this.render(); }, 200);
+            clearTimeout(t); t = setTimeout(() => { this.state.search = e.target.value.trim().toLowerCase(); this.state.page = 1; this.runSearch(); }, 250);
         });
         const slider = document.getElementById("titleMinPriority");
         slider.addEventListener("input", (e) => {
@@ -144,7 +150,8 @@ const TitleApp = {
 
     filtered() {
         const s = this.state;
-        return this.rows.filter((r) =>
+        const pool = s.search ? this.rows.concat(this.extraRows) : this.rows;
+        return pool.filter((r) =>
             r._priority >= s.minPriority &&
             (!s.vacantOnly || r._vac.tier === "high") &&
             this.presetMatch(r, s.preset) &&
@@ -182,7 +189,7 @@ const TitleApp = {
                     <td>${this.vacBadge(r._vac)}</td>
                     <td class="property-cell">
                         <div class="address">${this.esc(p.property_address || "N/A")}${p.city ? `, ${this.esc(p.city)}` : ""}</div>
-                        <div class="meta">${Findings.chip(p.account_number)}${Zoning.chip(p.account_number)}${Zoning.futureChip(p.account_number)} ${this.esc(p.property_type || "")}${r.other_parcels_same_owner && r.other_parcels_same_owner.length ? ` • owner on +${r.other_parcels_same_owner.length} parcels` : ""}</div>
+                        <div class="meta">${Findings.chip(p.account_number)}${Zoning.chip(p.account_number)}${Zoning.futureChip(p.account_number)}${r._slim ? '<span class="chip" title="From the statewide search index — scored below this county\'s top set; open for the summary and SDAT link">Σ</span> ' : ""}${this.esc(p.property_type || "")}${r.other_parcels_same_owner && r.other_parcels_same_owner.length ? ` • owner on +${r.other_parcels_same_owner.length} parcels` : ""}</div>
                     </td>
                     <td class="name-cell" style="font-family:var(--font-mono); font-size:0.8rem">${this.esc(p.owner_name)}${p.owner_name_2 ? `<div style="color:var(--text-secondary); font-size:0.72rem">${this.esc(p.owner_name_2)}</div>` : ""}${this.notesOf(r) ? '<span class="note-badge" title="Has notes">✎</span>' : ""}</td>
                     <td><span class="cls cls-${r.title_class[0]}" title="${this.esc(r.title_class_label)}">${r.title_class}</span> <span class="flags">${this.flagChips(r.flags)}</span></td>
@@ -196,14 +203,15 @@ const TitleApp = {
             tbody.querySelectorAll("tr").forEach((tr) => tr.addEventListener("click", () => this.open(tr.dataset.id)));
         }
         const total = rows.length;
-        document.getElementById("titlePageInfo").textContent = total ? `Showing ${start + 1}–${Math.min(start + this.state.perPage, total)} of ${total} properties` : "No properties";
+        document.getElementById("titlePageInfo").textContent = total ? `Showing ${start + 1}–${Math.min(start + this.state.perPage, total)} of ${total} properties${this.state.search && this.extraRows.length ? ` (${this.extraRows.length.toLocaleString()} from the statewide index)` : ""}` : "No properties";
         document.getElementById("titlePrev").disabled = this.state.page <= 1;
         document.getElementById("titleNext").disabled = this.state.page >= pages;
     },
 
     open(id) {
-        const r = this.rows.find((x) => x.id === id);
+        const r = this.rows.find((x) => x.id === id) || this.extraRows.find((x) => x.id === id);
         if (!r) return;
+        if (r._slim) return this.openSlim(r);
         const p = r.property, sc = r.scores;
         const money = (v) => (v != null && v !== "" && !isNaN(parseFloat(v))) ? "$" + parseFloat(v).toLocaleString() : "N/A";
         const list = (arr) => arr && arr.length ? `<ul class="reasons">${arr.map((x) => `<li>${this.esc(x)}</li>`).join("")}</ul>` : '<span style="color:var(--text-dim)">—</span>';
@@ -298,6 +306,140 @@ const TitleApp = {
             this.local[r.id] = { status: sel.value, notes: notes.value, updated: new Date().toISOString() };
             this.saveLocal();
             SharedNotes.save("title", r.id, sel.value, notes.value, `${r.property.property_address || ""}, ${r.property.city || ""} — ${r.property.owner_name || ""}`);
+            App.closeModal(); this.render();
+        };
+        document.getElementById("modalOverlay").classList.add("active");
+    },
+
+    // ─── Statewide search over every candidate ───
+    async loadZips() {
+        if (this.slim.zips) return this.slim.zips;
+        try {
+            const r = await fetch(`data/title/all/zips.json?t=${Date.now()}`, { cache: "no-store" });
+            this.slim.zips = r.ok ? await r.json() : { zips: {}, total: 0 };
+        } catch { this.slim.zips = { zips: {}, total: 0 }; }
+        const el = document.getElementById("titleRunInfo");
+        if (el && this.slim.zips.total) el.innerHTML += ` · search covers ${Number(this.slim.zips.total).toLocaleString()} (every candidate, all zips)`;
+        return this.slim.zips;
+    },
+    async loadShard(name) {
+        if (this.slim.shards[name]) return this.slim.shards[name];
+        try {
+            const r = await fetch(`data/title/all/${name}.json?t=${Date.now()}`, { cache: "no-store" });
+            if (!r.ok) return (this.slim.shards[name] = []);
+            const j = await r.json();
+            const C = {}; (j.cols || []).forEach((c, i) => C[c] = i);
+            const names = j.flag_names || [];
+            this.slim.shards[name] = (j.rows || []).map((a) => this.decorateSlim(a, C, names));
+        } catch { this.slim.shards[name] = []; }
+        return this.slim.shards[name];
+    },
+    decorateSlim(a, C, names) {
+        const g = (k) => a[C[k]];
+        const flags = (g("flags") || []).map((i) => typeof i === "number" ? names[i] : i).filter(Boolean);
+        const dy = g("death_years") || 0;
+        const p = {
+            account_number: g("account"), zip_code: g("zip") === "00000" ? "" : g("zip"), property_address: g("address"), city: g("city"), county: g("county"),
+            owner_name: g("owner"), owner_name_2: g("owner2") || "", assessed_value: g("assessed"), estimated_equity: g("equity"),
+            years_since_transfer: g("years") || 0, problem_count: g("problems") || 0, property_type: g("type") || "",
+            death_matches: dy ? [{ years_since_death: dy, identity_confidence: "MEDIUM" }] : [], signals: [], owners: [],
+        };
+        const r = { id: g("account"), _slim: true, lead_source: "DECEASED_PROPERTY_OWNER", title_class: g("cls") || "?", title_class_label: "summary row — full record not in the top set",
+            flags, scores: { priority: g("priority") || 0, title_complexity: 0, financial: 0, distress: 0, reasons: { title: [], financial: [], distress: [] } }, property: p, other_parcels_same_owner: [] };
+        return this.decorate(r);
+    },
+    countyShards: {},
+    async fullRecord(r) {
+        const slug = Object.keys((this.summary || {}).counties || {}).find((k) => this.summary.counties[k].county === r.property.county);
+        if (!slug) return null;
+        if (!this.countyShards[slug]) {
+            try {
+                const x = await fetch(`data/title/${slug}.json?t=${Date.now()}`, { cache: "no-store" });
+                const j = x.ok ? await x.json() : { rows: [] };
+                const m = {}; (j.rows || []).forEach((row) => m[row.id] = row);
+                this.countyShards[slug] = m;
+            } catch { this.countyShards[slug] = {}; }
+        }
+        const rec = this.countyShards[slug][r.id];
+        return rec ? this.decorate(JSON.parse(JSON.stringify(rec))) : null;
+    },
+    shardsFor(q) {
+        const Z = (this.slim.zips || {}).zips || {};
+        if (/^\d{5}$/.test(q)) return [Z[q] ? Z[q].shard : `zip${q.slice(0, 3)}`];
+        if (/^\d{3}$/.test(q)) return [`zip${q}`];
+        return [...new Set(Object.values(Z).map((z) => z.shard))];
+    },
+    async runSearch() {
+        const q = this.state.search, seq = ++this.searchSeq;
+        this.extraRows = [];
+        if (!q) { this.render(); return; }
+        await this.loadZips();
+        const shards = this.shardsFor(q);
+        this.render();
+        const info = document.getElementById("titlePageInfo");
+        if (info) info.textContent = `Searching ${/^\d{3,5}$/.test(q) ? "zip " + q : "all " + Number(this.slim.zips.total || 0).toLocaleString() + " candidates"}…`;
+        const have = new Set(this.rows.map((r) => r.id));
+        const county = this.state.scope === "top" ? "" : ((this.summary.counties[this.state.scope] || {}).county || "");
+        const found = [];
+        for (const sh of shards) {
+            const rows = await this.loadShard(sh);
+            if (seq !== this.searchSeq) return;   // a newer search started
+            for (const r of rows) {
+                if (have.has(r.id)) continue;
+                if (county && r.property.county !== county) continue;
+                if (/^\d{5}$/.test(q) ? r.property.zip_code === q : r._search.includes(q)) found.push(r);
+            }
+        }
+        if (seq !== this.searchSeq) return;
+        this.extraRows = found;
+        this.state.page = 1;
+        this.render();
+    },
+    async openSlim(r) {
+        // The full record may still exist in the county shard (just not in the statewide top set): use it if so.
+        const full = await this.fullRecord(r);
+        if (full) { Object.assign(r, full, { _slim: false }); return this.open(r.id); }
+        const p = r.property;
+        const money = (v) => (v != null && v !== "" && !isNaN(parseFloat(v))) ? "$" + parseFloat(v).toLocaleString() : "N/A";
+        const acct = p.account_number || "";
+        document.getElementById("modalBody").innerHTML = `
+            ${Findings.block(acct)}
+            <div class="aerial-note" style="margin-bottom:10px">Summary row from the statewide search index. This parcel scored below the county's top set, so the full record (deed, death match details, equity math, signals) isn't loaded here — the SDAT and Land Records links below have it.</div>
+            <div class="detail-section">
+                <h3>Property</h3>
+                <div class="detail-row"><span class="label">Address</span><span class="value" style="font-weight:600">${this.esc(p.property_address)}, ${this.esc(p.city)} ${this.esc(p.zip_code)}</span></div>
+                <div class="detail-row"><span class="label">County</span><span class="value" style="color:var(--purple)">${this.esc(p.county)}</span></div>
+                ${Zoning.row(acct)}
+                ${Zoning.futureRow(acct)}
+                <div class="detail-row"><span class="label">Account #</span><span class="value" style="font-family:var(--font-mono)">${this.esc(acct)}</span></div>
+                <div class="detail-row"><span class="label">Type</span><span class="value">${this.esc(p.property_type || "—")}</span></div>
+                <div class="detail-row"><span class="label">Assessed</span><span class="value" style="color:var(--green); font-family:var(--font-mono)">${money(p.assessed_value)}</span></div>
+                <div class="detail-row"><span class="label">Est. equity</span><span class="value" style="font-family:var(--font-mono)">${money(p.estimated_equity)}</span></div>
+                <div class="detail-row"><span class="label">Years since transfer</span><span class="value">${this.esc(p.years_since_transfer || "—")}</span></div>
+            </div>
+            <div class="detail-section">
+                <h3>Owner</h3>
+                <div class="detail-row"><span class="label">On Record</span><span class="value" style="font-family:var(--font-mono)">${this.esc(p.owner_name)}${p.owner_name_2 ? `<br>${this.esc(p.owner_name_2)}` : ""}</span></div>
+                ${(p.death_matches || []).length ? `<div class="detail-row"><span class="label">Death index</span><span class="value">owner matched a Maryland death ${p.death_matches[0].years_since_death} yrs ago (verify)</span></div>` : ""}
+            </div>
+            <div class="detail-section">
+                <h3>Title Signals — ${this.esc(r.title_class)}</h3>
+                <div class="score-grid"><div><div class="score-label">Research Priority</div><div class="score-val prio-${this.tier(r._priority)}">${r._priority}</div></div>
+                <div><div class="score-label">Likely Vacant</div><div class="score-val">${this.vacBadge(r._vac)}</div></div></div>
+                <div style="margin-top:8px">${this.flagChips(r.flags)}</div>
+            </div>
+            <div class="detail-section">
+                <h3>Imagery</h3>
+                ${Aerial.panel(p, r.id)}
+            </div>`;
+        Aerial.bind(document.getElementById("modalBody"));
+        const sel = document.getElementById("leadStatusSelect"), notes = document.getElementById("leadNotes");
+        sel.value = this.statusOf(r); notes.value = this.notesOf(r);
+        SharedNotes.footer(r.id);
+        document.getElementById("saveLeadBtn").onclick = () => {
+            this.local[r.id] = { status: sel.value, notes: notes.value, updated: new Date().toISOString() };
+            this.saveLocal();
+            SharedNotes.save("title", r.id, sel.value, notes.value, `${p.property_address || ""}, ${p.city || ""} — ${p.owner_name || ""}`);
             App.closeModal(); this.render();
         };
         document.getElementById("modalOverlay").classList.add("active");

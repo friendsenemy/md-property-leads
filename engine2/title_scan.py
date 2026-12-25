@@ -29,6 +29,7 @@ from engine2.build_index import ALL_ALIASES
 from engine2.death_index import DeathIndex
 from engine2.score import score, title_class
 from engine2.signals import analyze
+from engine2.slim_index import SlimIndex
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s", datefmt="%H:%M:%S")
 log = logging.getLogger("title_scan")
@@ -248,6 +249,7 @@ def scan(index_path=config.INDEX_PATH, limit=None, backfill=True):
     per_county = defaultdict(list)     # county_slug -> heap of (priority, seq, record)
     per_county_verified = defaultdict(list)  # rows with a verified distress record: never capped
     per_county_signal = defaultdict(list)    # signal-only rows (no title/tax-sale/probate record): capped separately
+    slim = SlimIndex()  # every kept candidate, for statewide zip/owner search (data/title/all)
     statewide = []
     people = defaultdict(list)
     flag_counts, class_counts, county_counts = Counter(), Counter(), Counter()
@@ -292,6 +294,7 @@ def scan(index_path=config.INDEX_PATH, limit=None, backfill=True):
             }
             kept += 1
             seq += 1
+            slim.add(rec)
             for f in flags:
                 flag_counts[f] += 1
             class_counts[code] += 1
@@ -341,6 +344,8 @@ def scan(index_path=config.INDEX_PATH, limit=None, backfill=True):
                         "total_candidates": county_counts[rows[0]["property"]["county"]] if rows else 0}
         _dump(f"{config.OUTPUT_DIR}/{cs}.json", {"generated_at": _now(), "county": counties[cs]["county"], "rows": rows})
     _dump(f"{config.OUTPUT_DIR}/top.json", {"generated_at": _now(), "rows": finalize(statewide)})
+    slim_rows = slim.write(_dump, _now())
+    log.info("slim search index: %d rows", slim_rows)
     _dump(f"{config.OUTPUT_DIR}/people.json", {"generated_at": _now(), "multi_parcel_owners": multi})
 
     summary = {
@@ -349,6 +354,7 @@ def scan(index_path=config.INDEX_PATH, limit=None, backfill=True):
         "index_rows": total_rows,
         "scanned": scanned,
         "candidates": kept,
+        "searchable": slim_rows,
         "counties": counties,
         "flags": dict(flag_counts.most_common()),
         "classes": dict(class_counts.most_common()),

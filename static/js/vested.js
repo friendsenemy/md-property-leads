@@ -32,7 +32,7 @@ const VestedApp = {
         r.id = "fv-" + r.account;
         r._year = Number(r.conveyed_year || 0);
         r._assessed = Number(r.assessed_value || 0);
-        r._blob = [r.address, r.city, r.county, r.owner_now, r.grantor, r.account].filter(Boolean).join(" ").toLowerCase();
+        r._blob = [r.address, r.city, r.zip, r.county, r.owner_now, r.grantor, r.account].filter(Boolean).join(" ").toLowerCase();
         return r;
     },
 
