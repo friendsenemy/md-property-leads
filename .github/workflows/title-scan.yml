@@ -81,17 +81,19 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           mkdir -p /tmp/out && cp -r data/title /tmp/out/
           cp -r data/surplus /tmp/out/ 2>/dev/null || true
+          cp -r data/verify /tmp/out/ 2>/dev/null || true
           git fetch origin main
           git checkout -f -B main origin/main
           rm -rf data/title && cp -r /tmp/out/title data/title
           if [ -d /tmp/out/surplus ]; then rm -rf data/surplus && cp -r /tmp/out/surplus data/surplus; fi
+          if [ -f /tmp/out/verify/queue.json ]; then mkdir -p data/verify && cp /tmp/out/verify/queue.json data/verify/queue.json; fi
           # add coordinates to whatever obituary leads exist on latest main
           python -m engine2.title_scan --backfill-only
           # zoning / entitlement upside for every shard (county ArcGIS layers; MDP statewide fallback)
           pip install -q shapely==2.0.6 && python -m engine2.zoning --refresh || true
           # future land use / pending rezoning vs today's zoning (county comprehensive-plan layers)
           python -m engine2.futureuse --refresh || true
-          git add data/title data/leads.json data/zoning data/futureuse
+          git add data/title data/leads.json data/zoning data/futureuse data/verify
           git add data/surplus 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "No changes to commit."

@@ -27,10 +27,12 @@ def title_complexity(flags, facts):
         pts += s
         reasons.append(f"No transfer in {y} yrs (+{int(s)})")
     for f in ("DECEASED_SOLE_OWNER_HIGH", "DECEASED_SOLE_OWNER_MEDIUM", "DECEASED_SOLE_OWNER_LOW",
-              "ALL_OWNERS_DECEASED", "CO_OWNER_DECEASED"):
+              "DECEASED_SOLE_OWNER_UNVERIFIED", "ALL_OWNERS_DECEASED", "CO_OWNER_DECEASED"):
         if f in flags:
             pts += P[f]
             reasons.append(f"{f.replace('_', ' ').title()} (+{P[f]})")
+    if "DEATH_MATCH_DISPROVEN" in flags:
+        reasons.append("Death-index match DISPROVEN: the record shows the owner acting after the death date (+0)")
     for f in ("PROBATE_CLOSED_STILL_TITLED", "PROBATE_OPEN_STALE", "PROBATE_OPEN", "PROBATE_NONE_FOUND",
               "MULTI_GENERATION_ESTATES", "FOREIGN_PROBATE"):
         if f in flags:
@@ -134,6 +136,8 @@ def title_class(flags, facts):
         return "E5", "Conservator / guardian / POA on title — owner likely incapacitated"
     if "CO_OWNER_DECEASED" in flags:
         return "D4", "One co-owner deceased (death index) — survivor may hold title"
+    if "DECEASED_SOLE_OWNER_UNVERIFIED" in flags:
+        return "D1?", "Unverified death-index match — name match only, nothing in the record corroborates it (on the proof-of-life queue)"
     if "DECEASED_SOLE_OWNER_LOW" in flags:
         return "D1?", "Possible deceased owner (common name — low identity confidence)"
     y = facts.get("years_since_transfer") or 0

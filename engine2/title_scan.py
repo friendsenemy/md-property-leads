@@ -105,12 +105,83 @@ def load_taxsale():
     return merged, suffix16
 
 
+def tier_death_match(prop, flags):
+    """Evidence tiers for the 1973-2014 death-index match.
+
+    CONFIRMED    : a Register of Wills estate for this owner, a HIGH identity match, or all owners matched.
+    CORROBORATED : MEDIUM identity match plus a hard signal (tax sale, vacant/code/water case, estate record)
+                   or the softer trio: death recorded in the property's county + no homestead + absentee.
+    UNVERIFIED   : a bare MEDIUM name match. Stays visible and searchable, but no longer scores like a dead
+                   owner, is out of the deceased presets, and goes on the Land Records proof-of-life queue.
+    DISPROVEN    : the SDAT record shows the "decedent" acting after the death date (ALIVE_EVIDENCE).
+    """
+    dm = prop.get("death_matches") or []
+    if "ALIVE_EVIDENCE" in flags:
+        for f in ("DECEASED_SOLE_OWNER_HIGH", "DECEASED_SOLE_OWNER_MEDIUM", "DECEASED_SOLE_OWNER_LOW", "ALL_OWNERS_DECEASED"):
+            flags.discard(f)
+        flags.add("DEATH_MATCH_DISPROVEN")
+        prop["death_tier"] = "DISPROVEN"
+        return
+    if "DECEASED_SOLE_OWNER_MEDIUM" in flags:
+        hard = bool(flags & {"TAX_SALE_SOLD", "TAX_SALE_STRUCK", "TAX_SALE_LISTED", "TAX_SALE_REPEAT", "VACANT_NOTICE", "CODE_VIOLATIONS",
+                             "NUISANCE_CASE", "REPEAT_CODE_CASES", "ZERO_WATER_USAGE", "WATER_SHUTOFF", "FIRE", "RECEIVERSHIP",
+                             "FORECLOSURE_REGISTRY", "DEMO_PERMIT", "PROBATE_NONE_FOUND", "PROBATE_CLOSED_STILL_TITLED",
+                             "PROBATE_OPEN", "PROBATE_OPEN_STALE"})
+        m = dm[0] if dm else {}
+        same_county = bool(m) and (m.get("death_county_code") or "") == (prop.get("county_code") or "").zfill(2)
+        soft = same_county and "NO_HOMESTEAD" in flags and "ABSENTEE" in flags
+        if not (hard or soft):
+            flags.discard("DECEASED_SOLE_OWNER_MEDIUM")
+            flags.add("DECEASED_SOLE_OWNER_UNVERIFIED")
+            prop["death_tier"] = "UNVERIFIED"
+            return
+        prop["death_tier"] = "CORROBORATED"
+        return
+    if prop.get("probate") or "DECEASED_SOLE_OWNER_HIGH" in flags or "ALL_OWNERS_DECEASED" in flags:
+        prop["death_tier"] = "CONFIRMED"
+    elif "DECEASED_SOLE_OWNER_LOW" in flags or "CO_OWNER_DECEASED" in flags:
+        prop["death_tier"] = "WEAK"
+
+
+class ProofOfLifeQueue:
+    """Every death-matched owner the scan still believes, for the Land Records proof-of-life pass
+    (tools/landrec_verify.js runs it in Ray's logged-in browser; results land in data/overrides/alive_auto.json)."""
+    def __init__(self):
+        self.rows = []
+
+    def add(self, rec):
+        p = rec["property"]
+        if p.get("death_tier") not in ("CONFIRMED", "CORROBORATED", "UNVERIFIED"):
+            return
+        for m in p.get("death_matches") or []:
+            if m.get("identity_confidence") == "LOW":
+                continue
+            o = next((o for o in p.get("owners") or [] if isinstance(o, dict) and o.get("normalized_name") == m.get("owner")), {})
+            self.rows.append({"acct": p["account_number"], "cc": (p.get("county_code") or "").zfill(2), "county": p.get("county"),
+                              "last": o.get("last_name") or "", "first": o.get("first_name") or "", "mi": o.get("middle_initial") or "",
+                              "name": m.get("owner"), "death": m.get("death_date"), "tier": p.get("death_tier"),
+                              "priority": rec["scores"]["priority"], "address": p.get("property_address")})
+
+    def write(self, dump, now):
+        self.rows.sort(key=lambda r: (-(r["priority"] or 0), r["acct"]))
+        dump("data/verify/queue.json", {"generated_at": now, "count": len(self.rows), "rows": self.rows})
+        return len(self.rows)
+
+
 def load_alive():
     try:
         raw = json.load(open(config.ALIVE_OVERRIDES_PATH, encoding="utf-8"))
     except (OSError, ValueError):
         return {}
     out = {k: set(v.get("names") or ["*"]) for k, v in raw.items() if not k.startswith("_")}
+    try:   # results of the Land Records proof-of-life pass (tools/landrec_verify.js)
+        auto = json.load(open("data/overrides/alive_auto.json", encoding="utf-8"))
+        for k, v in auto.items():
+            if k.startswith("_") or not v.get("alive"):
+                continue
+            out.setdefault(k, set()).update(v.get("names") or ["*"])
+    except (OSError, ValueError):
+        pass
     log.info("alive overrides: %d parcels", len(out))
     return out
 
@@ -249,14 +320,20 @@ def scan(index_path=config.INDEX_PATH, limit=None, backfill=True):
     per_county = defaultdict(list)     # county_slug -> heap of (priority, seq, record)
     per_county_verified = defaultdict(list)  # rows with a verified distress record: never capped
     per_county_signal = defaultdict(list)    # signal-only rows (no title/tax-sale/probate record): capped separately
-    slim = SlimIndex()  # every kept candidate, for statewide zip/owner search (data/title/all)
+    slim = SlimIndex()
+    pol = ProofOfLifeQueue()  # every kept candidate, for statewide zip/owner search (data/title/all)
     statewide = []
     people = defaultdict(list)
     flag_counts, class_counts, county_counts = Counter(), Counter(), Counter()
     scanned = kept = 0
     seq = 0
 
-    sql = f"SELECT {', '.join(ALL_ALIASES)} FROM parcels"
+    have = {r[1] for r in db.execute("PRAGMA table_info(parcels)").fetchall()}
+    cols = [a for a in ALL_ALIASES if a in have]
+    missing_cols = [a for a in ALL_ALIASES if a not in have]
+    if missing_cols:
+        log.info("index lacks columns %s (added at the next index rebuild)", missing_cols)
+    sql = f"SELECT {', '.join(cols)} FROM parcels"
     if limit:
         sql += f" LIMIT {int(limit)}"
     cur = db.execute(sql)
@@ -275,6 +352,7 @@ def scan(index_path=config.INDEX_PATH, limit=None, backfill=True):
             apply_taxsale(prop, flags, taxsale, suffix16)
             apply_probate(prop, flags, probate)
             apply_distress(prop, flags, distress)
+            tier_death_match(prop, flags)
             prop["problem_stack"] = config.problem_stack(flags)
             prop["problem_count"] = len(prop["problem_stack"])
             s = score(prop, flags, facts)
@@ -295,6 +373,7 @@ def scan(index_path=config.INDEX_PATH, limit=None, backfill=True):
             kept += 1
             seq += 1
             slim.add(rec)
+            pol.add(rec)
             for f in flags:
                 flag_counts[f] += 1
             class_counts[code] += 1
@@ -345,6 +424,7 @@ def scan(index_path=config.INDEX_PATH, limit=None, backfill=True):
         _dump(f"{config.OUTPUT_DIR}/{cs}.json", {"generated_at": _now(), "county": counties[cs]["county"], "rows": rows})
     _dump(f"{config.OUTPUT_DIR}/top.json", {"generated_at": _now(), "rows": finalize(statewide)})
     slim_rows = slim.write(_dump, _now())
+    log.info("proof-of-life queue: %d owners", pol.write(_dump, _now()))
     log.info("slim search index: %d rows", slim_rows)
     _dump(f"{config.OUTPUT_DIR}/people.json", {"generated_at": _now(), "multi_parcel_owners": multi})
 

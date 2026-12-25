@@ -75,6 +75,7 @@ DYNAMIC_PATTERNS = {
     "mail_addr": re.compile(r"(owner|mailing).*(address|addr).*(line_?1|_1)|mail.*addr.*1"),
     "mail_city": re.compile(r"(owner|mailing).*city|mail.*city"),
     "mail_zip":  re.compile(r"(owner|mailing).*zip|mail.*zip"),
+    "homestead_date": re.compile(r"homqldat|homestead.*qual.*date"),   # proof of life: a homestead qualified after a death date
 }
 
 ALL_ALIASES = list(STATIC_COLUMNS) + list(DYNAMIC_PATTERNS)

@@ -134,10 +134,39 @@ def analyze(row, today=None, force=False, deaths=None, alive=None):
             m = deaths.match(o, cc, transfer_year=ty, no_recorded_transfer=no_recorded_transfer)
             if m:
                 death_matches.append(m)
+        # ── Proof of life from the record itself ─────────────────────────────
+        # Three Baltimore City "dead owners" in a row (Beason, S Charles, S Hanover St) were alive
+        # and refinancing for 10-20 years after the index date. Anything the SDAT record says that a
+        # dead person could not have done demotes the match to UNVERIFIED before it can score.
+        occ0 = (row.get("occupancy") or "").strip().upper()
+        hs0 = (row.get("homestead") or "").strip()
+        hs_year = _year(row.get("homestead_date"))
+        mail_st0 = mailing_state(row.get("mail_city"), row.get("mail_zip"))
+        cc0 = (row.get("county_code") or "").zfill(2)
+        for m in death_matches:
+            why = []
+            dy = m.get("death_year") or 0
+            if hs_year and dy and hs_year > dy:
+                why.append(f"homestead credit qualified {hs_year}, after the {dy} death")
+            elif hs0 and occ0 in config.OWNER_OCCUPIED_CODES and len(owners) == 1:
+                why.append("owner-occupied with a homestead credit on file (a decedent cannot claim one)")
+            age, birth = m.get("age_at_death"), None
+            if age is not None and dy:
+                birth = dy - age
+            if birth and ty and (ty - birth) >= 75 and _num(row.get("mortgage1")) > 0 and _num(row.get("sale_price")) > 0:
+                why.append(f"bought it with a mortgage at age {ty - birth}")
+            if mail_st0 and mail_st0 != "MD" and m.get("death_county_code") and m["death_county_code"] != cc0:
+                why.append(f"tax bills go out of state ({mail_st0}) and the death was recorded in another county")
+            if why:
+                m["identity_confidence"] = "LOW"
+                m["identity_points"] = min(m.get("identity_points", 0), 30)
+                m["alive_evidence"] = why
         strong = [m for m in death_matches if m["identity_confidence"] in ("HIGH", "MEDIUM")]
         if death_matches:
             if len(owners) == 1:
                 flags.add("DECEASED_SOLE_OWNER_" + death_matches[0]["identity_confidence"])
+                if death_matches[0].get("alive_evidence"):
+                    flags.add("ALIVE_EVIDENCE")
             elif strong and len(strong) == len(owners):
                 flags.add("ALL_OWNERS_DECEASED")
             elif strong:

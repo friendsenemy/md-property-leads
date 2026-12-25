@@ -54,6 +54,7 @@ TITLE_POINTS = {
     "DECEASED_SOLE_OWNER_HIGH": 55,
     "DECEASED_SOLE_OWNER_MEDIUM": 35,
     "DECEASED_SOLE_OWNER_LOW": 12,
+    "DECEASED_SOLE_OWNER_UNVERIFIED": 10,  # bare MEDIUM name match, nothing corroborates it: visible, not a dead-owner lead until verified
     "ALL_OWNERS_DECEASED": 60,       # every titled individual matched (any confidence ≥ MEDIUM)
     "CO_OWNER_DECEASED": 15,         # one of several owners; survivor may hold by entireties
     "DECADES_SINCE_DEATH_PER_YEAR": 1.0,  # extra per year since the (high/medium) death, capped below
@@ -225,6 +226,8 @@ PRESETS = [
     {"id": "multi_gen",      "label": "Multi-Generation (owner + heir died)", "any_flags": ["MULTI_GENERATION_ESTATES"]},
     {"id": "probate_known",  "label": "Probate Record Attached",         "any_flags": ["PROBATE_CLOSED_STILL_TITLED", "PROBATE_OPEN_STALE", "PROBATE_OPEN", "PROBATE_NONE_FOUND"]},
     {"id": "deceased_owner", "label": "Deceased Owner (death index)", "any_flags": ["DECEASED_SOLE_OWNER_HIGH", "DECEASED_SOLE_OWNER_MEDIUM", "ALL_OWNERS_DECEASED"]},
+    {"id": "deceased_unverified", "label": "⚠️ Unverified Death Match (name only — on the proof-of-life queue)", "any_flags": ["DECEASED_SOLE_OWNER_UNVERIFIED"]},
+    {"id": "deceased_disproven",  "label": "✅ Owner Alive (death match disproven by the record)", "any_flags": ["DEATH_MATCH_DISPROVEN"]},
     {"id": "deceased_10y",   "label": "Owner Dead 10+ yrs, Still on Title", "any_flags": ["DECEASED_SOLE_OWNER_HIGH", "DECEASED_SOLE_OWNER_MEDIUM", "ALL_OWNERS_DECEASED"], "min_years_since_death": 10},
     {"id": "deceased_taxsale","label": "Deceased Owner + Tax Sale",   "any_flags": ["DECEASED_SOLE_OWNER_HIGH", "DECEASED_SOLE_OWNER_MEDIUM", "ALL_OWNERS_DECEASED", "CO_OWNER_DECEASED"], "any_flags2": ["TAX_SALE_SOLD", "TAX_SALE_STRUCK", "TAX_SALE_LISTED"]},
     {"id": "tax_sale",       "label": "Tax Sale + Title Signal",      "any_flags": ["TAX_SALE_SOLD", "TAX_SALE_STRUCK", "TAX_SALE_LISTED"]},
