@@ -4,7 +4,7 @@
   "WORK": 161,
   "PARK": 39,
   "GO": 14,
-  "KILL": 15
+  "KILL": 16
  },
  "by_account": {
   "04082000009657": {
@@ -2760,6 +2760,19 @@
    ],
    "numbers": "n/a \u2014 living investor-owner, no distress. If Ray wants rentals: a plain buyer letter; expect retail.",
    "next": "None as a title lead. Filter note: five instruments signed after the death date \u2014 the proof-of-life check will drop this automatically."
+  },
+  "0323091029030": {
+   "verdict": "KILL",
+   "confidence": "HIGH",
+   "checked": "2026-12-25",
+   "play": "Owner is ALIVE \u2014 wrong death match (index hit is Patricia ANN Webster, d. 2009 age 47, Wicomico). Out-of-state landlord's Federal Hill rental.",
+   "reason": "1821 S Hanover St, Baltimore 21230 (12x71 rowhouse, 1900, assessed $224,700). Patricia A. Webster bought it 1/13/2003 for $85,500 from Robert & Doris Mohlburg (BC 3277/1) with a purchase DOT (3277/5); refinanced 5/10/2004 (5409/19) and 6/12/2008 (10767/257 + second DOT 10767/277); then signed another REFINANCE deed of trust on 2/12/2014 (BC 16013/380) \u2014 five years after the index death date of 5/29/2009. JPMorgan Chase released a loan 6/20/2018 (20269/357). Tax bills go to Andover, New Hampshire \u2014 an out-of-state owner holding a rental, not a dead owner. No homestead because it's not her home.",
+   "title": "Patricia A. Webster, sole owner, BC 3277/1 (2003). Possibly OPEN: 2014 refinance DOT 16013/380 (check whether the 2018 Chase release 20269/357 cites it; otherwise treat as open). Not a title defect either way.",
+   "contacts": [
+    "Patricia A. Webster \u2014 living owner, Andover NH (tax-bill address in the tool)"
+   ],
+   "numbers": "n/a \u2014 living out-of-state landlord; retail expectations.",
+   "next": "None as a title lead. A plain out-of-state-landlord letter is the only play. Filter note: instrument signed 5 yrs after the death date \u2192 proof-of-life check drops it."
   }
  }
 }
