@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-26",
  "counties": {
   "wicomico": {
    "zoned": 1227,
@@ -9,7 +9,8 @@
    "field": "COUNTY_ZON",
    "src": "county",
    "layer": "https://gisapps.wicomicocounty.org/server/rest/services/WicomicoZoningMar12026/MapServer/1",
-   "fetched": "2026-12-15"
+   "fetched": "2026-12-15",
+   "error": "wicomico: {'code': 503, 'message': 'Error handling service request :Wait timeout for the request exceeded.', 'details': []}"
   },
   "frederick": {
    "zoned": 1458,
@@ -19,37 +20,38 @@
    "field": "TYPE",
    "src": "county",
    "layer": "https://fcgis.frederickcountymd.gov/server_pub/rest/services/PlanningAndPermitting/Zoning/MapServer/1",
-   "fetched": "2026-12-15"
+   "fetched": "2026-12-15",
+   "error": "<urlopen error timed out>"
   },
   "calvert": {
-   "zoned": 1470,
-   "upside": 489,
-   "county_layer": 1356,
-   "in_town": 88,
+   "zoned": 1563,
+   "upside": 506,
+   "county_layer": 1438,
+   "in_town": 95,
    "field": "ZONING",
    "src": "county",
    "layer": "https://gis.calvertcountymd.gov/server/rest/services/Planning/Zoning/MapServer/0",
-   "fetched": "2026-12-15"
+   "fetched": "2026-12-26"
   },
   "talbot": {
-   "zoned": 892,
-   "upside": 250,
-   "county_layer": 628,
-   "in_town": 264,
+   "zoned": 891,
+   "upside": 248,
+   "county_layer": 637,
+   "in_town": 253,
    "field": "Zoning2018",
    "src": "county",
    "layer": "https://services6.arcgis.com/ScyqVZ3lUUihZ0ky/arcgis/rest/services/Zoning_Effective_With_Annexations/FeatureServer/8",
-   "fetched": "2026-12-15"
+   "fetched": "2026-12-26"
   },
   "washington": {
-   "zoned": 1179,
-   "upside": 320,
-   "county_layer": 768,
-   "in_town": 411,
+   "zoned": 1181,
+   "upside": 318,
+   "county_layer": 812,
+   "in_town": 369,
    "field": "Zone",
    "src": "county",
    "layer": "https://services2.arcgis.com/uxxyl33jRTSmjre5/arcgis/rest/services/Washington_County_Zoning/FeatureServer/21",
-   "fetched": "2026-12-15"
+   "fetched": "2026-12-26"
   },
   "worcester": {
    "zoned": 4371,
@@ -59,47 +61,48 @@
    "field": "Designation_1",
    "src": "county",
    "layer": "https://wcg-gisweb.co.worcester.md.us/arcgis/rest/services/Zoning/MapServer/1",
-   "fetched": "2026-12-15"
+   "fetched": "2026-12-15",
+   "error": "worcester: {'code': 404, 'message': 'Layer not found', 'details': []}"
   },
   "charles": {
-   "zoned": 3607,
-   "upside": 1451,
-   "county_layer": 3475,
+   "zoned": 3609,
+   "upside": 1446,
+   "county_layer": 3477,
    "in_town": 132,
    "field": "ZONING",
    "src": "county",
    "layer": "https://services7.arcgis.com/3BMWkdyrt45RNCrq/arcgis/rest/services/Zoning/FeatureServer/0",
-   "fetched": "2026-12-15"
+   "fetched": "2026-12-26"
   },
   "st-mary-s": {
-   "zoned": 2058,
-   "upside": 285,
-   "county_layer": 2029,
+   "zoned": 2302,
+   "upside": 317,
+   "county_layer": 2267,
    "in_town": 0,
    "field": "CATEGORY",
    "src": "county",
    "layer": "https://gis.stmaryscountymd.gov/server/rest/services/Public/General4/MapServer/4",
-   "fetched": "2026-12-15"
+   "fetched": "2026-12-26"
   },
   "caroline": {
    "zoned": 710,
-   "upside": 66,
-   "county_layer": 568,
-   "in_town": 142,
+   "upside": 67,
+   "county_layer": 575,
+   "in_town": 135,
    "field": "ZONING",
    "src": "county",
    "layer": "https://services6.arcgis.com/M2dyOQipFC1IggF3/arcgis/rest/services/ZONING/FeatureServer/0",
-   "fetched": "2026-12-15"
+   "fetched": "2026-12-26"
   },
   "garrett": {
-   "zoned": 1705,
-   "upside": 263,
-   "county_layer": 1173,
+   "zoned": 1706,
+   "upside": 258,
+   "county_layer": 1179,
    "in_town": 0,
    "field": "flu",
    "src": "county",
    "layer": "https://gis.garrettcounty.org/server/rest/services/Zoning/FeatureServer/8",
-   "fetched": "2026-12-15"
+   "fetched": "2026-12-26"
   },
   "prince-george-s": {
    "zoned": 8674,
@@ -109,137 +112,138 @@
    "field": "CLASS",
    "src": "county",
    "layer": "https://gisdata.pgplanning.org/arcgis/rest/services/Applications/ZoningCertificationLetter/MapServer/59",
-   "fetched": "2026-12-15"
+   "fetched": "2026-12-15",
+   "error": "prince-george-s: {'code': 404, 'details': [], 'message': 'Service not found'}"
   },
   "allegany": {
-   "zoned": 928,
-   "upside": 478,
-   "county_layer": 590,
-   "in_town": 338,
+   "zoned": 927,
+   "upside": 462,
+   "county_layer": 595,
+   "in_town": 332,
    "field": "zone",
    "src": "county",
    "layer": "https://services6.arcgis.com/dQQCC5HsocVNGmxM/arcgis/rest/services/Zoning_Districts_V260817CC/FeatureServer/1",
-   "fetched": "2026-12-15"
+   "fetched": "2026-12-26"
   },
   "baltimore-city": {
-   "zoned": 2173,
-   "upside": 1244,
-   "county_layer": 2173,
+   "zoned": 2171,
+   "upside": 1255,
+   "county_layer": 2171,
    "in_town": 0,
    "field": "Zoning",
    "src": "county",
    "layer": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/ArcGIS/rest/services/Zoning_/FeatureServer/0",
-   "fetched": "2026-12-15"
+   "fetched": "2026-12-26"
   },
   "cecil": {
    "zoned": 1749,
-   "upside": 400,
-   "county_layer": 1398,
-   "in_town": 339,
+   "upside": 385,
+   "county_layer": 1408,
+   "in_town": 329,
    "field": "ZONING",
    "src": "county",
    "layer": "https://cecilmaps.org/arcgis/rest/services/ConsolidatedWebService/MapServer/33",
-   "fetched": "2026-12-15"
+   "fetched": "2026-12-26"
   },
   "queen-anne-s": {
    "zoned": 859,
-   "upside": 169,
-   "county_layer": 783,
-   "in_town": 70,
+   "upside": 179,
+   "county_layer": 771,
+   "in_town": 82,
    "field": "Zone",
    "src": "county",
    "layer": "https://gis.qac.org/arcgis/rest/services/QAC_PUBLIC/QAC_Planning/MapServer/0",
-   "fetched": "2026-12-15"
+   "fetched": "2026-12-26"
   },
   "carroll": {
    "zoned": 741,
-   "upside": 237,
-   "county_layer": 554,
+   "upside": 196,
+   "county_layer": 573,
    "in_town": 0,
    "field": "Zoning",
    "src": "county",
    "layer": "https://services.arcgis.com/Uf0DiYpD9NOFO5YH/arcgis/rest/services/Zoning/FeatureServer/0",
-   "fetched": "2026-12-15"
+   "fetched": "2026-12-26"
   },
   "harford": {
-   "zoned": 1237,
-   "upside": 567,
+   "zoned": 1238,
+   "upside": 541,
    "county_layer": 988,
-   "in_town": 244,
+   "in_town": 245,
    "field": "CLASSIFICATION",
    "src": "county",
    "layer": "https://services.arcgis.com/q8r0H9SbF6PzNpYE/arcgis/rest/services/2017Zoning/FeatureServer/0",
-   "fetched": "2026-12-15"
+   "fetched": "2026-12-26"
   },
   "kent": {
    "zoned": 1021,
-   "upside": 302,
-   "county_layer": 735,
+   "upside": 304,
+   "county_layer": 745,
    "in_town": 0,
    "field": "zoning",
    "src": "county",
    "layer": "https://services6.arcgis.com/RWHujKM5TItecIqp/arcgis/rest/services/Parcel_Viewer_experience_builder/FeatureServer/17",
-   "fetched": "2026-12-15"
+   "fetched": "2026-12-26"
   },
   "howard": {
    "zoned": 1414,
-   "upside": 539,
+   "upside": 522,
    "county_layer": 1414,
    "in_town": 0,
    "field": "ZONE",
    "src": "county",
    "layer": "https://services1.arcgis.com/67LSIn5CxTeTDnwV/arcgis/rest/services/Zoning_Oct2025/FeatureServer/0",
-   "fetched": "2026-12-15"
+   "fetched": "2026-12-26"
   },
   "dorchester": {
-   "zoned": 866,
-   "upside": 220,
-   "county_layer": 638,
-   "in_town": 228,
+   "zoned": 868,
+   "upside": 221,
+   "county_layer": 660,
+   "in_town": 208,
    "field": "CLASS_1",
    "src": "county",
    "layer": "https://services7.arcgis.com/yqhlYKSnzjiOzQig/arcgis/rest/services/Zoning_Layer2021/FeatureServer/0",
-   "fetched": "2026-12-15"
+   "fetched": "2026-12-26"
   },
   "montgomery": {
-   "zoned": 4539,
-   "upside": 3155,
-   "county_layer": 3926,
+   "zoned": 4545,
+   "upside": 3174,
+   "county_layer": 3936,
    "in_town": 0,
    "field": "ZONE_",
    "src": "county",
    "layer": "https://mcmaps.org/server11/rest/services/Overlays/MCAtlas_Zoning/MapServer/4",
-   "fetched": "2026-12-15"
+   "fetched": "2026-12-26"
   },
   "baltimore-county": {
-   "zoned": 5722,
-   "upside": 3947,
-   "county_layer": 5719,
+   "zoned": 5714,
+   "upside": 3996,
+   "county_layer": 5711,
    "in_town": 0,
    "field": "ZONE_CLASS",
    "src": "county",
    "layer": "https://bcgis.baltimorecountymd.gov/arcgis/rest/services/DevelopmentManagement/Zoning/MapServer/1",
-   "fetched": "2026-12-15"
+   "fetched": "2026-12-26"
   },
   "anne-arundel": {
-   "zoned": 4590,
-   "upside": 2751,
-   "county_layer": 4216,
+   "zoned": 4598,
+   "upside": 2777,
+   "county_layer": 4223,
    "in_town": 365,
    "field": "ZONED",
    "src": "county",
    "layer": "https://gis.aacounty.org/arcgis/rest/services/OpenData/Planning_OpenData/MapServer/29",
-   "fetched": "2026-12-15"
+   "fetched": "2026-12-26"
   },
   "somerset": {
    "zoned": 726,
-   "upside": 264,
-   "county_layer": 625,
+   "upside": 259,
+   "county_layer": 628,
    "in_town": 0,
    "field": "ELEM_TEXT",
    "src": "county",
    "layer": "https://services1.arcgis.com/X3lKekbdaBmNjCHu/arcgis/rest/services/Somerset_County_GIS/FeatureServer/3",
-   "fetched": "2026-12-15"
+   "fetched": "2026-12-26"
   }
  }
 }
