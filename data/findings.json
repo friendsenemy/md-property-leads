@@ -2778,18 +2778,20 @@
    "verdict": "GO",
    "confidence": "HIGH",
    "checked": "2026-12-26",
-   "play": "Probate gap: unprobated 2002 will on file, two heirs, free & clear waterfront",
+   "play": "Stalled estate: probate the 2002 will, buy from the PR/trustees (spendthrift clause - no heir assignments)",
    "reason": "Owner Pamela D Szaleski died 2/18/2006 (Register of Wills AA estate 61044: will dated 12/3/2002 deposited 4/4/2006, 'WILL - NO ESTATE', never probated, no PR). Husband William P Szaleski died 1/4/1997 (estate 29973 closed; Find a Grave, MD Veterans Cemetery Crownsville). Title has sat in her name 20 years. 2.66 ac waterfront (shoreline within 150 m, FEMA zone AE), R1, 1945 1.5-story 1,382 sf. Likely vacant: OOI N, no homestead now (one was qualified 1/24/2014 then dropped), USPS no-stat, son has his own address. No tax sale or code case on record, so the family is paying the taxes - the pain point is the stuck title, not distress.",
    "title": "Vesting: 1969 deed Book 2322/539 to William P & Pamela D Szaleski, husband and wife (survivorship to Pamela in 1997; SDAT's '1997 transfer' is only the survivorship update). FREE & CLEAR: 1969 Arundel Federal mortgage 2322/541 released 1988 (4526/775); 1987 DOT 4343/468 released 1/30/2012 by Wells Fargo (24266/82). Other instruments: 1987 right-of-way agreement 4485/168; 1992 deed of easement 5788/427 (read both before an offer). No deed out, no liens, no lis pendens through 12/2026 (AA name search, 16 rows).",
    "death": "CONFIRMED - Register of Wills AA 61044 (d. 2/18/2006, age 63); William d. 1/4/1997 (RoW 29973, Find a Grave 43278807).",
    "contacts": [
-    "James P Szaleski - son, ALIVE (court activity through 2020; lives in Pasadena). Presumed 50% heir. Old closed judgments on record - run PACER before paying him.",
-    "Patricia Ann Lewis (nee Szaleski) - daughter, ALIVE, Baltimore City. Presumed 50% heir.",
-    "Kaitlin Szaleski - likely granddaughter; not an heir while James lives.",
-    "Phones for the living heirs were sent to Ray directly (not kept in the repo)."
+    "James Szaleski - son, named co-PR and co-trustee, 40% beneficiary; ALIVE, Pasadena. THE decision-maker: he petitions to probate the will (RW1112) and can then sign a PR deed without court order.",
+    "Michael J. Theriault, Esq. - named co-PR / co-trustee (Lutherville per the will); confirm still practicing; may renounce so James serves alone.",
+    "Patricia Ann Lewis - daughter, 40% beneficiary; her share is held in trust, so she does not sign.",
+    "Two grandchildren - 10% each; do not sign (spendthrift clause).",
+    "Phones for James and Patricia were sent to Ray directly (not kept in the repo)."
    ],
    "numbers": "Assessed $585,100 (land $466,500). 25% offer $146,275. Back taxes: $0 of record (no tax sale; confirm the current bill with AA). Acquisition $147,275. As-is ~$585K (assessed; waterfront 2.66 ac, land-driven - treat the house as tear-down/renovation; pull comps). Selling 10% $58,510. Projected profit ~$379K. Added costs ~$30K (probate the 2002 will / modified administration, attorney, holding + insurance, trash-out, recordation). Adjusted ~$349K est. ROI ~237%. MAX offer that still clears $100K: ~$395K. INCOMPLETE: current-year taxes, 1992 easement terms, as-is comps.",
-   "next": "1) Order the 8-page unprobated will from RoW AA (estate 61044, $0.50/page) to see who it leaves the house to. 2) Call James (local, 50%): the will is on file but was never probated, so the house is still in his mother's name; Ray buys properties like this and can pay the probate costs. 3) Patricia second. Buy both shares or JV: heir assignment + deed + nomination of PR, then probate the will. Price by share; confirm vacancy with a drive-by."
+   "next": "1) Call James as the named PR: his mother's will names him Personal Representative and co-trustee, it was filed in 2006 but never probated, so the house is still in her name; Ray buys as-is for cash, 45-60 day close, and will fund the probate/attorney so the estate can sell. 2) If James is cold, the attorney Theriault (co-PR) is the alternate signer. 3) Probate the will (regular estate, RW1112) -> PR deed to Ray; sale proceeds go to the trust. 4) Price as a PR sale (one motivated signer, ~$349K spread est.), not a fractional buy - the spendthrift clause blocks buying shares. 5) Drive-by for vacancy; confirm AA taxes current.",
+   "will": "Will dated 12/3/2002 (read 12/26/2026, RoW estate 61044, 8 pp). Residue including the house goes to a TRUST. Co-PRs and co-trustees: James Szaleski (son) and Michael J. Theriault, Esq. (Lutherville); the survivor may serve alone. Trust split: 10% each to two grandchildren (both adults now), remainder equally between the two children - James's share outright, Patricia's share held in trust for her life. Art. 8 spendthrift / non-alienation clause: no beneficiary may assign or encumber an interest - so NO heir-assignment or fractional play; the only signer is the PR (after probate) or the trustees. PR powers 4.01(4): sell/convey without court order. The co-PRs filed only a 'Will of No Estate' (RW1135) on 4/4/2006 and never opened the estate. Check for any MDH estate-recovery claim (likely time-barred after 20 yrs; confirm)."
   }
  }
 }
