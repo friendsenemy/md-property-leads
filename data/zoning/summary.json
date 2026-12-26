@@ -24,9 +24,9 @@
    "error": "<urlopen error timed out>"
   },
   "calvert": {
-   "zoned": 1563,
-   "upside": 506,
-   "county_layer": 1438,
+   "zoned": 1579,
+   "upside": 509,
+   "county_layer": 1454,
    "in_town": 95,
    "field": "ZONING",
    "src": "county",
@@ -44,9 +44,9 @@
    "fetched": "2026-12-26"
   },
   "washington": {
-   "zoned": 1181,
-   "upside": 318,
-   "county_layer": 812,
+   "zoned": 1183,
+   "upside": 319,
+   "county_layer": 814,
    "in_town": 369,
    "field": "Zone",
    "src": "county",
@@ -65,9 +65,9 @@
    "error": "worcester: {'code': 404, 'message': 'Layer not found', 'details': []}"
   },
   "charles": {
-   "zoned": 3609,
+   "zoned": 3611,
    "upside": 1446,
-   "county_layer": 3477,
+   "county_layer": 3479,
    "in_town": 132,
    "field": "ZONING",
    "src": "county",
@@ -75,9 +75,9 @@
    "fetched": "2026-12-26"
   },
   "st-mary-s": {
-   "zoned": 2302,
-   "upside": 317,
-   "county_layer": 2267,
+   "zoned": 2320,
+   "upside": 319,
+   "county_layer": 2285,
    "in_town": 0,
    "field": "CATEGORY",
    "src": "county",
@@ -127,7 +127,7 @@
   },
   "baltimore-city": {
    "zoned": 2171,
-   "upside": 1255,
+   "upside": 1260,
    "county_layer": 2171,
    "in_town": 0,
    "field": "Zoning",
@@ -166,9 +166,9 @@
    "fetched": "2026-12-26"
   },
   "harford": {
-   "zoned": 1238,
+   "zoned": 1239,
    "upside": 541,
-   "county_layer": 988,
+   "county_layer": 989,
    "in_town": 245,
    "field": "CLASSIFICATION",
    "src": "county",
@@ -196,9 +196,9 @@
    "fetched": "2026-12-26"
   },
   "dorchester": {
-   "zoned": 868,
+   "zoned": 869,
    "upside": 221,
-   "county_layer": 660,
+   "county_layer": 661,
    "in_town": 208,
    "field": "CLASS_1",
    "src": "county",
@@ -223,12 +223,13 @@
    "field": "ZONE_CLASS",
    "src": "county",
    "layer": "https://bcgis.baltimorecountymd.gov/arcgis/rest/services/DevelopmentManagement/Zoning/MapServer/1",
-   "fetched": "2026-12-26"
+   "fetched": "2026-12-26",
+   "error": "<urlopen error timed out>"
   },
   "anne-arundel": {
-   "zoned": 4598,
-   "upside": 2777,
-   "county_layer": 4223,
+   "zoned": 4626,
+   "upside": 2794,
+   "county_layer": 4251,
    "in_town": 365,
    "field": "ZONED",
    "src": "county",

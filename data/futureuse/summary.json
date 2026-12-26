@@ -9,10 +9,10 @@
  ],
  "counties": {
   "calvert": {
-   "planned": 1563,
-   "upzone": 38,
+   "planned": 1579,
+   "upzone": 40,
    "pending": 0,
-   "rows": 1563,
+   "rows": 1579,
    "src": "Calvert 2019 Comprehensive Plan Future Land Use (Jul 2022)",
    "model_only": false,
    "layers": [
@@ -37,10 +37,10 @@
    "point_failed": false
   },
   "dorchester": {
-   "planned": 866,
+   "planned": 867,
    "upzone": 6,
    "pending": 0,
-   "rows": 866,
+   "rows": 867,
    "src": "Dorchester 2019 Comprehensive Plan Future Land Use",
    "model_only": false,
    "layers": [
@@ -65,10 +65,10 @@
    "point_failed": false
   },
   "charles": {
-   "planned": 3254,
+   "planned": 3256,
    "upzone": 117,
    "pending": 0,
-   "rows": 3254,
+   "rows": 3256,
    "src": "2016 Comprehensive Plan Land Use",
    "model_only": false,
    "layers": [
@@ -79,10 +79,10 @@
    "point_failed": false
   },
   "harford": {
-   "planned": 1238,
+   "planned": 1239,
    "upzone": 47,
    "pending": 0,
-   "rows": 1238,
+   "rows": 1239,
    "src": "HarfordNEXT (2016) Land Use Plan",
    "model_only": false,
    "layers": [
@@ -93,10 +93,10 @@
    "point_failed": false
   },
   "washington": {
-   "planned": 1181,
+   "planned": 1183,
    "upzone": 105,
    "pending": 0,
-   "rows": 1181,
+   "rows": 1183,
    "src": "Comprehensive Plan 2040 (adopted Sep 2025) Land Use Policy",
    "model_only": false,
    "layers": [
@@ -163,10 +163,10 @@
    "point_failed": false
   },
   "anne-arundel": {
-   "planned": 4588,
+   "planned": 4616,
    "upzone": 64,
    "pending": 0,
-   "rows": 4588,
+   "rows": 4616,
    "src": "Plan2040 GDP Planned Land Use (amended Jul 2026)",
    "model_only": false,
    "layers": [
@@ -178,11 +178,11 @@
    "point_failed": false
   },
   "baltimore-county": {
-   "planned": 5710,
-   "upzone": 275,
+   "planned": 0,
+   "upzone": 0,
    "pending": 0,
-   "rows": 5710,
-   "src": "Master Plan 2030 Place Types",
+   "rows": 0,
+   "src": "",
    "model_only": false,
    "layers": [
     "https://bcgisapps.baltimorecountymd.gov/arcgis/rest/services/MasterPlans2030Retrofit/MapServer/7",
@@ -228,10 +228,10 @@
    "point_failed": false
   },
   "st-mary-s": {
-   "planned": 2290,
-   "upzone": 227,
+   "planned": 2308,
+   "upzone": 228,
    "pending": 0,
-   "rows": 2291,
+   "rows": 2309,
    "src": "St. Mary's Comprehensive Plan Land Use (2010 as amended; 2050 plan approved Oct 2026 not yet published)",
    "model_only": false,
    "layers": [
@@ -286,7 +286,7 @@
     "https://services1.arcgis.com/43Lm3JYE3nM91DAF/arcgis/rest/services/ProposedLandUse_final/FeatureServer/1"
    ],
    "fetched": "2026-12-26",
-   "point_queries": 174,
+   "point_queries": 16,
    "point_failed": false
   },
   "caroline": {
@@ -342,7 +342,7 @@
     "https://services1.arcgis.com/67LSIn5CxTeTDnwV/arcgis/rest/services/FLUM_ExportFeatures/FeatureServer/0"
    ],
    "fetched": "2026-12-26",
-   "point_queries": 326,
+   "point_queries": 0,
    "point_failed": false
   },
   "somerset": {
