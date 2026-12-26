@@ -101,4 +101,10 @@ jobs:
           fi
           N=$(python -c "import json;print(json.load(open('data/title/summary.json'))['candidates'])")
           git commit -m "Title scan: ${N} statewide candidates"
-          git push origin main
+          # someone may have pushed while the zoning/future-use steps ran: rebase our one commit on top and retry
+          for i in 1 2 3 4 5; do
+            git push origin main && break
+            echo "push rejected (attempt $i) - rebasing on origin/main"
+            git fetch origin main && git rebase -X theirs origin/main || { git rebase --abort; git reset --hard origin/main; exit 1; }
+            sleep 20
+          done
