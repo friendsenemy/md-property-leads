@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:04:14+00:00",
+ "generated_at": "2026-12-26T16:07:09+00:00",
  "note": "Fire / vacancy / code-enforcement / foreclosure-registry signals matched to SDAT parcels. A block-level fire lists every candidate parcel and is never a confirmed match.",
  "sources": {
   "osfm": {
@@ -23,8 +23,8 @@
    "matched": 2371
   },
   "accela_code": {
-   "fetched": 11204,
-   "matched": 9577
+   "fetched": 11209,
+   "matched": 9581
   },
   "water_usage": {
    "fetched": 2045,
@@ -32,14 +32,14 @@
    "bare_lot": 78
   }
  },
- "accounts": 15551,
+ "accounts": 15555,
  "kinds": {
-  "CODE_VIOLATIONS": 3210,
+  "CODE_VIOLATIONS": 3212,
   "DEMO_PERMIT": 250,
   "FIRE": 6,
   "FIRE_REPAIR_PERMIT": 1,
   "FORECLOSURE_REGISTRY": 5815,
-  "NUISANCE_CASE": 3650,
+  "NUISANCE_CASE": 3652,
   "REPEAT_CODE_CASES": 3949,
   "VACANT_NOTICE": 378,
   "WATER_SHUTOFF": 74,
@@ -67,7 +67,7 @@
     "cause": null,
     "matched_address": "1151 MIDDLENECK RD",
     "candidates": 1,
-    "days_since": 259,
+    "days_since": 260,
     "cooling": false
    }
   ],
@@ -89,7 +89,7 @@
     "cause": null,
     "matched_address": "510 ACADEMY ST",
     "candidates": 1,
-    "days_since": 281,
+    "days_since": 282,
     "cooling": false
    }
   ],
@@ -111,7 +111,7 @@
     "cause": null,
     "matched_address": "145 S PROSPECT ST",
     "candidates": 1,
-    "days_since": 283,
+    "days_since": 284,
     "cooling": false
    }
   ],
@@ -133,7 +133,7 @@
     "cause": null,
     "matched_address": "860 ERIE ST",
     "candidates": 1,
-    "days_since": 289,
+    "days_since": 290,
     "cooling": false
    }
   ],
@@ -155,7 +155,7 @@
     "cause": null,
     "matched_address": "39580 WALNUT CIR",
     "candidates": 1,
-    "days_since": 308,
+    "days_since": 309,
     "cooling": false
    }
   ],
@@ -177,7 +177,7 @@
     "cause": null,
     "matched_address": "6904 PENTRIDGE LN",
     "candidates": 1,
-    "days_since": 314,
+    "days_since": 315,
     "cooling": false
    }
   ],
@@ -244072,7 +244072,7 @@
     "county": "Baltimore County",
     "address": "7705 OLD BATTLE GROVE RD",
     "precision": "exact",
-    "detail": "25 code cases at this address: CC2618157 (Constituent Complaint, Duplicate), CC2618155 (Constituent Complaint, Duplicate), CC2618154 (Constituent Complaint, Pending), CG2600181 (Grading Complaint, No Violation), CC2617893 (Constituent Complaint, Duplicate Reviewed), CC2617704 (Constituent Complaint, Duplicate Reviewed)",
+    "detail": "27 code cases at this address: CC2618157 (Constituent Complaint, Duplicate), CC2618162 (Constituent Complaint, Duplicate), CC2618161 (Constituent Complaint, Duplicate), CC2618155 (Constituent Complaint, Duplicate), CC2618154 (Constituent Complaint, Pending), CG2600181 (Grading Complaint, No Violation)",
     "residential": true,
     "matched_address": "7705 OLD BATTLE GROVE RD",
     "candidates": 1
@@ -244085,7 +244085,7 @@
     "county": "Baltimore County",
     "address": "7705 OLD BATTLE GROVE RD",
     "precision": "exact",
-    "detail": "CC2618154 \u00b7 Constituent Complaint \u00b7 Pending \u00b7 complaint, not yet inspected \u00b7 Description: my entire drive way and my entire front yard is being flooded by the underground rain gutters my neighbor refuses to do anything about! the front of his yard by his mailbox is also being flooded by non profe \u00b7 25 cases at this address",
+    "detail": "CC2618154 \u00b7 Constituent Complaint \u00b7 Pending \u00b7 complaint, not yet inspected \u00b7 Description: my entire drive way and my entire front yard is being flooded by the underground rain gutters my neighbor refuses to do anything about! the front of his yard by his mailbox is also being flooded by non profe \u00b7 27 cases at this address",
     "residential": true,
     "escalated": false,
     "matched_address": "7705 OLD BATTLE GROVE RD",
@@ -244099,7 +244099,7 @@
     "county": "Baltimore County",
     "address": "7705 OLD BATTLE GROVE RD",
     "precision": "exact",
-    "detail": "CC2617487 \u00b7 Constituent Complaint \u00b7 Inspection Scheduled \u00b7 complaint, not yet inspected \u00b7 PERMIT # R26-06606 - NOT FULLY ISSUED; APP STARTED \"Construct a new open roof covering over an existing rear deck. Existing deck and railing to remain. Install wood posts, beams, rafters, roof framing, and roofing materi \u00b7 25 cases at this address",
+    "detail": "CC2617487 \u00b7 Constituent Complaint \u00b7 Inspection Scheduled \u00b7 complaint, not yet inspected \u00b7 PERMIT # R26-06606 - NOT FULLY ISSUED; APP STARTED \"Construct a new open roof covering over an existing rear deck. Existing deck and railing to remain. Install wood posts, beams, rafters, roof framing, and roofing materi \u00b7 27 cases at this address",
     "residential": true,
     "escalated": false,
     "matched_address": "7705 OLD BATTLE GROVE RD",
@@ -252527,6 +252527,70 @@
     "residential": true,
     "escalated": false,
     "matched_address": "7136 GOUGH ST",
+    "candidates": 1
+   }
+  ],
+  "04151513200932": [
+   {
+    "kind": "NUISANCE_CASE",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=021F7&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-12-26",
+    "county": "Baltimore County",
+    "address": "223 CARROLL ISLAND RD",
+    "precision": "exact",
+    "detail": "CC2618163 \u00b7 Constituent Complaint \u00b7 Pending \u00b7 complaint, not yet inspected \u00b7 Description: There are wild branches growing to my property. In my backyard OneView Id: 321157 Device Type: HTML5 Device Model: BaltimoreCountyMd Approximate Address: 223 CARROLL ISLAND RD, MIDDLE RIVER, MD, 21220 Lat/Ln",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "223 CARROLL ISLAND RD",
+    "candidates": 1
+   }
+  ],
+  "04151502201320": [
+   {
+    "kind": "CODE_VIOLATIONS",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=021F4&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-12-26",
+    "county": "Baltimore County",
+    "address": "7606 GOUGH ST",
+    "precision": "exact",
+    "detail": "CRH2601889 \u00b7 Rental Registration Compliance \u00b7 Pending \u00b7 Description: Un-registered Rental OneView Id: 321156 Device Type: HTML5 Device Model: BaltimoreCountyMd Approximate Address: 7606 GOUGH ST, HIGHLANDTOWN, MD, 21224 Lat/Lng Coordinates: 39.2949, -76.52032",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "7606 GOUGH ST",
+    "candidates": 1
+   }
+  ],
+  "04122500006443": [
+   {
+    "kind": "CODE_VIOLATIONS",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=021EY&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-12-26",
+    "county": "Baltimore County",
+    "address": "2541 YORKWAY",
+    "precision": "exact",
+    "detail": "CB2600862 \u00b7 Building Complaint \u00b7 Pending \u00b7 complaint, not yet inspected \u00b7 Description: Neighbor build a driveway on the side of his house . He already has a driveway in front of his house . Other vehicles park on the road where he put his driveway then complains about people blocking his drive",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "2541 YORKWAY",
+    "candidates": 1
+   }
+  ],
+  "04022200021650": [
+   {
+    "kind": "NUISANCE_CASE",
+    "source": "Baltimore County \u2014 Code Enforcement (CitizenAccess)",
+    "url": "https://citizenaccess.baltimorecountymd.gov/CitizenAccess/Cap/CapDetail.aspx?Module=Enforcement&TabName=Enforcement&capID1=26CAP&capID2=00000&capID3=021EF&agencyCode=BALTCO&IsToShowInspection=",
+    "date": "2026-12-25",
+    "county": "Baltimore County",
+    "address": "4503 INGHAM RD",
+    "precision": "exact",
+    "detail": "CC2618160 \u00b7 Constituent Complaint \u00b7 Pending \u00b7 complaint, not yet inspected \u00b7 Description: Refer to report #262658507. Vehicle still sitting unoccupied. Notice to tow was removed, please remove vehicle. Expired tags. OneView Id: 321142 Device Type: HTML5 Device Model: BaltimoreCountyMd Approximate",
+    "residential": true,
+    "escalated": false,
+    "matched_address": "4503 INGHAM RD",
     "candidates": 1
    }
   ],
