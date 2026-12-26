@@ -1,0 +1,56 @@
+{
+ "account": "0909009183",
+ "estates": [
+  {
+   "estate_number": "W52723",
+   "status": "CLOSED",
+   "type": "UN",
+   "date_opened": "10/10/2006",
+   "date_closed": "10/10/2006",
+   "decedent": "WILLIAM HARRISON DOVE",
+   "date_of_death": "9/10/2006",
+   "date_of_filing": "10/10/2006",
+   "will": "UNPROBATED",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [],
+   "docket": [
+    {
+     "filed": "10/10/2006",
+     "n": 1,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED AUGUST 28,",
+     "pages": 2006
+    },
+    {
+     "filed": "10/10/2006",
+     "n": 2,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "10/25/2006",
+     "n": 3,
+     "code": "1356",
+     "desc": "NON-PROBATE INHERITANCE TAX ADVICE: NO INHERITANCE TAX DUE",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2006-10-25",
+   "interested_persons": [],
+   "death_to_probate_days": 30,
+   "probate_age_days": 0,
+   "days_since_last_docket": 7367,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-26",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1946659860",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1946659860",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "WILLIAM H DOVE"
+  }
+ ]
+}
