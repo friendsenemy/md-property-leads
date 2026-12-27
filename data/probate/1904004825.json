@@ -1,0 +1,508 @@
+{
+ "account": "1904004825",
+ "estates": [
+  {
+   "estate_number": "13854",
+   "status": "CLOSED",
+   "type": "RE",
+   "date_opened": "08/18/2008",
+   "date_closed": "04/12/2011",
+   "decedent": "JEROME SYLVESTER FENWICK",
+   "date_of_death": "4/7/2008",
+   "date_of_filing": "08/18/2008",
+   "will": "NO WILL",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "BEVERLY ANN HERRON",
+     "address": "24554 HORSE SHOE ROAD, CLEMENTS, MD 20624"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "09/29/2008",
+     "n": 1,
+     "code": "1128",
+     "desc": "CLAIM AGAINST DECEDENT'S ESTATE FILED BY SPRINT",
+     "pages": 4
+    },
+    {
+     "filed": "11/14/2008",
+     "n": 2,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE",
+     "pages": 3
+    },
+    {
+     "filed": "11/14/2008",
+     "n": 3,
+     "code": "1117",
+     "desc": "WAIVER OF BOND SIGNED BY ALL INTERESTED PERSONS",
+     "pages": 3
+    },
+    {
+     "filed": "11/14/2008",
+     "n": 4,
+     "code": "1116",
+     "desc": "NOMINAL BOND OF PERSONAL REPRESENTATIVE FILED @ $18,000.00",
+     "pages": 2
+    },
+    {
+     "filed": "11/14/2008",
+     "n": 5,
+     "code": "1106",
+     "desc": "APPOINTMENT OF RESIDENT AGENT(S)",
+     "pages": 1
+    },
+    {
+     "filed": "11/14/2008",
+     "n": 6,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "11/14/2008",
+     "n": 7,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER",
+     "pages": 1
+    },
+    {
+     "filed": "11/14/2008",
+     "n": 8,
+     "code": "1278",
+     "desc": "ACKNOWLEDGEMENT OF RECEIPT OR DELIVERY OF SCHEDULE OF MANDATORY FILING DEADLINES, FORMS AND INSTRUCTIONS",
+     "pages": 1
+    },
+    {
+     "filed": "11/14/2008",
+     "n": 9,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "11/14/2008",
+     "n": 10,
+     "code": "1114",
+     "desc": "NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS SENT TO THE ENTERPRISE",
+     "pages": 3
+    },
+    {
+     "filed": "11/14/2008",
+     "n": 11,
+     "code": "1101",
+     "desc": "WAIVER OF NOTICE SIGNED BY JAMES E. FENWICK",
+     "pages": 1
+    },
+    {
+     "filed": "11/14/2008",
+     "n": 12,
+     "code": "1101",
+     "desc": "WAIVER OF NOTICE SIGNED BY JERMAINE S. FENWICK",
+     "pages": 1
+    },
+    {
+     "filed": "11/19/2008",
+     "n": 13,
+     "code": "1380",
+     "desc": "REGISTER OF WILLS CERTIFICATE OF SERVICE OF NOTICE OF APPOINTMENT (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "12/08/2008",
+     "n": 14,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "01/15/2009",
+     "n": 15,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INVENTORY",
+     "pages": 1
+    },
+    {
+     "filed": "02/25/2009",
+     "n": 16,
+     "code": "1277",
+     "desc": "NOTICE OF DELINQUENT ESTATE FOR INVENTORY",
+     "pages": 1
+    },
+    {
+     "filed": "02/26/2009",
+     "n": 17,
+     "code": "1122",
+     "desc": "INVENTORY",
+     "pages": 1
+    },
+    {
+     "filed": "02/26/2009",
+     "n": 18,
+     "code": "1123",
+     "desc": "INVENTORY SUPPORTING SCHEDULE (A)",
+     "pages": 1
+    },
+    {
+     "filed": "02/26/2009",
+     "n": 19,
+     "code": "1123",
+     "desc": "INVENTORY SUPPORTING SCHEDULE (C)",
+     "pages": 1
+    },
+    {
+     "filed": "03/10/2009",
+     "n": 20,
+     "code": "1122",
+     "desc": "AMENDED INVENTORY",
+     "pages": 1
+    },
+    {
+     "filed": "03/10/2009",
+     "n": 21,
+     "code": "1123",
+     "desc": "AMENDED INVENTORY SUPPORTING SCHEDULE A",
+     "pages": 6
+    },
+    {
+     "filed": "03/10/2009",
+     "n": 22,
+     "code": "1123",
+     "desc": "AMENDED INVENTORY SUPPORTING SCHEDULE C",
+     "pages": 6
+    },
+    {
+     "filed": "07/15/2009",
+     "n": 23,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "08/25/2009",
+     "n": 24,
+     "code": "1277",
+     "desc": "NOTICE OF DELINQUENT ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "09/03/2009",
+     "n": 25,
+     "code": "1312",
+     "desc": "CHANGE OF ADDRESS FOR ERIC O. FENWICK",
+     "pages": 1
+    },
+    {
+     "filed": "10/13/2009",
+     "n": 26,
+     "code": "1297",
+     "desc": "ORDER TO SHOW CAUSE WHY ADMINISTRATION ACCOUNT HAS NOT BEEN FILED",
+     "pages": 1
+    },
+    {
+     "filed": "10/13/2009",
+     "n": 27,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR SHOW CAUSE ORDER ISSUED 10/13/2009",
+     "pages": 2
+    },
+    {
+     "filed": "10/15/2009",
+     "n": 28,
+     "code": "1312",
+     "desc": "CHANGE OF ADDRESS FILED FOR JAMES E. FENWICK",
+     "pages": 2
+    },
+    {
+     "filed": "11/10/2009",
+     "n": 29,
+     "code": "1383",
+     "desc": "FIRST ADMINISTRATION ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "11/10/2009",
+     "n": 30,
+     "code": "1257",
+     "desc": "HEARING SCHEDULED DID NOT TAKE PLACE FOR THE FOLLOWING REASON: A FIRST ADMINISTRATION ACCOUNT WAS FILED ON NOVEMBER 10,",
+     "pages": 2009
+    },
+    {
+     "filed": "02/09/2010",
+     "n": 31,
+     "code": "1297",
+     "desc": "ORDER TO SHOW CAUSE  AND ORDER TO SET HEARING ON REMOVAL OF PERSONAL REPRESENTATIVE SCHEDULED FOR 3/9/2010 AT 10:15 AM",
+     "pages": 1
+    },
+    {
+     "filed": "02/09/2010",
+     "n": 32,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR SHOW CAUSE ORDER ISSUED TO SET HEARING FOR REMOVAL OF PR",
+     "pages": 1
+    },
+    {
+     "filed": "02/09/2010",
+     "n": 33,
+     "code": "1284",
+     "desc": "ORDER TO ANSWER SHOW CAUSE ORDER FOR REMOVAL OF PR",
+     "pages": 1
+    },
+    {
+     "filed": "02/09/2010",
+     "n": 34,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER TO ANSWER SHOW CAUSE",
+     "pages": 1
+    },
+    {
+     "filed": "02/09/2010",
+     "n": 35,
+     "code": "1260",
+     "desc": "NOTICE OF HEARING DATE SCHEDULED FOR 3/9/2009 AT 10:15 RE: REMOVAL OF PR",
+     "pages": 1
+    },
+    {
+     "filed": "02/09/2010",
+     "n": 36,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR NOTICE OF HEARING SCHEDULED FOR 3/9/2010",
+     "pages": 2
+    },
+    {
+     "filed": "03/09/2010",
+     "n": 37,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE- PETITION FOR SUCCESSOR PERSONAL REPRESENTATIVE",
+     "pages": 3
+    },
+    {
+     "filed": "03/09/2010",
+     "n": 38,
+     "code": "1118",
+     "desc": "CONSENT TO APPOINTMENT OF PERSONAL REPRESENTATIVE",
+     "pages": 1
+    },
+    {
+     "filed": "03/09/2010",
+     "n": 39,
+     "code": "1117",
+     "desc": "WAIVER OF BOND",
+     "pages": 1
+    },
+    {
+     "filed": "03/09/2010",
+     "n": 40,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "03/09/2010",
+     "n": 41,
+     "code": "1244",
+     "desc": "SURETY RIDER FOR NOMINAL BOND CHANGING PERSONAL REPRESENTATIVE TO BEVERLY ANN HERRON",
+     "pages": 2
+    },
+    {
+     "filed": "03/09/2010",
+     "n": 42,
+     "code": "1374",
+     "desc": "ORDER OF COURT REMOVING ERIC O. FENWICK AS PERSONAL REPRESENTATIVE AND APPOINTING BEVERLY ANN HERRON AS (SUCCESSOR) PERSONAL REPRESENTATIVE UPON POSTING BOND IN THE AMOUNT OF  AND THAT THE FORMER PERSONAL REPRESENTATIVE FILE A FINAL ACCOUNTING",
+     "pages": 2
+    },
+    {
+     "filed": "03/10/2010",
+     "n": 43,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS ORDER REMOVING ERIC O. FENWICK AS PERSONAL REPRESENTATIVE AND APPOINTING BEVERLY ANN HERRON AS SUCCESSOR PERSONAL REPRESENTATIVE",
+     "pages": 1
+    },
+    {
+     "filed": "03/12/2010",
+     "n": 44,
+     "code": "1287",
+     "desc": "MINUTES OF HEARING OF HEARING HELD MARCH 9, 2010 - TAPE NOS. #86B",
+     "pages": 2
+    },
+    {
+     "filed": "03/15/2010",
+     "n": 45,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR FINAL ADMINISTRATION ACCOUNT OF FORMER P.R.",
+     "pages": 1
+    },
+    {
+     "filed": "03/18/2010",
+     "n": 46,
+     "code": "1244",
+     "desc": "RETURNED MAIL SENT TO JERMAINE S. FENWICK",
+     "pages": 1
+    },
+    {
+     "filed": "04/13/2010",
+     "n": 47,
+     "code": "1266",
+     "desc": "CORRESPONDENCE OF THE COURT TO ERIC O. FENWICK",
+     "pages": 1
+    },
+    {
+     "filed": "04/14/2010",
+     "n": 48,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR CORRESPONDENCE OF COURT TO ERIC O. FENWICK",
+     "pages": 1
+    },
+    {
+     "filed": "05/24/2010",
+     "n": 49,
+     "code": "1328",
+     "desc": "DOCUMENTATION FOR ACCOUNT",
+     "pages": 5
+    },
+    {
+     "filed": "05/24/2010",
+     "n": 50,
+     "code": "1385",
+     "desc": "SECOND AND FINAL ADMINISTRATION ACCOUNT OF ERIC O. FENWICK, FORMER P.R.",
+     "pages": 3
+    },
+    {
+     "filed": "05/25/2010",
+     "n": 51,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING THE FIRST ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "05/25/2010",
+     "n": 52,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING THE FIRST ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "05/25/2010",
+     "n": 53,
+     "code": "1284",
+     "desc": "ORDER OF COURT TO ACCEPT PROPOSED SECOND AND FINAL ADMINISTRATION ACCOUNT OF FORMER PERSONAL REPRESENTATIVE",
+     "pages": 1
+    },
+    {
+     "filed": "05/25/2010",
+     "n": 54,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING THE SECOND AND FINAL ACCOUNT OF FORMER PERSONAL REPRESENTATIVE",
+     "pages": 1
+    },
+    {
+     "filed": "10/26/2010",
+     "n": 55,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR THE FIRST ADMINISTRATION ACCOUNT OF SUCCESSOR P.R.",
+     "pages": 1
+    },
+    {
+     "filed": "01/18/2011",
+     "n": 56,
+     "code": "1277",
+     "desc": "NOTICE OF DELINQUENT ESTATE FOR ACCOUNT OF SUCCESSOR P.R.",
+     "pages": 1
+    },
+    {
+     "filed": "02/08/2011",
+     "n": 57,
+     "code": "1261",
+     "desc": "ORDER TO SHOW CAUSE WHY PERSONAL REPRESENTATIVE SHOULD NOT BE REMOVED FOR FAILURE TO FILE AN ADMINISTRATION ACCOUNT HEARING SCHEDULED FORMARCH 8, 2011 @10:30 A.M.",
+     "pages": 1
+    },
+    {
+     "filed": "02/08/2011",
+     "n": 58,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR SHOW CAUSE ORDER ISSUED FOR 3/8/2011 TO SHOW CAUSE WHY PR SHOULD NOT BE REMOVED FOR FAILURE TO FILE ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "03/08/2011",
+     "n": 59,
+     "code": "1287",
+     "desc": "MINUTES OF HEARING - TAPE NOS.",
+     "pages": 98
+    },
+    {
+     "filed": "03/10/2011",
+     "n": 60,
+     "code": "1277",
+     "desc": "NOTICE OF DELINQUENT ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "03/17/2011",
+     "n": 61,
+     "code": "1223",
+     "desc": "SATISFACTION OF CLAIM FILED BY SPRINT",
+     "pages": 2
+    },
+    {
+     "filed": "03/23/2011",
+     "n": 62,
+     "code": "1385",
+     "desc": "FIRST AND FINAL ACCOUNT OF SUCCESSOR P.R.",
+     "pages": 2
+    },
+    {
+     "filed": "03/23/2011",
+     "n": 63,
+     "code": "1328",
+     "desc": "DOCUMENTATION FOR ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "03/24/2011",
+     "n": 64,
+     "code": "1312",
+     "desc": "CHANGE OF ADDRESS FOR JERMAINE FENWICK",
+     "pages": 1
+    },
+    {
+     "filed": "04/12/2011",
+     "n": 65,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING THE FIRST AND  FINAL ACCOUNT OF SUCCESSOR P.R. (DATED MARCH 23, 2011)",
+     "pages": 1
+    },
+    {
+     "filed": "04/12/2011",
+     "n": 66,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING THE FIRST AND FINAL ACCOUNT OF SUCCESSOR P.R.",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2011-04-12",
+   "interested_persons": [
+    {
+     "name": "BEVERLY ANN HERRON",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 133,
+   "probate_age_days": 967,
+   "days_since_last_docket": 5738,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-27",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1946951635",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1946951635",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "JEROME S FENWICK"
+  }
+ ]
+}

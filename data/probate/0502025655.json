@@ -1,0 +1,102 @@
+{
+ "account": "0502025655",
+ "estates": [
+  {
+   "estate_number": "57105",
+   "status": "CLOSED",
+   "type": "SE",
+   "date_opened": "04/04/2000",
+   "date_closed": "04/13/2000",
+   "decedent": "WILLIAM P SHOEMAKER",
+   "date_of_death": "1/12/2000",
+   "date_of_filing": "04/04/2000",
+   "will": "UNPROBATED",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "MARSHA D SHOEMAKER",
+     "address": "7808 WESTOVER LANE, CLINTON, MD 20735"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "04/04/2000",
+     "n": 1,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED _082087_____ REGISTER OF WILLS PROOF OF CUSTODY",
+     "pages": 6
+    },
+    {
+     "filed": "04/04/2000",
+     "n": 2,
+     "code": "1274",
+     "desc": "REGISTER OF WILLS' MEMORANDUM - INCOMPLETE FILING - NO PERSONAL REPRESENTATIVE APPOINTED",
+     "pages": 1
+    },
+    {
+     "filed": "04/13/2000",
+     "n": 3,
+     "code": "1103",
+     "desc": "SMALL ESTATE PETITION FOR ADMINISTRATION",
+     "pages": 6
+    },
+    {
+     "filed": "04/13/2000",
+     "n": 4,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "04/13/2000",
+     "n": 5,
+     "code": "1303",
+     "desc": "QUESTIONNAIRE",
+     "pages": 1
+    },
+    {
+     "filed": "04/13/2000",
+     "n": 6,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "04/13/2000",
+     "n": 7,
+     "code": "1108",
+     "desc": "ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "04/13/2000",
+     "n": 8,
+     "code": "1107",
+     "desc": "LETTER OF ADMINISTRATION OF SMALL ESTATE - NO. OF LETTERS ISSUED _2/2____",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2000-04-13",
+   "interested_persons": [
+    {
+     "name": "MARSHA D SHOEMAKER",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 83,
+   "probate_age_days": 9,
+   "days_since_last_docket": 9754,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-27",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1946805101",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1946805101",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "WILLIAM P SHOEMAKER"
+  }
+ ]
+}

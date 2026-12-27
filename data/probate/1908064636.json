@@ -1,0 +1,1297 @@
+{
+ "account": "1908064636",
+ "estates": [
+  {
+   "estate_number": "16753",
+   "status": "OPEN",
+   "type": "RE",
+   "date_opened": "08/07/2014",
+   "date_closed": "",
+   "decedent": "WALTER R. BLAIR JR.",
+   "date_of_death": "7/5/2014",
+   "date_of_filing": "08/07/2014",
+   "will": "PROBATED",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "DIANE L. MOCK",
+     "address": "2670 CRAIN HWY, STE 510, WALDORF, MD 20601"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "08/07/2014",
+     "n": 1,
+     "code": "1428",
+     "desc": "PROOF OF CUSTODY OF PURPORTED WILL",
+     "pages": 1
+    },
+    {
+     "filed": "08/07/2014",
+     "n": 2,
+     "code": "1423",
+     "desc": "PRIOR PURPORTED WILL DATED MAY 13, 1997 - SEE LATER WILL",
+     "pages": 2
+    },
+    {
+     "filed": "08/07/2014",
+     "n": 3,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED MAY 16,",
+     "pages": 2012
+    },
+    {
+     "filed": "08/07/2014",
+     "n": 4,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE",
+     "pages": 3
+    },
+    {
+     "filed": "08/07/2014",
+     "n": 5,
+     "code": "1115",
+     "desc": "BOND OF PERSONAL REPRESENTATIVE",
+     "pages": 3
+    },
+    {
+     "filed": "08/07/2014",
+     "n": 6,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "08/07/2014",
+     "n": 7,
+     "code": "1114",
+     "desc": "NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS",
+     "pages": 3
+    },
+    {
+     "filed": "08/07/2014",
+     "n": 8,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER",
+     "pages": 1
+    },
+    {
+     "filed": "08/07/2014",
+     "n": 9,
+     "code": "1370",
+     "desc": "ACKNOWLEDGEMENT OF RESPONSIBILITIES",
+     "pages": 2
+    },
+    {
+     "filed": "08/13/2014",
+     "n": 10,
+     "code": "1110",
+     "desc": "NOTICE TO INTERESTED PERSONS",
+     "pages": 2
+    },
+    {
+     "filed": "08/14/2014",
+     "n": 11,
+     "code": "1380",
+     "desc": "REGISTER OF WILLS CERTIFICATE OF SERVICE OF NOTICE OF APPOINTMENT (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "08/25/2014",
+     "n": 12,
+     "code": "1246",
+     "desc": "RETURN RECEIPT FOR CERTIFIED/REGISTERED MAIL",
+     "pages": 4
+    },
+    {
+     "filed": "09/02/2014",
+     "n": 13,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION (REGULAR ESTATE)",
+     "pages": 2
+    },
+    {
+     "filed": "10/08/2014",
+     "n": 14,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INFORMATION REPORT AND INVENTORY",
+     "pages": 1
+    },
+    {
+     "filed": "11/13/2014",
+     "n": 15,
+     "code": "1277",
+     "desc": "NOTICE OF DELINQUENT ESTATE FOR INVENTORY AND INFORMATION REPORT",
+     "pages": 1
+    },
+    {
+     "filed": "11/17/2014",
+     "n": 16,
+     "code": "1312",
+     "desc": "CHANGE OF NAME FOR MARION E. BLAIR",
+     "pages": 1
+    },
+    {
+     "filed": "11/17/2014",
+     "n": 17,
+     "code": "1231",
+     "desc": "PETITION FOR EXTENSION OF TIME FOR FILING THE INVENTORY",
+     "pages": 2
+    },
+    {
+     "filed": "11/24/2014",
+     "n": 18,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "11/25/2014",
+     "n": 19,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING THE PETITION FOR EXTENSION OF TIME FOR FILING THE INVENTORY",
+     "pages": 1
+    },
+    {
+     "filed": "11/25/2014",
+     "n": 20,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS ORDER OF COURT APPROVING THE PETITION FOR EXTENSION OF TIME FOR FILING THE INVENTORY",
+     "pages": 1
+    },
+    {
+     "filed": "12/15/2014",
+     "n": 21,
+     "code": "1122",
+     "desc": "INVENTORY- SUMMARY",
+     "pages": 1
+    },
+    {
+     "filed": "12/15/2014",
+     "n": 22,
+     "code": "1123",
+     "desc": "INVENTORY SUPPORTING SCHEDULE A",
+     "pages": 20
+    },
+    {
+     "filed": "12/15/2014",
+     "n": 23,
+     "code": "1123",
+     "desc": "INVENTORY SUPPORTING SCHEDULE C",
+     "pages": 19
+    },
+    {
+     "filed": "12/15/2014",
+     "n": 24,
+     "code": "1123",
+     "desc": "INVENTORY SUPPORTING SCHEDULE D",
+     "pages": 236
+    },
+    {
+     "filed": "12/05/2014",
+     "n": 25,
+     "code": "1123",
+     "desc": "INVENTORY SUPPORTING SCHEDULE E",
+     "pages": 7
+    },
+    {
+     "filed": "12/15/2014",
+     "n": 26,
+     "code": "1123",
+     "desc": "INVENTORY SUPPORTING SCHEDULE G",
+     "pages": 3
+    },
+    {
+     "filed": "12/22/2014",
+     "n": 27,
+     "code": "1263",
+     "desc": "NOTIFICATION TO COMPTROLLER OF ESTATE ASSETS",
+     "pages": 1
+    },
+    {
+     "filed": "04/07/2015",
+     "n": 28,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR THE FIRST ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "05/07/2015",
+     "n": 29,
+     "code": "1328",
+     "desc": "DOCUMENTATION FOR ACCOUNT",
+     "pages": 20
+    },
+    {
+     "filed": "05/07/2015",
+     "n": 30,
+     "code": "1383",
+     "desc": "FIRST INTERIM ACCOUNT",
+     "pages": 4
+    },
+    {
+     "filed": "06/09/2015",
+     "n": 31,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING THE FIRST INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "06/09/2015",
+     "n": 32,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING THE FIRST INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "11/09/2015",
+     "n": 33,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR THE SECOND ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "11/13/2015",
+     "n": 34,
+     "code": "1383",
+     "desc": "SECOND INTERIM ACCOUNT",
+     "pages": 4
+    },
+    {
+     "filed": "11/23/2015",
+     "n": 35,
+     "code": "1275",
+     "desc": "REGISTER OF WILLS' CERTIFICATION OF MARYLAND ESTATE TAX RETURN",
+     "pages": 1
+    },
+    {
+     "filed": "01/27/2016",
+     "n": 36,
+     "code": "1384",
+     "desc": "REVISED SECOND INTERIM ACCOUNT",
+     "pages": 4
+    },
+    {
+     "filed": "02/09/2016",
+     "n": 37,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING THE SECOND INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "02/09/2016",
+     "n": 38,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING THE REVISED SECOND INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "07/11/2016",
+     "n": 39,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR THE THIRD ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "08/12/2016",
+     "n": 40,
+     "code": "1122",
+     "desc": "AMENDED INVENTORY",
+     "pages": 36
+    },
+    {
+     "filed": "08/12/2016",
+     "n": 41,
+     "code": "1383",
+     "desc": "THIRD INTERIM ACCOUNT",
+     "pages": 5
+    },
+    {
+     "filed": "08/23/2016",
+     "n": 42,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING THE THIRD ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "08/23/2016",
+     "n": 43,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING THE THIRD INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "10/26/2016",
+     "n": 44,
+     "code": "1128",
+     "desc": "CLAIM AGAINST DECEDENT'S ESTATE - ORIGINALLY FILED ON 10/26/2016 BY COMMUNITY BANK OF THE CHESAPEAKE FOR $4,836,307.03",
+     "pages": 151
+    },
+    {
+     "filed": "01/24/2017",
+     "n": 45,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR THE FOURTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "02/27/2017",
+     "n": 46,
+     "code": "1383",
+     "desc": "FOURTH INTERIM ACCOUNT FILED BY DIANE L. MOCK",
+     "pages": 4
+    },
+    {
+     "filed": "03/07/2017",
+     "n": 47,
+     "code": "1384",
+     "desc": "AMENDED FOURTH INTERIM ACCOUNT FILED BY DIANE L. MOCK",
+     "pages": 4
+    },
+    {
+     "filed": "03/14/2017",
+     "n": 48,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING AMENDED FOURTH ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "03/14/2017",
+     "n": 49,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING AMENDED FOURTH ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "08/15/2017",
+     "n": 50,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR THE FIFTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "09/20/2017",
+     "n": 51,
+     "code": "1277",
+     "desc": "NOTICE OF DELINQUENT ESTATE FOR THE FIFTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "09/28/2017",
+     "n": 52,
+     "code": "1383",
+     "desc": "FIFTH INTERIM ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "10/10/2017",
+     "n": 53,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING THE FIFTH INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "10/10/2017",
+     "n": 54,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING THE FIFTH INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "03/12/2018",
+     "n": 55,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR THE SIXTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "04/16/2018",
+     "n": 56,
+     "code": "1277",
+     "desc": "NOTICE OF DELINQUENT ESTATE FOR THE SIXTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "04/24/2018",
+     "n": 57,
+     "code": "1383",
+     "desc": "SIXTH INTERIM ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "04/27/2018",
+     "n": 58,
+     "code": "1244",
+     "desc": "CORRESPONDENCE RECEIVED FROM DIANE L. MOCK, P.R. REGARDING ESTATE TO BE REMAINED OPEN FOR (6) MONTHS",
+     "pages": 1
+    },
+    {
+     "filed": "05/08/2018",
+     "n": 59,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING SIXTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "05/08/2018",
+     "n": 60,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING SIXTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "10/09/2018",
+     "n": 61,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR SEVENTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "11/14/2018",
+     "n": 62,
+     "code": "1277",
+     "desc": "NOTICE OF DELINQUENT ESTATE-SEVENTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "11/19/2018",
+     "n": 63,
+     "code": "1383",
+     "desc": "SEVENTH INTERIM ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "12/07/2018",
+     "n": 64,
+     "code": "1384",
+     "desc": "AMENDED SEVENTH INTERIM ACCOUNT ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "12/11/2018",
+     "n": 65,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING AMENDED SEVENTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "12/11/2018",
+     "n": 66,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER APPROVING AMENDED SEVENTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "01/15/2019",
+     "n": 67,
+     "code": "1312",
+     "desc": "CHANGE OF ADDRESS FOR GLADYS BLAIR O'CONNELL",
+     "pages": 2
+    },
+    {
+     "filed": "05/13/2019",
+     "n": 68,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR A EIGHTH  ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "06/17/2019",
+     "n": 69,
+     "code": "1312",
+     "desc": "CHANGE OF ADDRESS FOR MARIAN E. BLAIR",
+     "pages": 1
+    },
+    {
+     "filed": "06/17/2019",
+     "n": 70,
+     "code": "1280",
+     "desc": "REGISTER OF WILLS NOTICE TO AMEND, COMPLETE OR CORRECT EIGHTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "07/02/2019",
+     "n": 71,
+     "code": "1280",
+     "desc": "REGISTER OF WILLS NOTICE TO AMEND, COMPLETE OR CORRECT ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "08/08/2019",
+     "n": 72,
+     "code": "1223",
+     "desc": "RELEASE OF CLAIM FILED BY COMMUNITY BANK OF THE CHESAPEAKE",
+     "pages": 1
+    },
+    {
+     "filed": "08/09/2019",
+     "n": 73,
+     "code": "1383",
+     "desc": "EIGHTH INTERIM ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "08/27/2019",
+     "n": 74,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING EIGHTH INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "08/27/2019",
+     "n": 75,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS-ORDER OF COURT APPROVING EIGHTH INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "01/28/2020",
+     "n": 76,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR THE NINTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "03/04/2020",
+     "n": 77,
+     "code": "1277",
+     "desc": "NOTICE OF DELINQUENT ESTATE-NINTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "03/04/2020",
+     "n": 78,
+     "code": "1312",
+     "desc": "CHANGE OF ADDRESS FOR LAURA BLAIR SULLIVAN",
+     "pages": 1
+    },
+    {
+     "filed": "03/04/2020",
+     "n": 79,
+     "code": "1383",
+     "desc": "NINTH INTERIM ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "03/10/2020",
+     "n": 80,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING NINTH INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "03/10/2020",
+     "n": 81,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER OF COURT APPROVING NINTH INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "08/11/2020",
+     "n": 82,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR THE TENTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "09/15/2020",
+     "n": 83,
+     "code": "1383",
+     "desc": "TENTH INTERIM ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "09/22/2020",
+     "n": 84,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING THE TENTH INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "09/22/2020",
+     "n": 85,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE FOR ORDER OF COURT APPROVING THE TENTH INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "02/22/2021",
+     "n": 86,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR THE ELEVENTHADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "03/29/2021",
+     "n": 87,
+     "code": "1277",
+     "desc": "NOTICE OF DELINQUENT ESTATE FOR THE ELEVENTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "03/29/2021",
+     "n": 88,
+     "code": "1383",
+     "desc": "ELEVENTH INTERIIM ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "03/30/2021",
+     "n": 89,
+     "code": "1312",
+     "desc": "CHANGE OF ADDRESS FOR GLADYS BLAIR O'CONNELL",
+     "pages": 1
+    },
+    {
+     "filed": "03/30/2021",
+     "n": 90,
+     "code": "1312",
+     "desc": "CHANGE OF NAME INFORMATION FOR LAURA BLAIR CHADWICK",
+     "pages": 1
+    },
+    {
+     "filed": "04/02/2021",
+     "n": 91,
+     "code": "1280",
+     "desc": "REGISTER OF WILLS NOTICE TO AMEND, COMPLETE OR CORRECT ELEVENTH ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "05/11/2021",
+     "n": 92,
+     "code": "1284",
+     "desc": "ORDER OF COURT DENYING THE ELEVENTH INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "05/11/2021",
+     "n": 93,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE FOR ORDER OF COURT DENYING THE ELEVENTH INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "06/08/2021",
+     "n": 94,
+     "code": "1384",
+     "desc": "AMENDED ELEVENTH INTERIM ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "06/22/2021",
+     "n": 95,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING THE AMENDED ELEVENTH INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "06/22/2021",
+     "n": 96,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE FOR ORDER OF COURT APPROVING THE AMENDED ELEVENTH INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "11/22/2021",
+     "n": 97,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR TWELFTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "12/27/2021",
+     "n": 98,
+     "code": "1383",
+     "desc": "TWELFTH INTERIM ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "01/07/2022",
+     "n": 99,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING THE TWELFTH INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "01/07/2022",
+     "n": 100,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE FOR ORDER OF THE COURT APPROVING TWELFTH INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "06/07/2022",
+     "n": 101,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR THIRTEENTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "07/13/2022",
+     "n": 102,
+     "code": "1277",
+     "desc": "NOTICE OF DELINQUENT ESTATE FOR THIRTEENTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "07/22/2022",
+     "n": 103,
+     "code": "1383",
+     "desc": "THIRTEENTH INTERIM ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "07/26/2022",
+     "n": 104,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING THIRTEENTH INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "07/26/2022",
+     "n": 105,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER OF COURT APPROVING THIRTEENTH INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "12/27/2022",
+     "n": 106,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR THE FOURTEENTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "02/01/2023",
+     "n": 107,
+     "code": "1277",
+     "desc": "NOTICE OF DELINQUENT ESTATE FOR FOURTEENTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "02/07/2023",
+     "n": 108,
+     "code": "1383",
+     "desc": "FOURTEENTH INTERIM ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "02/22/2023",
+     "n": 109,
+     "code": "1384",
+     "desc": "AMENDED FOURTEENTH INTERIM  ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "02/28/2023",
+     "n": 110,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING AMENDED FOURTEENTH INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "02/28/2023",
+     "n": 111,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS ORDER OF COURT APPROVING AMENDED FOURTEENTH INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "07/31/2023",
+     "n": 112,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR FIFTEENTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "09/05/2023",
+     "n": 113,
+     "code": "1383",
+     "desc": "FIFTEENTH INTERIM ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "09/12/2023",
+     "n": 114,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING FIFTEENTH INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "09/12/2023",
+     "n": 115,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER OF COURT APPROVING FIFTEENTH INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "09/15/2023",
+     "n": 116,
+     "code": "1200",
+     "desc": "ENTRY OF APPEARANCE OF BRENT A. AHALT, ESQUIRE FOR GLADYS BLAIR O'CONNELL AND WALTER R. BLAIR, III",
+     "pages": 2
+    },
+    {
+     "filed": "09/15/2023",
+     "n": 117,
+     "code": "1276",
+     "desc": "EXCEPTIONS TO FIFTEENTH INTERIM ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "09/26/2023",
+     "n": 118,
+     "code": "1270",
+     "desc": "ORDER TO SET HEARING",
+     "pages": 1
+    },
+    {
+     "filed": "09/26/2023",
+     "n": 119,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER TO SET HEARING",
+     "pages": 1
+    },
+    {
+     "filed": "11/14/2023",
+     "n": 120,
+     "code": "1253",
+     "desc": "PETITION FOR AUTHORITY TO RETAIN COUNSEL",
+     "pages": 2
+    },
+    {
+     "filed": "11/28/2023",
+     "n": 121,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING PETITION FOR AUTHORITY TO RETAIN COUNSEL",
+     "pages": 1
+    },
+    {
+     "filed": "11/28/2023",
+     "n": 122,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER OF COURT APPROVING PETITION FOR AUTHORITY TO RETAIN COUNSEL",
+     "pages": 1
+    },
+    {
+     "filed": "12/04/2023",
+     "n": 123,
+     "code": "1200",
+     "desc": "ENTRY OF APPEARANCE OF GARY R. JONES, DANIELLE M. VRANIAN, RYAN L. ANDERSON AND BAXTER, BAKER, SIDLE, CONN AND JONES, P.A. FOR LAURA B. CHADWICK AND MARIAN BLAIR",
+     "pages": 2
+    },
+    {
+     "filed": "12/12/2023",
+     "n": 124,
+     "code": "1253",
+     "desc": "MOTION TO MODIFY ORDER",
+     "pages": 2
+    },
+    {
+     "filed": "12/19/2023",
+     "n": 125,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING MOTION TO MODIFY ORDER DATED SEPTEMBER 15,",
+     "pages": 2023
+    },
+    {
+     "filed": "12/19/2023",
+     "n": 126,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER OF COURT APPROVING MOTION TO MODIFY ORDER OF SEPTEMBER 15,",
+     "pages": 2023
+    },
+    {
+     "filed": "01/24/2024",
+     "n": 127,
+     "code": "1287",
+     "desc": "COURT MINUTES OF HEARING DATED FEBRUARY 23,",
+     "pages": 2024
+    },
+    {
+     "filed": "03/21/2024",
+     "n": 128,
+     "code": "1228",
+     "desc": "LETTER FOR EXTENSION OF TIME FOR FILING THE SIXTEENTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "03/21/2024",
+     "n": 129,
+     "code": "1230",
+     "desc": "REGISTER OF WILLS APPROVAL OF EXTENSION OF TIME TO 04/21/2024 FOR FILING THE SIXTEENTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "03/21/2024",
+     "n": 130,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS APPROVAL OF EXTENSION OF TIME TO FILE THE SIXTEENTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "05/06/2024",
+     "n": 131,
+     "code": "1280",
+     "desc": "REGISTER'S NOTICE OF INCOMPLETE FILING OF THE SIXTEENTH INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "05/07/2024",
+     "n": 132,
+     "code": "1254",
+     "desc": "LINE - CLARIFICATION OF SCOPE OF ENGAGEMENT",
+     "pages": 2
+    },
+    {
+     "filed": "05/14/2024",
+     "n": 133,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING THE LINE - CLARIFICATION OF SCOPE OF ENGAGEMENT",
+     "pages": 1
+    },
+    {
+     "filed": "05/14/2024",
+     "n": 134,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER OF COURT APPROVING THE LINE - CLARIFICATION OF SCOPE OF ENGAGEMENT",
+     "pages": 1
+    },
+    {
+     "filed": "05/14/2024",
+     "n": 135,
+     "code": "1383",
+     "desc": "SIXTEENTH INTERIM ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "05/28/2024",
+     "n": 136,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING SIXTEENTH INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "05/28/2024",
+     "n": 137,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE FOR ORDER OF COUR APPROVING THE SIXTEENTH INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "10/29/2024",
+     "n": 138,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR SEVENTEENTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "12/04/2024",
+     "n": 139,
+     "code": "1277",
+     "desc": "NOTICE OF DELINQUENT ESTATE FOR SEVENTEENTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "12/10/2024",
+     "n": 140,
+     "code": "1383",
+     "desc": "SEVENTEENTH INTERIM ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "12/10/2024",
+     "n": 141,
+     "code": "1312",
+     "desc": "CHANGE OF ADDRESS FOR LAURA BLAIR CHADWICK",
+     "pages": 1
+    },
+    {
+     "filed": "12/27/2024",
+     "n": 142,
+     "code": "1328",
+     "desc": "DOCUMENTATION FOR 17TH ACCOUNTING",
+     "pages": 6
+    },
+    {
+     "filed": "12/27/2024",
+     "n": 143,
+     "code": "1138",
+     "desc": "CONSENT TO COMPENSATION FOR PERSONAL REPRESENTATIVE AND/OR ATTORNEY",
+     "pages": 1
+    },
+    {
+     "filed": "01/02/2025",
+     "n": 144,
+     "code": "1280",
+     "desc": "REGISTER OF WILLS NOTICE OF INCOMPLETE FILING",
+     "pages": 1
+    },
+    {
+     "filed": "01/28/2025",
+     "n": 145,
+     "code": "1284",
+     "desc": "ORDER TO HOLD SEVENTEENTH INTERIM ACCOUNT IN ABEYANCE",
+     "pages": 2
+    },
+    {
+     "filed": "01/28/2025",
+     "n": 146,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE FOR ORDER TO HOLD SEVENTEENTH INTERIM ACCOUNT IN ABEYANCE",
+     "pages": 1
+    },
+    {
+     "filed": "02/13/2025",
+     "n": 147,
+     "code": "1384",
+     "desc": "AMENDED SEVENTEENTH INTERIM ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "02/25/2025",
+     "n": 148,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING AMENDED SEVENTEENTH INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "02/25/2025",
+     "n": 149,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER OF COURT APPROVING AMENDED SEVENTEENTH INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "02/27/2025",
+     "n": 150,
+     "code": "1245",
+     "desc": "PETITION FOR ATTORNEY'S FEE FOR DEFENSE OF LITIGATION AGAINST THE ESTATE UNDER ESTATES AND TRUSTS SECTION 7-603",
+     "pages": 10
+    },
+    {
+     "filed": "03/25/2025",
+     "n": 151,
+     "code": "1284",
+     "desc": "ORDER APPROVING PETITION FOR ATTORNEY'S FEES FOR DEFENSE OF LITIGATION AGAINST THE ESTATE UNDER ESTATES AND TRUSTS SECTION 7-603",
+     "pages": 1
+    },
+    {
+     "filed": "03/25/2025",
+     "n": 152,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE FOR ORDER APPROVING PETITION FOR ATTORNEY'S FEES FOR DEFENSE OF LITIGATION AGAINST THE ESTATE UNDER ESTATES AND TRUSTS SECTION 7-603",
+     "pages": 1
+    },
+    {
+     "filed": "07/25/2025",
+     "n": 153,
+     "code": "1254",
+     "desc": "LINE - NOTICE OF ATTORNEY CHANGE OF ADDRESS FOR JAMES D. WALSH, ESQ.",
+     "pages": 2
+    },
+    {
+     "filed": "07/28/2025",
+     "n": 154,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR EIGHTEENTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "08/26/2025",
+     "n": 155,
+     "code": "1383",
+     "desc": "EIGHTEENTH INTERIM ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "09/09/2025",
+     "n": 156,
+     "code": "1284",
+     "desc": "ORDER OF COURT TO HOLD EIGHTEENTH INTERIM ACCOUNT IS ABEYANCE",
+     "pages": 1
+    },
+    {
+     "filed": "09/09/2025",
+     "n": 157,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER OF COURT TO HOLD EIGHTEENTH INTERIM ACCOUNT IS ABEYANCE",
+     "pages": 1
+    },
+    {
+     "filed": "10/03/2025",
+     "n": 158,
+     "code": "1331",
+     "desc": "CORRESPONDENCE RECEIVED FROM DIANE MOCK, PERSONAL REPRESENTATIVE REGARDING STATUS OF ESTATE LITIGATION",
+     "pages": 1
+    },
+    {
+     "filed": "10/14/2025",
+     "n": 159,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING EIGHTEENTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "10/14/2025",
+     "n": 160,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER OF COURT APPROVING EIGHTEENTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "03/16/2026",
+     "n": 161,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR NINETEENTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "04/20/2026",
+     "n": 162,
+     "code": "1404",
+     "desc": "DELINQUENT NOTICE ISSUED FOR NINETEENTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "05/04/2026",
+     "n": 163,
+     "code": "1383",
+     "desc": "NINETEENTH INTERIM ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "05/11/2026",
+     "n": 164,
+     "code": "1285",
+     "desc": "AMENDED CERTIFICATE OF SERVICE FOR NINETEENTH ADMINISTRATION ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "05/26/2026",
+     "n": 165,
+     "code": "1284",
+     "desc": "ORDER OF COURT HOLDING THE NINETEENTH INTERIM ACCOUNT IN ABEYANCE",
+     "pages": 2
+    },
+    {
+     "filed": "05/26/2026",
+     "n": 166,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER OF COURT HOLDING THE NINETEENTH INTERIMACCOUNT IN ABEYANCE",
+     "pages": 1
+    },
+    {
+     "filed": "07/07/2026",
+     "n": 167,
+     "code": "1331",
+     "desc": "CORRESPONDENCE RECEIVED FROM DIANE L. MOCK REGARDING STATUS OF LITIGATION AND THE BALANCE DUE ON THE NOTE",
+     "pages": 1
+    },
+    {
+     "filed": "07/28/2026",
+     "n": 168,
+     "code": "1270",
+     "desc": "ORDER OF COURT TO SET HEARING SCHEDULED SEPTEMBER 15,",
+     "pages": 2026
+    },
+    {
+     "filed": "07/28/2026",
+     "n": 169,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER OF COURT TO SET HEARING SCHEDULED SEPTEMBER 15,",
+     "pages": 2026
+    },
+    {
+     "filed": "10/06/2026",
+     "n": 170,
+     "code": "1284",
+     "desc": "ORDER OF COURT TO SET HEARING",
+     "pages": 1
+    },
+    {
+     "filed": "10/06/2026",
+     "n": 171,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER OF COURT TO SET HEARING",
+     "pages": 1
+    },
+    {
+     "filed": "11/24/2026",
+     "n": 172,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING NINETEENTH INTERIM ACCOUNT AND ORDERING DIANE L. MOCK TO PROVIDE DOCUMENTATION WITHIN 60 DAYS OF THE FILING OF LITIGATION IN THE CIRCUIT COURT FOR ST. MARY'S COUNTY TO ENFORCE THE PAYMENT OF THE OUTSTANDING NOTE DUE TO THE ESTATE FROM MICHAEL SULLIVAN",
+     "pages": 1
+    },
+    {
+     "filed": "11/24/2026",
+     "n": 173,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER OF COURT APPROVING NINETEENTH INTERIM ACCOUNT AND ORDERING DIANE L. MOCK TO PROVIDE DOCUMENTATION WITHIN 60 DAYS OF THE FILING OF LITIGATION IN THE CIRCUIT COURT FOR ST. MARY'S COUNTY TO ENFORCE THE PAYMENT OF THE OUTSTANDING NOTE DUE TO THE ESTATE FROM MICHAEL SULLIVAN",
+     "pages": 1
+    },
+    {
+     "filed": "11/25/2026",
+     "n": 174,
+     "code": "1287",
+     "desc": "MINUTES OF HEARING HELD NOVEMBER 24,",
+     "pages": 2026
+    },
+    {
+     "filed": "12/04/2026",
+     "n": 175,
+     "code": "1246",
+     "desc": "RETURN MAIL FOR DIANE L. MOCK",
+     "pages": 1
+    },
+    {
+     "filed": "12/07/2026",
+     "n": 176,
+     "code": "1312",
+     "desc": "CHANGE OF ADDRESS FOR DIANE L. MOCK",
+     "pages": 1
+    },
+    {
+     "filed": "12/07/2026",
+     "n": 177,
+     "code": "1332",
+     "desc": "CORRESPONDENCE OF ROW TO JAMES D. WALSH, ESQ. REGARDING CHANGE OF ADDRESS FOR DIANE L. MOCK",
+     "pages": 1
+    },
+    {
+     "filed": "12/07/2026",
+     "n": 178,
+     "code": "1272",
+     "desc": "SUPPLEMENTAL CERTIFICATE OF SERVICE OF REGISTER OF WILLS FOR ORDER OF COURT APPROVING NINETEENTH INTERIM ACCOUNT AND ORDERING DIANE L. MOCK TO PROVIDE DOCUMENTATION WITHIN 60 DAYS OF THE FILING OF LITIGATION IN THE CIRCUIT COURT FOR ST. MARY'S COUNTY TO ENFORCE THE PAYMENT OF THE OUTSTANDING NOTE DUE TO THE ESTATE FROM MICHAEL SULLIVAN",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2026-12-07",
+   "interested_persons": [
+    {
+     "name": "DIANE L. MOCK",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    },
+    {
+     "name": "DIANE L. MOCK REGARDING STATUS OF LITIGATION AND THE BALANCE DUE ON THE NOTE",
+     "role": "CORRESPONDENT",
+     "source": "docket 167"
+    }
+   ],
+   "death_to_probate_days": 33,
+   "probate_age_days": 4525,
+   "days_since_last_docket": 20,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-27",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1946939490",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1946939490",
+   "title_class": "D2-S",
+   "title_class_label": "Estate open and stale",
+   "decedent_searched": "WALTER RAYNER BLAIR"
+  }
+ ]
+}
