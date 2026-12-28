@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-28",
  "no_plan_layer": [
   "kent",
   "caroline",
@@ -9,36 +9,36 @@
  ],
  "counties": {
   "calvert": {
-   "planned": 1579,
-   "upzone": 40,
+   "planned": 1585,
+   "upzone": 41,
    "pending": 0,
-   "rows": 1579,
+   "rows": 1585,
    "src": "Calvert 2019 Comprehensive Plan Future Land Use (Jul 2022)",
    "model_only": false,
    "layers": [
     "https://gis.calvertcountymd.gov/server/rest/services/Planning/Future_Land_Use__July_2022/MapServer/0"
    ],
-   "fetched": "2026-12-26",
+   "fetched": "2026-12-28",
    "point_queries": 0,
    "point_failed": false
   },
   "kent": {
-   "planned": 1011,
+   "planned": 1007,
    "upzone": 0,
    "pending": 0,
-   "rows": 1011,
+   "rows": 1007,
    "src": "MDP Growth & Conservation place-area model (no adopted-plan layer published by the county)",
    "model_only": true,
    "layers": [
     "https://mdpgis.mdp.state.md.us/arcgis/rest/services/PlanningCadastre/Place_Areas_GC/MapServer/2"
    ],
-   "fetched": "2026-12-26",
+   "fetched": "2026-12-28",
    "point_queries": 0,
    "point_failed": false
   },
   "dorchester": {
    "planned": 867,
-   "upzone": 6,
+   "upzone": 8,
    "pending": 0,
    "rows": 867,
    "src": "Dorchester 2019 Comprehensive Plan Future Land Use",
@@ -46,13 +46,13 @@
    "layers": [
     "https://services7.arcgis.com/yqhlYKSnzjiOzQig/arcgis/rest/services/Future_Land_Use/FeatureServer/0"
    ],
-   "fetched": "2026-12-26",
+   "fetched": "2026-12-28",
    "point_queries": 0,
    "point_failed": false
   },
   "talbot": {
    "planned": 891,
-   "upzone": 13,
+   "upzone": 9,
    "pending": 0,
    "rows": 891,
    "src": "Talbot 2016 Comprehensive Plan Land Use",
@@ -60,27 +60,27 @@
    "layers": [
     "https://services6.arcgis.com/ScyqVZ3lUUihZ0ky/arcgis/rest/services/Septic_Tier_Land_Use_Plan_Aug2016/FeatureServer/16"
    ],
-   "fetched": "2026-12-26",
+   "fetched": "2026-12-28",
    "point_queries": 0,
    "point_failed": false
   },
   "charles": {
-   "planned": 3256,
+   "planned": 3255,
    "upzone": 117,
    "pending": 0,
-   "rows": 3256,
+   "rows": 3255,
    "src": "2016 Comprehensive Plan Land Use",
    "model_only": false,
    "layers": [
     "https://services7.arcgis.com/3BMWkdyrt45RNCrq/arcgis/rest/services/LandUse3/FeatureServer/0"
    ],
-   "fetched": "2026-12-26",
+   "fetched": "2026-12-28",
    "point_queries": 0,
    "point_failed": false
   },
   "harford": {
    "planned": 1239,
-   "upzone": 47,
+   "upzone": 46,
    "pending": 0,
    "rows": 1239,
    "src": "HarfordNEXT (2016) Land Use Plan",
@@ -88,35 +88,35 @@
    "layers": [
     "https://services.arcgis.com/q8r0H9SbF6PzNpYE/arcgis/rest/services/2016LandUse/FeatureServer/0"
    ],
-   "fetched": "2026-12-26",
+   "fetched": "2026-12-28",
    "point_queries": 0,
    "point_failed": false
   },
   "washington": {
-   "planned": 1183,
-   "upzone": 105,
+   "planned": 1182,
+   "upzone": 106,
    "pending": 0,
-   "rows": 1183,
+   "rows": 1182,
    "src": "Comprehensive Plan 2040 (adopted Sep 2025) Land Use Policy",
    "model_only": false,
    "layers": [
     "https://services2.arcgis.com/uxxyl33jRTSmjre5/arcgis/rest/services/ZoningLULC_CP_2025/FeatureServer/0"
    ],
-   "fetched": "2026-12-26",
+   "fetched": "2026-12-28",
    "point_queries": 0,
    "point_failed": false
   },
   "cecil": {
-   "planned": 1745,
-   "upzone": 97,
+   "planned": 1744,
+   "upzone": 84,
    "pending": 0,
-   "rows": 1745,
+   "rows": 1744,
    "src": "Cecil 2010 Comprehensive Plan Land Use",
    "model_only": false,
    "layers": [
     "https://cecilmaps.org/arcgis/rest/services/Hosted/Land_Use_Plan_Comprehensive_Plan/FeatureServer/0"
    ],
-   "fetched": "2026-12-26",
+   "fetched": "2026-12-28",
    "point_queries": 0,
    "point_failed": false
   },
@@ -130,7 +130,7 @@
    "layers": [
     "https://wcg-gisweb.co.worcester.md.us/arcgis/rest/services/Worcester_Data/Worcester_Future_Land_Use/MapServer/0"
    ],
-   "fetched": "2026-12-26",
+   "fetched": "2026-12-28",
    "point_queries": 0,
    "point_failed": false
   },
@@ -144,7 +144,7 @@
    "layers": [
     "https://services8.arcgis.com/qHmLtrNEAttmEZfU/arcgis/rest/services/Sewer_GrowthAreas/FeatureServer/0"
    ],
-   "fetched": "2026-12-26",
+   "fetched": "2026-12-28",
    "point_queries": 0,
    "point_failed": false
   },
@@ -158,45 +158,45 @@
    "layers": [
     "https://gis.qac.org/arcgis/rest/services/QAC_PUBLIC/QAC_Planning/MapServer/1"
    ],
-   "fetched": "2026-12-26",
+   "fetched": "2026-12-28",
    "point_queries": 0,
    "point_failed": false
   },
   "anne-arundel": {
-   "planned": 4616,
-   "upzone": 64,
+   "planned": 4615,
+   "upzone": 67,
    "pending": 0,
-   "rows": 4616,
+   "rows": 4615,
    "src": "Plan2040 GDP Planned Land Use (amended Jul 2026)",
    "model_only": false,
    "layers": [
     "https://gis.aacounty.org/arcgis/rest/services/OpenData/Planning_GDP_OpenData/MapServer/2",
     "https://gis.aacounty.org/arcgis/rest/services/OpenData/Planning_GDP_OpenData/MapServer/0"
    ],
-   "fetched": "2026-12-26",
+   "fetched": "2026-12-28",
    "point_queries": 0,
    "point_failed": false
   },
   "baltimore-county": {
-   "planned": 0,
-   "upzone": 0,
+   "planned": 5685,
+   "upzone": 267,
    "pending": 0,
-   "rows": 0,
-   "src": "",
+   "rows": 5685,
+   "src": "Master Plan 2030 Place Types",
    "model_only": false,
    "layers": [
     "https://bcgisapps.baltimorecountymd.gov/arcgis/rest/services/MasterPlans2030Retrofit/MapServer/7",
     "https://bcgisdata.baltimorecountymd.gov/arcgis/rest/services/DevelopmentManagement/Zoning/MapServer/14"
    ],
-   "fetched": "2026-12-26",
+   "fetched": "2026-12-28",
    "point_queries": 0,
    "point_failed": false
   },
   "carroll": {
-   "planned": 593,
-   "upzone": 85,
+   "planned": 597,
+   "upzone": 80,
    "pending": 0,
-   "rows": 593,
+   "rows": 597,
    "src": "Carroll 2014 Master Plan (2019 amendment) Future Land Use",
    "model_only": false,
    "layers": [
@@ -208,45 +208,45 @@
     "https://services.arcgis.com/Uf0DiYpD9NOFO5YH/arcgis/rest/services/LU_DesLandUse_MtAiry/FeatureServer/0",
     "https://services.arcgis.com/Uf0DiYpD9NOFO5YH/arcgis/rest/services/ComprehensiveRezoning/FeatureServer/0"
    ],
-   "fetched": "2026-12-26",
+   "fetched": "2026-12-28",
    "point_queries": 0,
    "point_failed": false
   },
   "frederick": {
-   "planned": 359,
-   "upzone": 129,
+   "planned": 393,
+   "upzone": 149,
    "pending": 0,
-   "rows": 359,
+   "rows": 393,
    "src": "City of Frederick 2020 Future Land Use",
    "model_only": false,
    "layers": [
     "https://fcgis.frederickcountymd.gov/server_pub/rest/services/PlanningAndPermitting/ComprehensivePlan/MapServer/7",
     "https://services7.arcgis.com/kzGLdibqPsT2oxPF/arcgis/rest/services/2020_LU/FeatureServer/9"
    ],
-   "fetched": "2026-12-26",
+   "fetched": "2026-12-28",
    "point_queries": 0,
    "point_failed": false
   },
   "st-mary-s": {
-   "planned": 2308,
+   "planned": 2362,
    "upzone": 228,
    "pending": 0,
-   "rows": 2309,
+   "rows": 2363,
    "src": "St. Mary's Comprehensive Plan Land Use (2010 as amended; 2050 plan approved Oct 2026 not yet published)",
    "model_only": false,
    "layers": [
     "https://gis.stmaryscountymd.gov/server/rest/services/Public/General4/MapServer/2",
     "https://gis.stmaryscountymd.gov/server/rest/services/Public/General4/MapServer/0"
    ],
-   "fetched": "2026-12-26",
+   "fetched": "2026-12-28",
    "point_queries": 0,
    "point_failed": false
   },
   "prince-george-s": {
-   "planned": 8527,
-   "upzone": 435,
-   "pending": 1262,
-   "rows": 8537,
+   "planned": 8525,
+   "upzone": 438,
+   "pending": 1261,
+   "rows": 8535,
    "src": "M-NCPPC Future Land Use (Plan 2035 + master/sector plans; AGOL copy of Future_Land_Use_Py 2026-09)",
    "model_only": false,
    "layers": [
@@ -254,15 +254,15 @@
     "https://gisdata.pgplanning.org/arcgis/rest/services/Map_Services/C_I_Z/MapServer/0",
     "https://gisdata.pgplanning.org/arcgis/rest/services/Applications/PGCPOngoingandActiveProjects/MapServer/0"
    ],
-   "fetched": "2026-12-26",
+   "fetched": "2026-12-28",
    "point_queries": 0,
    "point_failed": false
   },
   "montgomery": {
-   "planned": 4545,
-   "upzone": 228,
-   "pending": 411,
-   "rows": 4545,
+   "planned": 4544,
+   "upzone": 221,
+   "pending": 418,
+   "rows": 4544,
    "src": "Thrive Montgomery 2050 growth tier",
    "model_only": false,
    "layers": [
@@ -271,13 +271,13 @@
     "https://montgomeryplans.org/server/rest/services/AHOM_MIL1/MapServer/4",
     "https://montgomeryplans.org/server/rest/services/Overlays/Master_Plan_Stack/MapServer/0"
    ],
-   "fetched": "2026-12-26",
+   "fetched": "2026-12-28",
    "point_queries": 0,
    "point_failed": false
   },
   "baltimore-city": {
    "planned": 2171,
-   "upzone": 46,
+   "upzone": 47,
    "pending": 0,
    "rows": 2171,
    "src": "Our Baltimore comprehensive plan 2024 Proposed Land Use",
@@ -285,8 +285,8 @@
    "layers": [
     "https://services1.arcgis.com/43Lm3JYE3nM91DAF/arcgis/rest/services/ProposedLandUse_final/FeatureServer/1"
    ],
-   "fetched": "2026-12-26",
-   "point_queries": 16,
+   "fetched": "2026-12-28",
+   "point_queries": 288,
    "point_failed": false
   },
   "caroline": {
@@ -299,21 +299,21 @@
    "layers": [
     "https://mdpgis.mdp.state.md.us/arcgis/rest/services/PlanningCadastre/Place_Areas_GC/MapServer/2"
    ],
-   "fetched": "2026-12-26",
+   "fetched": "2026-12-28",
    "point_queries": 0,
    "point_failed": false
   },
   "garrett": {
-   "planned": 1681,
+   "planned": 1682,
    "upzone": 0,
    "pending": 0,
-   "rows": 1681,
+   "rows": 1682,
    "src": "MDP Growth & Conservation place-area model (no adopted-plan layer published by the county)",
    "model_only": true,
    "layers": [
     "https://mdpgis.mdp.state.md.us/arcgis/rest/services/PlanningCadastre/Place_Areas_GC/MapServer/2"
    ],
-   "fetched": "2026-12-26",
+   "fetched": "2026-12-28",
    "point_queries": 0,
    "point_failed": false
   },
@@ -327,13 +327,13 @@
    "layers": [
     "https://mdpgis.mdp.state.md.us/arcgis/rest/services/PlanningCadastre/Place_Areas_GC/MapServer/2"
    ],
-   "fetched": "2026-12-26",
+   "fetched": "2026-12-28",
    "point_queries": 0,
    "point_failed": false
   },
   "howard": {
    "planned": 1414,
-   "upzone": 113,
+   "upzone": 121,
    "pending": 0,
    "rows": 1414,
    "src": "HoCo By Design (2023) character area",
@@ -341,21 +341,21 @@
    "layers": [
     "https://services1.arcgis.com/67LSIn5CxTeTDnwV/arcgis/rest/services/FLUM_ExportFeatures/FeatureServer/0"
    ],
-   "fetched": "2026-12-26",
-   "point_queries": 0,
+   "fetched": "2026-12-28",
+   "point_queries": 249,
    "point_failed": false
   },
   "somerset": {
-   "planned": 704,
+   "planned": 702,
    "upzone": 0,
    "pending": 0,
-   "rows": 704,
+   "rows": 702,
    "src": "MDP Growth & Conservation place-area model (no adopted-plan layer published by the county)",
    "model_only": true,
    "layers": [
     "https://mdpgis.mdp.state.md.us/arcgis/rest/services/PlanningCadastre/Place_Areas_GC/MapServer/2"
    ],
-   "fetched": "2026-12-26",
+   "fetched": "2026-12-28",
    "point_queries": 0,
    "point_failed": false
   }
