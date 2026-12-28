@@ -1,0 +1,123 @@
+{
+ "account": "1905042836",
+ "estates": [
+  {
+   "estate_number": "16923",
+   "status": "ARCHIVED",
+   "type": "SE",
+   "date_opened": "12/11/2014",
+   "date_closed": "06/18/2015",
+   "decedent": "DEBORAH ANN FULKS",
+   "date_of_death": "11/6/2014",
+   "date_of_filing": "12/11/2014",
+   "will": "NO WILL",
+   "aliases": "",
+   "attorney": "MICHAEL V. DAVIS, ESQ. [P.O.BOX 151, LEONARDTOWN, MD 20650]",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "KENNETH A. FULKS",
+     "address": "30160 OLD GOLDEN BEACH RO, MECHANICSVILLE, MD 20659"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "12/11/2014",
+     "n": 1,
+     "code": "1103",
+     "desc": "SMALL ESTATE PETITION FOR ADMINISTRATION",
+     "pages": 6
+    },
+    {
+     "filed": "12/11/2014",
+     "n": 2,
+     "code": "1115",
+     "desc": "BOND OF PERSONAL REPRESENTATIVE",
+     "pages": 3
+    },
+    {
+     "filed": "12/11/2014",
+     "n": 3,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "12/11/2014",
+     "n": 4,
+     "code": "1101",
+     "desc": "WAIVER OF NOTICE",
+     "pages": 1
+    },
+    {
+     "filed": "12/11/2014",
+     "n": 5,
+     "code": "1109",
+     "desc": "SMALL ESTATE NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS",
+     "pages": 3
+    },
+    {
+     "filed": "12/11/2014",
+     "n": 6,
+     "code": "1108",
+     "desc": "ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "12/11/2014",
+     "n": 7,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "12/12/2014",
+     "n": 8,
+     "code": "1407",
+     "desc": "REGISTER OF WILLS CERTIFICATE OF SERVICE OF NOTICE OF APPOINTMENT (SMALL ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "12/22/2014",
+     "n": 9,
+     "code": "1402",
+     "desc": "CERTIFICATE OF PUBLICATION (SMALL ESTATE)",
+     "pages": 2
+    },
+    {
+     "filed": "02/09/2015",
+     "n": 10,
+     "code": "1244",
+     "desc": "POST DEATH AGREEMENT FILED BY KENNETH A. FULKS AND CANDIE ANN BLANKENSHIP",
+     "pages": 2
+    },
+    {
+     "filed": "12/02/2016",
+     "n": 11,
+     "code": "1505",
+     "desc": "DOCUMENT DISPOSAL ACTION",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2016-12-02",
+   "interested_persons": [
+    {
+     "name": "KENNETH A. FULKS",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 35,
+   "probate_age_days": 189,
+   "days_since_last_docket": 3678,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-28",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1946949945",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1946949945",
+   "title_class": "UNKNOWN",
+   "title_class_label": "Estate status 'ARCHIVED'",
+   "decedent_searched": "DEBORAH A FULKS"
+  }
+ ]
+}

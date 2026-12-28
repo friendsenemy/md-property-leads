@@ -3292,6 +3292,15 @@
    "results": 9,
    "status": "CLOSED"
   },
+  "CHARLES C GRIGG SR|1982-06-27": {
+   "accounts": [
+    "1905008964"
+   ],
+   "checked": "2026-12-28",
+   "dod": "1982-06-27",
+   "results": 2,
+   "status": "NONE FOUND"
+  },
   "CHARLES C VINSON|2009-01-26": {
    "accounts": [
     "0906093272"
@@ -4920,6 +4929,20 @@
    "dod": "2007-03-19",
    "results": 3,
    "status": "NONE FOUND"
+  },
+  "DEBORAH A FULKS|2014-11-06": {
+   "accounts": [
+    "1905042836"
+   ],
+   "checked": "2026-12-28",
+   "county": "St. Mary's",
+   "dod": "2014-11-06",
+   "estate_number": "16923",
+   "record_ids": [
+    "1946949945"
+   ],
+   "results": 1,
+   "status": "ARCHIVED"
   },
   "DEBORAH A GOLWAY|2006-03-16": {
    "accounts": [
@@ -10062,6 +10085,20 @@
    "estate_number": "16996",
    "record_ids": [
     "1937498661"
+   ],
+   "results": 1,
+   "status": "ARCHIVED"
+  },
+  "JAMES E SHUBROOKS|2011-02-16": {
+   "accounts": [
+    "1908043140"
+   ],
+   "checked": "2026-12-28",
+   "county": "St. Mary's",
+   "dod": "2011-02-16",
+   "estate_number": "16996",
+   "record_ids": [
+    "1946950616"
    ],
    "results": 1,
    "status": "ARCHIVED"
@@ -15985,6 +16022,15 @@
    "results": 0,
    "status": "NONE FOUND"
   },
+  "MARION C JOY JR|1992-06-09": {
+   "accounts": [
+    "1906009751"
+   ],
+   "checked": "2026-12-28",
+   "dod": "1992-06-09",
+   "results": 3,
+   "status": "NONE FOUND"
+  },
   "MARION J WILKERSON JR|2003-09-17": {
    "accounts": [
     "0501137301"
@@ -16392,6 +16438,20 @@
    "dod": "2011-04-29",
    "results": 10,
    "status": "NONE FOUND"
+  },
+  "MARY ANNETTE HANCOCK|2002-04-15": {
+   "accounts": [
+    "1906045723"
+   ],
+   "checked": "2026-12-28",
+   "county": "St. Mary's",
+   "dod": "2002-04-15",
+   "estate_number": "10946",
+   "record_ids": [
+    "1946940660"
+   ],
+   "results": 11,
+   "status": "CLOSED"
   },
   "MARY BERNADETTE RALEY|2006-12-07": {
    "accounts": [
@@ -16817,6 +16877,15 @@
    "results": 6,
    "status": "CLOSED"
   },
+  "MARY J SWIFT|1989-02-19": {
+   "accounts": [
+    "1908060835"
+   ],
+   "checked": "2026-12-28",
+   "dod": "1989-02-19",
+   "results": 8,
+   "status": "NONE FOUND"
+  },
   "MARY JANE BOSWELL|1996-07-27": {
    "accounts": [
     "0501194143"
@@ -17063,6 +17132,15 @@
    "checked": "2026-12-10",
    "dod": "1992-07-13",
    "results": 0,
+   "status": "NONE FOUND"
+  },
+  "MARY RACHELLE FRANTZ|1995-07-22": {
+   "accounts": [
+    "1906010911"
+   ],
+   "checked": "2026-12-28",
+   "dod": "1995-07-22",
+   "results": 3,
    "status": "NONE FOUND"
   },
   "MATILDA DUCKETT|2011-01-11": {
@@ -17413,6 +17491,15 @@
    ],
    "results": 5,
    "status": "CLOSED"
+  },
+  "MICHAEL ALLEN CARPENTER|1997-02-22": {
+   "accounts": [
+    "1905050049"
+   ],
+   "checked": "2026-12-28",
+   "dod": "1997-02-22",
+   "results": 3,
+   "status": "NONE FOUND"
   },
   "MICHAEL ALLEN PILKERTON|2008-05-22": {
    "accounts": [
@@ -18693,6 +18780,15 @@
    "results": 0,
    "status": "NONE FOUND"
   },
+  "PATRICIA A MORRIS|1998-09-07": {
+   "accounts": [
+    "1901016180"
+   ],
+   "checked": "2026-12-28",
+   "dod": "1998-09-07",
+   "results": 16,
+   "status": "NONE FOUND"
+  },
   "PATRICIA A PITTS|2010-09-19": {
    "accounts": [
     "0906113273"
@@ -19209,6 +19305,15 @@
    "results": 5,
    "status": "NONE FOUND"
   },
+  "PAUL MAYOR|2003-01-21": {
+   "accounts": [
+    "1908031290"
+   ],
+   "checked": "2026-12-28",
+   "dod": "2003-01-21",
+   "results": 0,
+   "status": "NONE FOUND"
+  },
   "PAUL R LONG|2007-12-01": {
    "accounts": [
     "1903039188"
@@ -19424,6 +19529,20 @@
    ],
    "results": 1,
    "status": "ARCHIVED"
+  },
+  "PETER R WOODBURN JR|1998-02-17": {
+   "accounts": [
+    "1903044882"
+   ],
+   "checked": "2026-12-28",
+   "county": "St. Mary's",
+   "dod": "1998-02-17",
+   "estate_number": "9298",
+   "record_ids": [
+    "1946948145"
+   ],
+   "results": 1,
+   "status": "CLOSED"
   },
   "PETER W BULKA|1998-01-18": {
    "accounts": [
@@ -19730,6 +19849,34 @@
     "1914509707"
    ],
    "results": 3,
+   "status": "CLOSED"
+  },
+  "RALPH I BUTLER JR|2003-08-21": {
+   "accounts": [
+    "1903023621"
+   ],
+   "checked": "2026-12-28",
+   "county": "St. Mary's",
+   "dod": "2003-08-21",
+   "estate_number": "11642",
+   "record_ids": [
+    "1946944695"
+   ],
+   "results": 7,
+   "status": "CLOSED"
+  },
+  "RALPH L LONG|2009-09-14": {
+   "accounts": [
+    "1906043623"
+   ],
+   "checked": "2026-12-28",
+   "county": "Washington",
+   "dod": "2009-09-14",
+   "estate_number": "64379",
+   "record_ids": [
+    "1947036837"
+   ],
+   "results": 10,
    "status": "CLOSED"
   },
   "RALPH L SHORBACK|2005-07-10": {
@@ -20176,6 +20323,20 @@
    "results": 0,
    "status": "NONE FOUND"
   },
+  "RENEE EUGENIA THOMAS|2012-12-04": {
+   "accounts": [
+    "1901017136"
+   ],
+   "checked": "2026-12-28",
+   "county": "Baltimore",
+   "dod": "2012-12-04",
+   "estate_number": "171411",
+   "record_ids": [
+    "1946135890"
+   ],
+   "results": 2,
+   "status": "CLOSED"
+  },
   "RENEE L SMITH|2014-01-22": {
    "accounts": [
     "0910015693"
@@ -20268,6 +20429,15 @@
    "results": 1,
    "status": "CLOSED"
   },
+  "RICHARD ALLEN DEAN|1996-04-16": {
+   "accounts": [
+    "1907037074"
+   ],
+   "checked": "2026-12-28",
+   "dod": "1996-04-16",
+   "results": 16,
+   "status": "NONE FOUND"
+  },
   "RICHARD C ARNOLD|2004-01-12": {
    "accounts": [
     "0502002256"
@@ -20280,6 +20450,20 @@
     "1930224603"
    ],
    "results": 10,
+   "status": "CLOSED"
+  },
+  "RICHARD C DAY|2014-05-05": {
+   "accounts": [
+    "1902004542"
+   ],
+   "checked": "2026-12-28",
+   "county": "St. Mary's",
+   "dod": "2014-05-05",
+   "estate_number": "16648",
+   "record_ids": [
+    "1946951734"
+   ],
+   "results": 19,
    "status": "CLOSED"
   },
   "RICHARD CLYDE SHOEMAKER|2014-06-02": {
@@ -20295,6 +20479,15 @@
    ],
    "results": 6,
    "status": "CLOSED"
+  },
+  "RICHARD DENNIS TIPPETT III|1990-01-01": {
+   "accounts": [
+    "1903041719"
+   ],
+   "checked": "2026-12-28",
+   "dod": "1990-01-01",
+   "results": 4,
+   "status": "NONE FOUND"
   },
   "RICHARD E DANIELS|1997-08-02": {
    "accounts": [
@@ -20566,6 +20759,15 @@
    "results": 1,
    "status": "CLOSED"
   },
+  "RICHARD S LEIGHTON|1985-08-26": {
+   "accounts": [
+    "1908029105"
+   ],
+   "checked": "2026-12-28",
+   "dod": "1985-08-26",
+   "results": 1,
+   "status": "NONE FOUND"
+  },
   "RICHARD SLATER COMBS|2000-03-26": {
    "accounts": [
     "1904015711"
@@ -20742,6 +20944,20 @@
    "results": 5,
    "status": "CLOSED"
   },
+  "ROBERT A GUY JR|2012-02-13": {
+   "accounts": [
+    "1905009197"
+   ],
+   "checked": "2026-12-28",
+   "county": "St. Mary's",
+   "dod": "2012-02-13",
+   "estate_number": "15525",
+   "record_ids": [
+    "1946949438"
+   ],
+   "results": 17,
+   "status": "CLOSED"
+  },
   "ROBERT A JR S BEAN|2004-05-14": {
    "accounts": [
     "1908129894"
@@ -20754,6 +20970,34 @@
     "1942357664"
    ],
    "results": 11,
+   "status": "CLOSED"
+  },
+  "ROBERT ALLEN SYDNOR|1999-02-11": {
+   "accounts": [
+    "1904031938"
+   ],
+   "checked": "2026-12-28",
+   "county": "Baltimore City",
+   "dod": "1999-02-11",
+   "estate_number": "102084",
+   "record_ids": [
+    "1947206014"
+   ],
+   "results": 1,
+   "status": "CLOSED"
+  },
+  "ROBERT ALOYSIUS GUY|1994-01-19": {
+   "accounts": [
+    "1903033562"
+   ],
+   "checked": "2026-12-28",
+   "county": "St. Mary's",
+   "dod": "1994-01-19",
+   "estate_number": "14626",
+   "record_ids": [
+    "1946954685"
+   ],
+   "results": 17,
    "status": "CLOSED"
   },
   "ROBERT B BARRICK|2006-05-22": {
@@ -20793,6 +21037,15 @@
    ],
    "results": 7,
    "status": "CLOSED"
+  },
+  "ROBERT B WIMBERLY|1989-06-03": {
+   "accounts": [
+    "1901020307"
+   ],
+   "checked": "2026-12-28",
+   "dod": "1989-06-03",
+   "results": 1,
+   "status": "NONE FOUND"
   },
   "ROBERT C GRUBER|2012-03-04": {
    "accounts": [
@@ -21113,6 +21366,15 @@
    "checked": "2026-12-18",
    "dod": "2014-05-22",
    "results": 1,
+   "status": "NONE FOUND"
+  },
+  "ROBERT L BEAN|1993-12-29": {
+   "accounts": [
+    "1902016303"
+   ],
+   "checked": "2026-12-28",
+   "dod": "1993-12-29",
+   "results": 11,
    "status": "NONE FOUND"
   },
   "ROBERT L BOWLING|2014-02-11": {
@@ -22546,6 +22808,20 @@
    "results": 2,
    "status": "CLOSED"
   },
+  "SARA A NEILL|2003-02-17": {
+   "accounts": [
+    "1905037409"
+   ],
+   "checked": "2026-12-28",
+   "county": "Baltimore",
+   "dod": "2003-02-17",
+   "estate_number": "127326",
+   "record_ids": [
+    "1946245855"
+   ],
+   "results": 1,
+   "status": "CLOSED"
+  },
   "SARAH A HASSAY|2012-12-16": {
    "accounts": [
     "1906013821"
@@ -22718,6 +22994,15 @@
    "results": 1,
    "status": "CLOSED"
   },
+  "SHARON L YOUNG|1998-07-25": {
+   "accounts": [
+    "1904029887"
+   ],
+   "checked": "2026-12-28",
+   "dod": "1998-07-25",
+   "results": 3,
+   "status": "NONE FOUND"
+  },
   "SHEILA M HARRIS|2005-07-12": {
    "accounts": [
     "0503079708"
@@ -22859,6 +23144,20 @@
     "1944022543"
    ],
    "results": 16,
+   "status": "CLOSED"
+  },
+  "SHIRLEY M GROSS|2012-09-08": {
+   "accounts": [
+    "1906055362"
+   ],
+   "checked": "2026-12-28",
+   "county": "Prince George's",
+   "dod": "2012-09-08",
+   "estate_number": "92212",
+   "record_ids": [
+    "1946888664"
+   ],
+   "results": 9,
    "status": "CLOSED"
   },
   "SHIRLEY M MACKALL|2005-01-13": {
@@ -23121,6 +23420,20 @@
    "estate_number": "12694",
    "record_ids": [
     "1944679002"
+   ],
+   "results": 2,
+   "status": "CLOSED"
+  },
+  "STEPHEN W DICKINSON JR|1998-08-01": {
+   "accounts": [
+    "1904030796"
+   ],
+   "checked": "2026-12-28",
+   "county": "Charles",
+   "dod": "1998-08-01",
+   "estate_number": "11559",
+   "record_ids": [
+    "1946383409"
    ],
    "results": 2,
    "status": "CLOSED"
@@ -23706,6 +24019,20 @@
    "results": 7,
    "status": "CLOSED"
   },
+  "THOMAS E SHEPHERD|1997-05-03": {
+   "accounts": [
+    "1906029531"
+   ],
+   "checked": "2026-12-28",
+   "county": "St. Mary's",
+   "dod": "1997-05-03",
+   "estate_number": "8999",
+   "record_ids": [
+    "1946940001"
+   ],
+   "results": 5,
+   "status": "CLOSED"
+  },
   "THOMAS E WENK|2014-12-01": {
    "accounts": [
     "0904008448"
@@ -23783,6 +24110,20 @@
     "1924592909"
    ],
    "results": 7,
+   "status": "CLOSED"
+  },
+  "THOMAS GEORGE HODGES|2011-10-17": {
+   "accounts": [
+    "1907033834"
+   ],
+   "checked": "2026-12-28",
+   "county": "St. Mary's",
+   "dod": "2011-10-17",
+   "estate_number": "15396",
+   "record_ids": [
+    "1946945575"
+   ],
+   "results": 10,
    "status": "CLOSED"
   },
   "THOMAS H EWELL JR|2008-03-15": {
@@ -24246,6 +24587,15 @@
    "checked": "2026-12-07",
    "dod": "2001-04-17",
    "results": 6,
+   "status": "NONE FOUND"
+  },
+  "VERNARD R HARDEN|2012-08-08": {
+   "accounts": [
+    "1901010476"
+   ],
+   "checked": "2026-12-28",
+   "dod": "2012-08-08",
+   "results": 0,
    "status": "NONE FOUND"
   },
   "VERONICA LEE JONES|1997-06-11": {
@@ -25692,5 +26042,5 @@
    "status": "NONE FOUND"
   }
  },
- "updated": "2026-12-27"
+ "updated": "2026-12-28"
 }

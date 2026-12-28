@@ -1,0 +1,130 @@
+{
+ "account": "1904030796",
+ "estates": [
+  {
+   "estate_number": "11559",
+   "status": "CLOSED",
+   "type": "SE",
+   "date_opened": "02/05/1999",
+   "date_closed": "",
+   "decedent": "STEPHEN WOODSON DICKINSON",
+   "date_of_death": "8/1/1998",
+   "date_of_filing": "02/05/1999",
+   "will": "UNPROBATED",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "BETTY KELLER BERRY",
+     "address": "39316 PERSIMMON CREEK RD, MECHANICSVILLE, MD 20659"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "02/05/1999",
+     "n": 1,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED MARCH 28, 1980 FILED FOR RECORD ONLY - NOT PROBATED",
+     "pages": 6
+    },
+    {
+     "filed": "02/05/1999",
+     "n": 2,
+     "code": "1103",
+     "desc": "SMALL ESTATE PETITION FOR ADMINISTRATION",
+     "pages": 3
+    },
+    {
+     "filed": "02/05/1998",
+     "n": 3,
+     "code": "1108",
+     "desc": "ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "02/05/1999",
+     "n": 4,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "02/05/1999",
+     "n": 5,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "02/05/1999",
+     "n": 6,
+     "code": "1107",
+     "desc": "LETTER OF ADMINISTRATION OF SMALL ESTATE - NO. OF LETTERS ISSUED-1",
+     "pages": 1
+    },
+    {
+     "filed": "02/05/1999",
+     "n": 7,
+     "code": "1336",
+     "desc": "RECEIPTS-SMALL ESTATE FEE PAID -#5328",
+     "pages": 1
+    },
+    {
+     "filed": "02/05/1999",
+     "n": 8,
+     "code": "1329",
+     "desc": "DOCUMENTATION FOR SMALL ESTATE",
+     "pages": 3
+    },
+    {
+     "filed": "04/25/2006",
+     "n": 9,
+     "code": "1137",
+     "desc": "AMENDED SCHEDULE B (SMALL ESTATE)",
+     "pages": 3
+    },
+    {
+     "filed": "04/25/2006",
+     "n": 10,
+     "code": "1107",
+     "desc": "LETTER OF ADMINISTRATION OF SMALL ESTATE -",
+     "pages": 1
+    },
+    {
+     "filed": "04/25/2006",
+     "n": 11,
+     "code": "1336",
+     "desc": "RECEIPTS  #18123",
+     "pages": 1
+    },
+    {
+     "filed": "04/25/2006",
+     "n": 12,
+     "code": "1335",
+     "desc": "CHARGE SHEETS",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2006-04-25",
+   "interested_persons": [
+    {
+     "name": "BETTY KELLER BERRY",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 188,
+   "probate_age_days": 10188,
+   "days_since_last_docket": 7552,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-28",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1946383409",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1946383409",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "STEPHEN W DICKINSON JR"
+  }
+ ]
+}

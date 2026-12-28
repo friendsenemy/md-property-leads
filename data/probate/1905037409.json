@@ -1,0 +1,137 @@
+{
+ "account": "1905037409",
+ "estates": [
+  {
+   "estate_number": "127326",
+   "status": "CLOSED",
+   "type": "MA",
+   "date_opened": "10/31/2003",
+   "date_closed": "05/25/2004",
+   "decedent": "SARA ADAIR NEILL",
+   "date_of_death": "2/17/2003",
+   "date_of_filing": "10/31/2003",
+   "will": "PROBATED",
+   "aliases": "",
+   "attorney": "ARNOLD S KAPLAN [1001 LIGHT ST, BALTIMORE MD 21230]",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "CARL L SUHRSTEDT",
+     "address": "310 SEMINOLE AVE, CATONSVILLE, MD 21228"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "10/31/2003",
+     "n": 1,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED 02/24/82",
+     "pages": 1
+    },
+    {
+     "filed": "10/31/2003",
+     "n": 2,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE",
+     "pages": 3
+    },
+    {
+     "filed": "10/31/2003",
+     "n": 3,
+     "code": "1116",
+     "desc": "NOMINAL BOND OF PERSONAL REPRESENTATIVE",
+     "pages": 2
+    },
+    {
+     "filed": "10/31/2003",
+     "n": 4,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "10/31/2003",
+     "n": 5,
+     "code": "1114",
+     "desc": "NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS - DAILY RECORD",
+     "pages": 1
+    },
+    {
+     "filed": "10/31/2003",
+     "n": 6,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER",
+     "pages": 1
+    },
+    {
+     "filed": "10/31/2003",
+     "n": 7,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "11/19/2003",
+     "n": 8,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "12/19/2003",
+     "n": 9,
+     "code": "1141",
+     "desc": "ELECTION OF PERSONAL REPRESENTATIVE FOR MODIFIED ADMINISTRATION",
+     "pages": 1
+    },
+    {
+     "filed": "12/19/2003",
+     "n": 10,
+     "code": "1142",
+     "desc": "CONSENT TO ELECTION FOR MODIFIED ADMINSTRATION",
+     "pages": 1
+    },
+    {
+     "filed": "05/25/2004",
+     "n": 11,
+     "code": "1143",
+     "desc": "FINAL REPORT UNDER MODIFIED ADMINISTRATION",
+     "pages": 7
+    },
+    {
+     "filed": "05/25/2004",
+     "n": 12,
+     "code": "1144",
+     "desc": "CERTIFICATE OF SERVICE OF FINAL REPORT UNDER MODIFIED ADMINISTRATION",
+     "pages": 1
+    },
+    {
+     "filed": "05/25/2004",
+     "n": 13,
+     "code": "1436",
+     "desc": "REGISTER'S NOTICE OF CLOSING OF MODIFIED ADMINISTRATION",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2004-05-25",
+   "interested_persons": [
+    {
+     "name": "CARL L SUHRSTEDT",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 256,
+   "probate_age_days": 207,
+   "days_since_last_docket": 8252,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-28",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1946245855",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1946245855",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "SARA A NEILL"
+  }
+ ]
+}
