@@ -1,0 +1,81 @@
+{
+ "account": "0908065462",
+ "estates": [
+  {
+   "estate_number": "80233",
+   "status": "CLOSED",
+   "type": "SE",
+   "date_opened": "10/02/2012",
+   "date_closed": "10/09/2012",
+   "decedent": "BRENDA MAE WALLS",
+   "date_of_death": "8/1/2012",
+   "date_of_filing": "10/02/2012",
+   "will": "NO WILL",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "BRIAN  WALLS",
+     "address": "50 GLEN RIDGE ROAD, #A4, GLEN BURNIE, MD 21061-2952"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "10/02/2012",
+     "n": 1,
+     "code": "1103",
+     "desc": "SMALL ESTATE PETITION FOR ADMINISTRATION WITH ATTACHMENT",
+     "pages": 4
+    },
+    {
+     "filed": "10/02/2012",
+     "n": 2,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "10/02/2012",
+     "n": 3,
+     "code": "1108",
+     "desc": "ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "10/02/2012",
+     "n": 4,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "10/09/2012",
+     "n": 5,
+     "code": "1370",
+     "desc": "ACKNOWLEDGEMENT OF RESPONSIBILITIES",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2012-10-09",
+   "interested_persons": [
+    {
+     "name": "BRIAN WALLS",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 62,
+   "probate_age_days": 7,
+   "days_since_last_docket": 5194,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-29",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1946699382",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1946699382",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "BRENDA M WALLS"
+  }
+ ]
+}
