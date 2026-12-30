@@ -1,0 +1,144 @@
+{
+ "account": "020390612598750",
+ "estates": [
+  {
+   "estate_number": "49641",
+   "status": "CLOSED",
+   "type": "RE",
+   "date_opened": "03/13/2002",
+   "date_closed": "04/01/2003",
+   "decedent": "ARVIL O HARTMAN",
+   "date_of_death": "11/20/2001",
+   "date_of_filing": "03/13/2002",
+   "will": "PROBATED",
+   "aliases": "",
+   "attorney": "MICHAEL  DEMYAN [20 CRAIN HWY SW, GLEN BURNIE, MD 21061]",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "LORRAINE E HUFFMAN",
+     "address": "8047 JUMPERS HOLE ROAD, PASADENA, MD 21122"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "03/13/2002",
+     "n": 1,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED 9/24/97",
+     "pages": 3
+    },
+    {
+     "filed": "03/13/2002",
+     "n": 2,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE",
+     "pages": 3
+    },
+    {
+     "filed": "03/13/2002",
+     "n": 3,
+     "code": "1116",
+     "desc": "NOMINAL BOND OF PERSONAL REPRESENTATIVE",
+     "pages": 2
+    },
+    {
+     "filed": "03/13/2002",
+     "n": 4,
+     "code": "1114",
+     "desc": "NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS",
+     "pages": 1
+    },
+    {
+     "filed": "03/13/2002",
+     "n": 5,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER",
+     "pages": 1
+    },
+    {
+     "filed": "04/11/2002",
+     "n": 7,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "06/28/2002",
+     "n": 8,
+     "code": "1404",
+     "desc": "PAST DUE NOTICE ISSUED FOR FAILURE TO SUBMIT INFORMATION REPORT AND INVENTORY (JME)",
+     "pages": 1
+    },
+    {
+     "filed": "08/13/2002",
+     "n": 10,
+     "code": "1124",
+     "desc": "INFORMATION REPORT(KE)",
+     "pages": 3
+    },
+    {
+     "filed": "08/13/2002",
+     "n": 11,
+     "code": "1122",
+     "desc": "INVENTORY ($226,358.50)KE",
+     "pages": 11
+    },
+    {
+     "filed": "12/19/2002",
+     "n": 12,
+     "code": "1404",
+     "desc": "PAST DUE NOTICE ISSUED FOR FAILURE TO SUBMIT ACCOUNT (BE)",
+     "pages": 1
+    },
+    {
+     "filed": "02/27/2003",
+     "n": 14,
+     "code": "1275",
+     "desc": "REGISTER OF WILLS' CERTIFICATION OF MARYLAND ESTATE TAX RETURN - MET RECEIVED FEBRUARY 27, 2003 , WITH ATTACHMENT SCHEDULE A , AMOUNT OF INHERITANCE TAX PAID AS CERTIFIED ON RETURN $ 0.00 (LCR)",
+     "pages": 1
+    },
+    {
+     "filed": "03/28/2003",
+     "n": 15,
+     "code": "1245",
+     "desc": "PETITION FOR PERSONAL REPRESENTATIVE'S COMMISSIONS (DW), PASSED BY ORDER OF COURT ON 4/1/03",
+     "pages": 4
+    },
+    {
+     "filed": "03/28/2003",
+     "n": 16,
+     "code": "1385",
+     "desc": "FIRST & FINAL ACCOUNT $231,203.55 (DW)",
+     "pages": 3
+    },
+    {
+     "filed": "04/01/2003",
+     "n": 17,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING FINAL ACCOUNT (DATED 4/1/2003)  5 COPIES MAILED",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2003-04-01",
+   "interested_persons": [
+    {
+     "name": "LORRAINE E HUFFMAN",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 113,
+   "probate_age_days": 384,
+   "days_since_last_docket": 8674,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-30",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1947525220",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1947525220",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "ARVIL O HARTMAN"
+  }
+ ]
+}
