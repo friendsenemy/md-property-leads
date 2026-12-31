@@ -113,8 +113,9 @@ const MyLeadsApp = {
         if (st) s = s.replace(/[,\s]+[A-Z]{2}\.?$/, "");
         const seg = s.split(",").map((x) => x.trim()).filter((x) => x && !/^(unit|apt|#|[\d.]+ ac)/i.test(x));
         const k = String(id || "").replace(/^0+/, ""), inCity = !st && /^3\d{6}/.test(k);
-        // 9-10 digits = county code + account; 11-13 digits = Baltimore County (with or without its 04)
-        const slug = /^\d{9}$/.test(k) ? this.COUNTY["0" + k[0]] : /^\d{10}$/.test(k) ? this.COUNTY[k.slice(0, 2)] : /^(\d{11,12}|4\d{12})$/.test(k) ? "baltimore-county" : "";
+        // Only name a county when the ID is unambiguous: 16-24 = county code; 11-13 digits = Baltimore County.
+        // Shorter IDs can be a county code or a Baltimore County district, so leave the county out.
+        const slug = /^(1[6-9]|2[0-4])\d{8}$/.test(k) ? this.COUNTY[k.slice(0, 2)] : /^(\d{11,12}|4\d{12})$/.test(k) ? "baltimore-county" : "";
         const county = slug ? slug.replace(/-s$/, "'s").replace(/-/g, " ").replace(/\b[a-z]/g, (c) => c.toUpperCase()).replace(/'S$/, "'s").replace(/ County$/, "") + " County" : "";
         const city = inCity ? "Baltimore" : seg.slice(1).join(", ") || (zip || st ? "" : county);
         return { text: [seg[0], city, `${st || "MD"} ${zip}`.trim()].filter(Boolean).join(", ") };
