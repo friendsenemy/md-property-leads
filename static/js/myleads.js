@@ -101,6 +101,35 @@ const MyLeadsApp = {
         for (const r of rows) { const m = /^FOLLOW UP: (\d{4}-\d{2}-\d{2})/.exec((r.notes || "").trim()); if (m) return m[1]; }
         return "";
     },
+    /* Address parts out of a hand-typed label ("3630 Sylvan Dr, Gwynn Oak 21207 (Thomas) - GO"),
+       so every lead gets Google Earth / Zillow links, not only the ones with a full research card. */
+    leadAddr(label, id) {
+        let s = String(label || "").replace(/^\d{8,}\s+/, "").split(/\s*(?:\u2014|\(|\s-\s|\s\+\s)/)[0].trim();
+        s = s.replace(/^(\d+[A-Z]?)\s*(?:&|and)\s*\d+[A-Z]?\s+/i, "$1 ");
+        if (/^[\d.]+\s*ac/i.test(s) || !/^(\d+[A-Z]?\s+\S+\s+\S|[A-Z][\w .']+ (Rd|Ave|St|Dr|Ln|Ct|Blvd|Way|Pl|Ter|Cir)\b,)/i.test(s)) return null;
+        const zip = (/\b(\d{5})\s*$/.exec(s) || [])[1] || (/\b(2[012]\d{3})\b(?!.*\b2[012]\d{3}\b)/.exec(s.replace(/^\d+/, "")) || [])[1] || "";
+        s = s.replace(/^(\d+[A-Z]?\s.*?|\D.*?)[,\s]+\d{5}\s*$/, "$1");
+        const st = (/[,\s](MD|VA|PA|WV|DE|DC|NC|MO|WA|CA)\.?$/.exec(s) || [])[1] || "";
+        if (st) s = s.replace(/[,\s]+[A-Z]{2}\.?$/, "");
+        const seg = s.split(",").map((x) => x.trim()).filter((x) => x && !/^(unit|apt|#|[\d.]+ ac)/i.test(x));
+        const k = String(id || "").replace(/^0+/, ""), inCity = !st && /^3\d{6}/.test(k);
+        // 9-10 digits = county code + account; 11-13 digits = Baltimore County (with or without its 04)
+        const slug = /^\d{9}$/.test(k) ? this.COUNTY["0" + k[0]] : /^\d{10}$/.test(k) ? this.COUNTY[k.slice(0, 2)] : /^(\d{11,12}|4\d{12})$/.test(k) ? "baltimore-county" : "";
+        const county = slug ? slug.replace(/-s$/, "'s").replace(/-/g, " ").replace(/\b[a-z]/g, (c) => c.toUpperCase()).replace(/'S$/, "'s").replace(/ County$/, "") + " County" : "";
+        const city = inCity ? "Baltimore" : seg.slice(1).join(", ") || (zip || st ? "" : county);
+        return { text: [seg[0], city, `${st || "MD"} ${zip}`.trim()].filter(Boolean).join(", ") };
+    },
+    linksRow(l) {
+        let a = null;
+        for (const r of [{ label: l.label, id: l.rows[0].id }, ...l.rows]) if ((a = this.leadAddr(r.label, l.rows[0].id))) break;
+        if (!a) return "";
+        const q = encodeURIComponent(a.text), slug = a.text.replace(/[^A-Za-z0-9 ]/g, "").trim().replace(/\s+/g, "-");
+        const link = (u, t) => `<a href="${this.esc(u)}" target="_blank" rel="noopener">${t} ↗</a>`;
+        return `<div class="aerial-links">${link("https://earth.google.com/web/search/" + q.replace(/%20/g, "+"), "Google Earth")}
+                ${link("https://www.google.com/maps/search/?api=1&query=" + q, "Google Maps")}
+                ${/^\d/.test(a.text) ? link(`https://www.zillow.com/homes/${slug}_rb/`, "Zillow") + link("https://www.redfin.com/search#query=" + q, "Redfin") : ""}
+                ${link(Aerial.sdatUrl(), "SDAT")}</div>`;
+    },
     today() { const d = new Date(); return new Date(d.getTime() - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10); },
     fuLabel(d) {
         if (!d) return "";
@@ -169,6 +198,7 @@ const MyLeadsApp = {
                 <div class="detail-row"><span class="label">In My Leads</span><span class="value">${l.inList ? "Yes" : "No"}${l.followUp ? ` · follow up <b>${this.esc(this.fuLabel(l.followUp))}</b>` : ""}</span></div>
                 <div class="detail-row"><span class="label">Found in</span><span class="value">${this.esc(l.tabs.map((t) => this.TAB_NAME[t] || t).join(" · "))}</span></div>
                 <div class="detail-row"><span class="label">Last touched</span><span class="value">${this.esc(SharedNotes.fmt(l.ts))} (${this.esc(this.ago(l.ts))}) by ${this.esc(l.who)}</span></div>
+                ${this.linksRow(l)}
                 ${canOpen ? `<div style="margin-top:10px"><button class="btn btn-primary" id="mlOpenCard">Open the full research card →</button></div>` : ""}
             </div>
             <div class="detail-section"><h3>Everything we've noted (${l.rows.length}, newest first)</h3>
