@@ -1,0 +1,109 @@
+{
+ "account": "020300013047500",
+ "estates": [
+  {
+   "estate_number": "117723",
+   "status": "CLOSED",
+   "type": "SE",
+   "date_opened": "03/20/2026",
+   "date_closed": "11/23/2026",
+   "decedent": "WILLARD CORNELIUS HARDESTY",
+   "date_of_death": "2/28/1994",
+   "date_of_filing": "03/20/2026",
+   "will": "NO WILL",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "WILLARD C HARDESTY SR",
+     "address": "2785 MARSHY POINT LN, PASADENA, MD 21122-3604"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "03/20/2026",
+     "n": 1,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED JANUARY 26, 1994 (FILED)",
+     "pages": 3
+    },
+    {
+     "filed": "03/20/2026",
+     "n": 2,
+     "code": "1103",
+     "desc": "SMALL ESTATE PETITION FOR ADMINISTRATION",
+     "pages": 6
+    },
+    {
+     "filed": "03/20/2026",
+     "n": 3,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "03/20/2026",
+     "n": 4,
+     "code": "1109",
+     "desc": "SMALL ESTATE NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS",
+     "pages": 1
+    },
+    {
+     "filed": "03/20/2026",
+     "n": 5,
+     "code": "1108",
+     "desc": "ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "03/20/2026",
+     "n": 6,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "03/20/2026",
+     "n": 7,
+     "code": "1370",
+     "desc": "ACKNOWLEDGEMENT OF RESPONSIBILITIES",
+     "pages": 1
+    },
+    {
+     "filed": "03/30/2026",
+     "n": 8,
+     "code": "1402",
+     "desc": "CERTIFICATE OF PUBLICATION (SMALL ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "04/10/2026",
+     "n": 9,
+     "code": "1407",
+     "desc": "REGISTER OF WILLS CERTIFICATE OF SERVICE OF NOTICE OF APPOINTMENT (SMALL ESTATE)",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2026-04-10",
+   "interested_persons": [
+    {
+     "name": "WILLARD C HARDESTY SR",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 11708,
+   "probate_age_days": 248,
+   "days_since_last_docket": 265,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-31",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1948066362",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1948066362",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "WILLARD C HARDESTY"
+  }
+ ]
+}

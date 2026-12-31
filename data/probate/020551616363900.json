@@ -1,0 +1,56 @@
+{
+ "account": "020551616363900",
+ "estates": [
+  {
+   "estate_number": "109011",
+   "status": "ARCHIVED",
+   "type": "UN",
+   "date_opened": "04/10/2023",
+   "date_closed": "04/10/2023",
+   "decedent": "HORACE KENNETH TROVATO",
+   "date_of_death": "1/22/1994",
+   "date_of_filing": "04/10/2023",
+   "will": "UNPROBATED",
+   "aliases": "HORACE K TROVATO",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [],
+   "docket": [
+    {
+     "filed": "04/10/2023",
+     "n": 1,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED JANUARY 07,",
+     "pages": 1990
+    },
+    {
+     "filed": "04/10/2023",
+     "n": 2,
+     "code": "1135",
+     "desc": "WILL - NO ESTATE",
+     "pages": 2
+    },
+    {
+     "filed": "11/15/2024",
+     "n": 3,
+     "code": "1505",
+     "desc": "DOCUMENT DISPOSAL ACTION",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2024-11-15",
+   "interested_persons": [],
+   "death_to_probate_days": 10670,
+   "probate_age_days": 0,
+   "days_since_last_docket": 776,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-31",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1948137789",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1948137789",
+   "title_class": "UNKNOWN",
+   "title_class_label": "Estate status 'ARCHIVED'",
+   "decedent_searched": "HORACE K TROVATO"
+  }
+ ]
+}

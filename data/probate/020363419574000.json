@@ -1,0 +1,151 @@
+{
+ "account": "020363419574000",
+ "estates": [
+  {
+   "estate_number": "120316",
+   "status": "CLOSED",
+   "type": "MA",
+   "date_opened": "04/08/2002",
+   "date_closed": "01/21/2003",
+   "decedent": "DAVID A. REITZ",
+   "date_of_death": "11/28/2001",
+   "date_of_filing": "04/08/2002",
+   "will": "PROBATED",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "DAVID A REITZ JR",
+     "address": "232 GARNETT RD., JOPPA, MD 21085"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "04/08/2002",
+     "n": 1,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED 05/02/89",
+     "pages": 2
+    },
+    {
+     "filed": "04/08/2002",
+     "n": 2,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE",
+     "pages": 3
+    },
+    {
+     "filed": "04/08/2002",
+     "n": 3,
+     "code": "1116",
+     "desc": "NOMINAL BOND OF PERSONAL REPRESENTATIVE",
+     "pages": 2
+    },
+    {
+     "filed": "04/08/2002",
+     "n": 4,
+     "code": "1114",
+     "desc": "NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS--DAILY RECORD",
+     "pages": 1
+    },
+    {
+     "filed": "04/08/2002",
+     "n": 5,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER",
+     "pages": 1
+    },
+    {
+     "filed": "04/08/2002",
+     "n": 6,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "04/08/2002",
+     "n": 7,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "04/08/2002",
+     "n": 8,
+     "code": "1101",
+     "desc": "WAIVER OF NOTICE",
+     "pages": 2
+    },
+    {
+     "filed": "04/08/2002",
+     "n": 9,
+     "code": "1141",
+     "desc": "ELECTION OF PERSONAL REPRESENTATIVE FOR MODIFIED ADMINISTRATION",
+     "pages": 2
+    },
+    {
+     "filed": "04/08/2002",
+     "n": 10,
+     "code": "1142",
+     "desc": "CONSENT TO ELECTION FOR MODIFIED ADMINSTRATION",
+     "pages": 2
+    },
+    {
+     "filed": "04/18/2002",
+     "n": 11,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "01/02/2003",
+     "n": 12,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR FINAL REPORT UNDER MODIFIED ADMINISTRATION",
+     "pages": 1
+    },
+    {
+     "filed": "01/21/2003",
+     "n": 13,
+     "code": "1143",
+     "desc": "FINAL REPORT UNDER MODIFIED ADMINISTRATION",
+     "pages": 5
+    },
+    {
+     "filed": "01/21/2003",
+     "n": 14,
+     "code": "1144",
+     "desc": "CERTIFICATE OF SERVICE OF FINAL REPORT UNDER MODIFIED ADMINISTRATION",
+     "pages": 1
+    },
+    {
+     "filed": "01/21/2003",
+     "n": 15,
+     "code": "1101",
+     "desc": "WAIVER OF NOTICE FILED 01/15/2003",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2003-01-21",
+   "interested_persons": [
+    {
+     "name": "DAVID A REITZ JR",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 131,
+   "probate_age_days": 288,
+   "days_since_last_docket": 8745,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-31",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1948234983",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1948234983",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "DAVID A REITZ"
+  }
+ ]
+}

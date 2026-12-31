@@ -1,0 +1,193 @@
+{
+ "account": "020100090046823",
+ "estates": [
+  {
+   "estate_number": "84779",
+   "status": "CLOSED",
+   "type": "RE",
+   "date_opened": "07/11/2014",
+   "date_closed": "04/09/2015",
+   "decedent": "EUGENE C POUNDS",
+   "date_of_death": "5/31/2014",
+   "date_of_filing": "07/11/2014",
+   "will": "PROBATED",
+   "aliases": "",
+   "attorney": "",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "EUGENE C POUNDS JR",
+     "address": "9611 MIDDLE RIDGE CT, BRANDYWINE, MD 20613"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "07/11/2014",
+     "n": 1,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED JUNE 24,",
+     "pages": 1993
+    },
+    {
+     "filed": "07/11/2014",
+     "n": 2,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE",
+     "pages": 3
+    },
+    {
+     "filed": "07/11/2014",
+     "n": 3,
+     "code": "1116",
+     "desc": "NOMINAL BOND OF PERSONAL REPRESENTATIVE",
+     "pages": 2
+    },
+    {
+     "filed": "07/11/2014",
+     "n": 4,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "07/11/2014",
+     "n": 5,
+     "code": "1114",
+     "desc": "NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS",
+     "pages": 1
+    },
+    {
+     "filed": "07/11/2014",
+     "n": 6,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER",
+     "pages": 1
+    },
+    {
+     "filed": "07/11/2014",
+     "n": 7,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "07/11/2014",
+     "n": 8,
+     "code": "1370",
+     "desc": "ACKNOWLEDGEMENT OF RESPONSIBILITIES",
+     "pages": 1
+    },
+    {
+     "filed": "08/04/2014",
+     "n": 9,
+     "code": "1380",
+     "desc": "REGISTER OF WILLS CERTIFICATE OF SERVICE OF NOTICE OF APPOINTMENT (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "08/04/2014",
+     "n": 10,
+     "code": "1246",
+     "desc": "RETURN RECEIPT FOR CERTIFIED/REGISTERED MAIL",
+     "pages": 2
+    },
+    {
+     "filed": "08/13/2014",
+     "n": 11,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION (REGULAR ESTATE)",
+     "pages": 2
+    },
+    {
+     "filed": "09/26/2014",
+     "n": 12,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INVENTORY",
+     "pages": 1
+    },
+    {
+     "filed": "10/17/2014",
+     "n": 13,
+     "code": "1122",
+     "desc": "INVENTORY (DKC)",
+     "pages": 5
+    },
+    {
+     "filed": "11/21/2014",
+     "n": 14,
+     "code": "1389",
+     "desc": "REGISTER OF WILLS AUDIT REQUEST",
+     "pages": 1
+    },
+    {
+     "filed": "12/29/2014",
+     "n": 15,
+     "code": "1328",
+     "desc": "REGISTER OF WILLS AUDIT REQUEST (SECOND)  (LCR)",
+     "pages": 1
+    },
+    {
+     "filed": "01/08/2015",
+     "n": 16,
+     "code": "1382",
+     "desc": "AMENDED INVENTORY (BE)",
+     "pages": 3
+    },
+    {
+     "filed": "03/09/2015",
+     "n": 17,
+     "code": "1385",
+     "desc": "FIRST AND FINAL ACCOUNT (BE)",
+     "pages": 2
+    },
+    {
+     "filed": "03/19/2015",
+     "n": 18,
+     "code": "1389",
+     "desc": "REGISTER OF WILLS AUDIT REQUEST (BE)",
+     "pages": 1
+    },
+    {
+     "filed": "04/08/2015",
+     "n": 19,
+     "code": "1104",
+     "desc": "AMENDED LIST OF INTERESTED PERSONS (LCR FOR BE)",
+     "pages": 1
+    },
+    {
+     "filed": "04/09/2015",
+     "n": 20,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING FIRST AND  FINAL ACCOUNT (DATED 4-09-2015)  (LCR)",
+     "pages": 1
+    },
+    {
+     "filed": "04/09/2015",
+     "n": 21,
+     "code": "1272",
+     "desc": "CERTIFICATE OF SERVICE OF REGISTER OF WILLS (DSC)",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2015-04-09",
+   "interested_persons": [
+    {
+     "name": "EUGENE C POUNDS JR",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 41,
+   "probate_age_days": 272,
+   "days_since_last_docket": 4284,
+   "foreign_proceeding": false,
+   "imported_at": "2026-12-31",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1948115948",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1948115948",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "EUGENE C POUNDS"
+  }
+ ]
+}
