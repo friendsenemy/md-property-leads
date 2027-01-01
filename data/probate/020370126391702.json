@@ -1,0 +1,1040 @@
+{
+ "account": "020370126391702",
+ "estates": [
+  {
+   "estate_number": "142600",
+   "status": "CLOSED",
+   "type": "RE",
+   "date_opened": "07/28/2009",
+   "date_closed": "01/15/2025",
+   "decedent": "JAMES THOMAS SANDY",
+   "date_of_death": "11/22/2006",
+   "date_of_filing": "02/02/2007",
+   "will": "PROBATED",
+   "aliases": "",
+   "attorney": "ANDREW I FURY [6931 HARFORD ROAD, BALTIMORE, MD 21234]",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "LOIS CHRISTINE BOTTI",
+     "address": "3801 SAGEMORE DR, MARLTON, NJ 08053-3931"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "02/02/2007",
+     "n": 1,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED 11/01/2006",
+     "pages": 4
+    },
+    {
+     "filed": "02/02/2007",
+     "n": 2,
+     "code": "1103",
+     "desc": "SMALL ESTATE PETITION FOR ADMINISTRATION",
+     "pages": 3
+    },
+    {
+     "filed": "02/02/2007",
+     "n": 3,
+     "code": "1106",
+     "desc": "APPOINTMENT OF RESIDENT AGENT(S)",
+     "pages": 1
+    },
+    {
+     "filed": "02/02/2007",
+     "n": 4,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 1
+    },
+    {
+     "filed": "02/02/2007",
+     "n": 5,
+     "code": "1108",
+     "desc": "ORDER APPOINTING PERSONAL REPRESENTATIVE OF A SMALL ESTATE",
+     "pages": 1
+    },
+    {
+     "filed": "02/21/2007",
+     "n": 6,
+     "code": "1128",
+     "desc": "CLAIM AGAINST DECEDENT'S ESTATE OMNIUM WORLDWIDE INC BANK ONE",
+     "pages": 2
+    },
+    {
+     "filed": "02/21/2007",
+     "n": 7,
+     "code": "1128",
+     "desc": "CLAIM AGAINST DECEDENT'S ESTATE OMNIUM WORLDWIDE INC HOUSE HOLD FINANCE CORP",
+     "pages": 2
+    },
+    {
+     "filed": "04/02/2007",
+     "n": 8,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INFORMATION REPORT",
+     "pages": 1
+    },
+    {
+     "filed": "04/23/2007",
+     "n": 9,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "04/30/2007",
+     "n": 10,
+     "code": "1128",
+     "desc": "CLAIM AGAINST DECEDENT'S ESTATE - AMERICAN EXPRESS",
+     "pages": 2
+    },
+    {
+     "filed": "07/28/2009",
+     "n": 11,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE",
+     "pages": 3
+    },
+    {
+     "filed": "07/28/2009",
+     "n": 12,
+     "code": "1116",
+     "desc": "NOMINAL BOND OF PERSONAL REPRESENTATIVE",
+     "pages": 2
+    },
+    {
+     "filed": "07/28/2009",
+     "n": 13,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS",
+     "pages": 5
+    },
+    {
+     "filed": "07/28/2009",
+     "n": 14,
+     "code": "1114",
+     "desc": "NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS-THE DAILY RECORD",
+     "pages": 1
+    },
+    {
+     "filed": "07/28/2009",
+     "n": 15,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER",
+     "pages": 1
+    },
+    {
+     "filed": "08/11/2009",
+     "n": 16,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION (REGULAR ESTATE) - DAILY RECORD",
+     "pages": 1
+    },
+    {
+     "filed": "09/29/2009",
+     "n": 17,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INVENTORY",
+     "pages": 1
+    },
+    {
+     "filed": "10/07/2009",
+     "n": 18,
+     "code": "1124",
+     "desc": "INFORMATION REPORT",
+     "pages": 2
+    },
+    {
+     "filed": "10/07/2009",
+     "n": 19,
+     "code": "1122",
+     "desc": "INVENTORY",
+     "pages": 2
+    },
+    {
+     "filed": "11/16/2009",
+     "n": 20,
+     "code": "1281",
+     "desc": "AUDIT MEMORANDUM ACCOUNT MUST BE REVISED PENDING CORRECTIONS",
+     "pages": 1
+    },
+    {
+     "filed": "11/20/2009",
+     "n": 21,
+     "code": "1307",
+     "desc": "REGISTER OF WILLS' MEMORANDUM REGARDING ADDRESS CORRECTION",
+     "pages": 1
+    },
+    {
+     "filed": "03/29/2010",
+     "n": 22,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "04/27/2010",
+     "n": 23,
+     "code": "1228",
+     "desc": "LETTER FOR EXTENSION OF TIME FOR FILING ACCOUNT GRANTED TO 05/28/2010",
+     "pages": 1
+    },
+    {
+     "filed": "06/01/2010",
+     "n": 24,
+     "code": "1281",
+     "desc": "AUDITOR'S  MEMORANDUM - NEED ORIGINAL SIGNATURE",
+     "pages": 1
+    },
+    {
+     "filed": "06/08/2010",
+     "n": 25,
+     "code": "1307",
+     "desc": "REGISTER OF WILLS' MEMORANDUM FROM DAYLE GIFFORD CONCERNING SPOUSAL ALLOWANCE IN ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "06/16/2010",
+     "n": 26,
+     "code": "1261",
+     "desc": "ORDER TO SHOW CAUSE WHY PERSONAL REPRESENTATIVE HAS NOT FILED ACCOUNTING - HEARING TUESDAY JULY 6.2010 AT9:30 A.M.",
+     "pages": 1
+    },
+    {
+     "filed": "06/21/2010",
+     "n": 27,
+     "code": "1223",
+     "desc": "SATISFACTION OF CLAIM OMNIUM WORLDWIDE INC ( HOUSEHOLD FINANCE )",
+     "pages": 2
+    },
+    {
+     "filed": "06/21/2010",
+     "n": 28,
+     "code": "1223",
+     "desc": "SATISFACTION OF CLAIM WEST ASSET MANAGEMENT FOR CHASE BANK USA NA ( BANK ONE )",
+     "pages": 3
+    },
+    {
+     "filed": "06/21/2010",
+     "n": 29,
+     "code": "1223",
+     "desc": "SATISFACTION OF CLAIM AMERICAN EXPRESS / ERI PAID IN ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "06/22/2010",
+     "n": 30,
+     "code": "1245",
+     "desc": "PETITION FOR PERSONAL REPRESENTATIVE'S COMMISSION",
+     "pages": 4
+    },
+    {
+     "filed": "06/22/2010",
+     "n": 31,
+     "code": "1245",
+     "desc": "PETITION FOR ATTORNEY'S FEE",
+     "pages": 32
+    },
+    {
+     "filed": "06/22/2010",
+     "n": 32,
+     "code": "1383",
+     "desc": "FIRST, NOT FINAL ACCOUNT",
+     "pages": 5
+    },
+    {
+     "filed": "06/22/2010",
+     "n": 33,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING PERSONAL REPRESENTATIVE'S COMMISSIONS",
+     "pages": 1
+    },
+    {
+     "filed": "06/22/2010",
+     "n": 34,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING ATTORNEY'S FEE",
+     "pages": 1
+    },
+    {
+     "filed": "06/22/2010",
+     "n": 35,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING FIRST, NOT FINAL ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "11/22/2010",
+     "n": 36,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "01/04/2011",
+     "n": 37,
+     "code": "1261",
+     "desc": "ORDER TO SHOW CAUSE ACCOUNT APPEAR 01/19/2011",
+     "pages": 1
+    },
+    {
+     "filed": "01/14/2011",
+     "n": 38,
+     "code": "1245",
+     "desc": "PETITION FOR PERSONAL REPRESENTATIVE'S COMMISSION",
+     "pages": 4
+    },
+    {
+     "filed": "01/14/2011",
+     "n": 39,
+     "code": "1245",
+     "desc": "PETITION FOR ATTORNEY'S FEE",
+     "pages": 3
+    },
+    {
+     "filed": "01/14/2011",
+     "n": 40,
+     "code": "1245",
+     "desc": "PETITION FOR ATTORNEY'S FEE",
+     "pages": 3
+    },
+    {
+     "filed": "01/14/2011",
+     "n": 41,
+     "code": "1245",
+     "desc": "PETITION FOR ATTORNEY'S FEE",
+     "pages": 3
+    },
+    {
+     "filed": "01/14/2011",
+     "n": 42,
+     "code": "1383",
+     "desc": "SECOND INTERIM ACCOUNT",
+     "pages": 4
+    },
+    {
+     "filed": "01/14/2011",
+     "n": 43,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING PR COMMISSIONS",
+     "pages": 1
+    },
+    {
+     "filed": "01/14/2011",
+     "n": 44,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING ATTYS FEES",
+     "pages": 2
+    },
+    {
+     "filed": "01/14/2011",
+     "n": 45,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING ATTYS FEES",
+     "pages": 2
+    },
+    {
+     "filed": "01/14/2011",
+     "n": 46,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING ATTYS FEES",
+     "pages": 2
+    },
+    {
+     "filed": "01/14/2011",
+     "n": 47,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING INTERIM ACCOUNT DATED 01/14/2011",
+     "pages": 1
+    },
+    {
+     "filed": "06/14/2011",
+     "n": 48,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "07/26/2011",
+     "n": 49,
+     "code": "1261",
+     "desc": "ORDER TO SHOW CAUSE WHY PERSONAL REPRESENTATIVE SHOULD NOT BE REMOVED FOR FAILURE TO  FILE 3RD ACCOUNT.  HEARING SCHEDULED FOR AUGUST 16, 2011.",
+     "pages": 2
+    },
+    {
+     "filed": "08/11/2011",
+     "n": 50,
+     "code": "1383",
+     "desc": "THIRD INTERIM ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "08/11/2011",
+     "n": 51,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING THE THIRD INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "01/12/2012",
+     "n": 52,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "02/09/2012",
+     "n": 53,
+     "code": "1228",
+     "desc": "LETTER FOR EXTENSION OF TIME FOR FILING ACCOUNT GRANTED TO 03/11/2012",
+     "pages": 1
+    },
+    {
+     "filed": "03/30/2012",
+     "n": 54,
+     "code": "1261",
+     "desc": "ORDER TO SHOW CAUSE ACCOUNT APPEAR 04/19/2012",
+     "pages": 2
+    },
+    {
+     "filed": "04/11/2012",
+     "n": 55,
+     "code": "1245",
+     "desc": "PETITION FOR PERSONAL REPRESENTATIVE'S COMMISSION",
+     "pages": 5
+    },
+    {
+     "filed": "04/11/2012",
+     "n": 56,
+     "code": "1383",
+     "desc": "FOURTH INTERIM ACCOUNT",
+     "pages": 13
+    },
+    {
+     "filed": "04/12/2012",
+     "n": 57,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING PR COMMISSIONS",
+     "pages": 1
+    },
+    {
+     "filed": "04/12/2012",
+     "n": 58,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING INTERIM ACCOUNT DATED 04/11/2012",
+     "pages": 1
+    },
+    {
+     "filed": "09/12/2012",
+     "n": 59,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "10/04/2012",
+     "n": 60,
+     "code": "1228",
+     "desc": "LETTER FOR EXTENSION OF TIME FOR FILING THE INTERIM ACCOUNT GRANTED UNTIL 11/12/2012",
+     "pages": 1
+    },
+    {
+     "filed": "11/07/2012",
+     "n": 61,
+     "code": "1233",
+     "desc": "COURT'S APPROVAL OF EXTENSION OF TIME TO 12/7/2012 FOR FILING ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "12/07/2012",
+     "n": 62,
+     "code": "1383",
+     "desc": "FIFTH INTERIM ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "12/10/2012",
+     "n": 63,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING INTERIM ACCOUNT DATED 12/07/2012",
+     "pages": 2
+    },
+    {
+     "filed": "05/13/2013",
+     "n": 64,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "06/14/2013",
+     "n": 65,
+     "code": "1383",
+     "desc": "SIXTH INTERIM ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "06/17/2013",
+     "n": 66,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING THE SIXTH INTERIM ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "10/08/2013",
+     "n": 67,
+     "code": "1245",
+     "desc": "PETITION FOR PERSONAL REPRESENTATIVE'S COMMISSION",
+     "pages": 5
+    },
+    {
+     "filed": "10/08/2013",
+     "n": 68,
+     "code": "1383",
+     "desc": "SEVENTH INTERIM ACCOUNT",
+     "pages": 5
+    },
+    {
+     "filed": "10/10/2013",
+     "n": 69,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING PR COMMISSIONS",
+     "pages": 3
+    },
+    {
+     "filed": "10/10/2013",
+     "n": 70,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING INTERIM ACCOUNT DATED 10/08/2013",
+     "pages": 2
+    },
+    {
+     "filed": "03/11/2014",
+     "n": 71,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "03/26/2014",
+     "n": 72,
+     "code": "1383",
+     "desc": "EIGHTH INTERIM ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "03/27/2014",
+     "n": 73,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING INTERIM ACCOUNT DATED 03/26/2014",
+     "pages": 2
+    },
+    {
+     "filed": "08/28/2014",
+     "n": 74,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "09/15/2014",
+     "n": 75,
+     "code": "1228",
+     "desc": "LETTER FOR EXTENSION OF TIME FOR FILING ACCOUNT GRANTED TO 10/27/2014",
+     "pages": 1
+    },
+    {
+     "filed": "10/27/2014",
+     "n": 76,
+     "code": "1281",
+     "desc": "AUDIT MEMORANDUM ACCOUNT MUST BE REVISED PENDING CORRECTIONS",
+     "pages": 1
+    },
+    {
+     "filed": "10/31/2014",
+     "n": 77,
+     "code": "1245",
+     "desc": "PETITION FOR PERSONAL REPRESENTATIVE'S COMMISSION",
+     "pages": 4
+    },
+    {
+     "filed": "10/31/2014",
+     "n": 78,
+     "code": "1383",
+     "desc": "NINTH INTERIM ACCOUNT",
+     "pages": 4
+    },
+    {
+     "filed": "11/05/2014",
+     "n": 79,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING PR COMMISSIONS",
+     "pages": 2
+    },
+    {
+     "filed": "11/05/2014",
+     "n": 80,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING INTERIM ACCOUNT DATED 10/31/2014",
+     "pages": 2
+    },
+    {
+     "filed": "04/06/2015",
+     "n": 81,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "04/27/2015",
+     "n": 82,
+     "code": "1228",
+     "desc": "LETTER FOR EXTENSION OF TIME FOR FILING ACCOUNT GRANTED TO 06/04/2015",
+     "pages": 1
+    },
+    {
+     "filed": "06/04/2015",
+     "n": 83,
+     "code": "1233",
+     "desc": "COURT'S APPROVAL OF EXTENSION OF TIME TO 7/5/2015 FOR FILING ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "07/02/2015",
+     "n": 84,
+     "code": "1245",
+     "desc": "PETITION FOR PERSONAL REPRESENTATIVE'S COMMISSION",
+     "pages": 5
+    },
+    {
+     "filed": "07/06/2015",
+     "n": 85,
+     "code": "1383",
+     "desc": "TENTH INTERIM ACCOUNT",
+     "pages": 4
+    },
+    {
+     "filed": "07/06/2015",
+     "n": 86,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING PR COMMISSIONS",
+     "pages": 2
+    },
+    {
+     "filed": "07/06/2015",
+     "n": 87,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING INTERIM ACCOUNT DATED 07/02/2015",
+     "pages": 2
+    },
+    {
+     "filed": "12/07/2015",
+     "n": 88,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "01/19/2016",
+     "n": 89,
+     "code": "1228",
+     "desc": "LETTER FOR EXTENSION OF TIME FOR FILING ACCOUNT GRANTED TO 02/19/2016",
+     "pages": 1
+    },
+    {
+     "filed": "02/19/2016",
+     "n": 90,
+     "code": "1228",
+     "desc": "LETTER FOR EXTENSION OF TIME FOR FILING ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "03/23/2016",
+     "n": 91,
+     "code": "1383",
+     "desc": "11TH INTERIM ACCOUNT",
+     "pages": 4
+    },
+    {
+     "filed": "03/24/2016",
+     "n": 92,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING THE 11TH INTERIM ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "06/21/2016",
+     "n": 93,
+     "code": "1400",
+     "desc": "CONTRACT OF REPRESENTATION",
+     "pages": 2
+    },
+    {
+     "filed": "08/25/2016",
+     "n": 94,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "10/03/2016",
+     "n": 95,
+     "code": "1261",
+     "desc": "ORDER TO SHOW CAUSE ACCOUNT APPEAR 10/25/2016",
+     "pages": 2
+    },
+    {
+     "filed": "10/07/2016",
+     "n": 96,
+     "code": "1383",
+     "desc": "TWELFTH INTERIM ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "10/12/2016",
+     "n": 97,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING INTERIM ACCOUNT DATED 10/07/2016",
+     "pages": 2
+    },
+    {
+     "filed": "03/13/2017",
+     "n": 98,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "04/21/2017",
+     "n": 99,
+     "code": "1261",
+     "desc": "ORDER TO SHOW CAUSE FOR FAILURE TO RENDER THE 13TH ACCOUNT HEARING SCHEDULED FOR 5.16.2017",
+     "pages": 2
+    },
+    {
+     "filed": "04/21/2017",
+     "n": 100,
+     "code": "1383",
+     "desc": "13TH INTERIM ACCOUNT",
+     "pages": 4
+    },
+    {
+     "filed": "04/24/2017",
+     "n": 101,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING THE 13TH INTERIM ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "09/25/2017",
+     "n": 102,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "10/25/2017",
+     "n": 103,
+     "code": "1228",
+     "desc": "LETTER FOR EXTENSION OF TIME FOR FILING ACCOUNT GRANTED TO 11/24/2017",
+     "pages": 1
+    },
+    {
+     "filed": "11/22/2017",
+     "n": 104,
+     "code": "1233",
+     "desc": "COURT'S APPROVAL OF EXTENSION OF TIME TO 12/27/2017 FOR FILING ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "12/18/2017",
+     "n": 105,
+     "code": "1245",
+     "desc": "PETITION FOR PERSONAL REPRESENTATIVE'S COMMISSION",
+     "pages": 5
+    },
+    {
+     "filed": "12/18/2017",
+     "n": 106,
+     "code": "1383",
+     "desc": "FOURTEENTH INTERIM ACCOUNT",
+     "pages": 5
+    },
+    {
+     "filed": "12/19/2017",
+     "n": 107,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING ATTYS FEES",
+     "pages": 2
+    },
+    {
+     "filed": "12/19/2017",
+     "n": 108,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING INTERIM ACCOUNT DATED 12/18/2017",
+     "pages": 2
+    },
+    {
+     "filed": "05/21/2018",
+     "n": 109,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "06/18/2018",
+     "n": 110,
+     "code": "1228",
+     "desc": "LETTER FOR EXTENSION OF TIME FOR FILING AN INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "07/25/2018",
+     "n": 111,
+     "code": "1261",
+     "desc": "ORDER TO SHOW CAUSE ACCOUNT APPEAR 08/22/2018",
+     "pages": 2
+    },
+    {
+     "filed": "08/10/2018",
+     "n": 112,
+     "code": "1245",
+     "desc": "PETITION FOR PERSONAL REPRESENTATIVE'S COMMISSION",
+     "pages": 5
+    },
+    {
+     "filed": "08/10/2018",
+     "n": 113,
+     "code": "1383",
+     "desc": "FIFTEENTH INTERIM ACCOUNT",
+     "pages": 5
+    },
+    {
+     "filed": "08/13/2018",
+     "n": 114,
+     "code": "1284",
+     "desc": "ORDER OF COURT APPROVING PR COMMISSIONS",
+     "pages": 2
+    },
+    {
+     "filed": "08/13/2018",
+     "n": 115,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING INTERIM ACCOUNT DATED 08/10/2018",
+     "pages": 2
+    },
+    {
+     "filed": "01/14/2019",
+     "n": 116,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "01/30/2019",
+     "n": 117,
+     "code": "1390",
+     "desc": "AFFIDAVIT IN LIEU OF SIXTEENTH  ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "01/30/2019",
+     "n": 118,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVINGAFFADAVIT IN LIEU OF 16TH  INTERIM ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "07/01/2019",
+     "n": 119,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "08/08/2019",
+     "n": 120,
+     "code": "1261",
+     "desc": "ORDER TO SHOW CAUSE FOR FAILURE TO RENDER THE ADMINISTRATION ACCOUNT HEARING SCHEDULED FOR 9.5.2019",
+     "pages": 2
+    },
+    {
+     "filed": "08/13/2019",
+     "n": 121,
+     "code": "1390",
+     "desc": "AFFIDAVIT IN LIEU OF THE 17TH INTERIM  ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "08/13/2019",
+     "n": 122,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING AN AFFIDAVIT  IN LIEU OF THE 17TH INTERIM ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "01/14/2020",
+     "n": 123,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "02/24/2020",
+     "n": 124,
+     "code": "1261",
+     "desc": "ORDER TO SHOW CAUSE FOR FAILURE TO RENDER THE ADMIN ACCOUNT HEARING SCHEDULED FOR 3.19.2020",
+     "pages": 2
+    },
+    {
+     "filed": "03/06/2020",
+     "n": 125,
+     "code": "1390",
+     "desc": "AFFIDAVIT IN LIEU OF EIGHTEENTH NOT FINAL  ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "03/09/2020",
+     "n": 126,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING INTERIM ACCOUNT DATED 03/06/2020 ORDER SIGNED 03/09/2020",
+     "pages": 2
+    },
+    {
+     "filed": "08/10/2020",
+     "n": 127,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "09/14/2020",
+     "n": 128,
+     "code": "1383",
+     "desc": "NINETEENTH INTERIM ACCOUNT",
+     "pages": 9
+    },
+    {
+     "filed": "09/16/2020",
+     "n": 129,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING INTERIM ACCOUNT DATED 09/14/2020 ORDER SIGNED 09/15/2020",
+     "pages": 2
+    },
+    {
+     "filed": "02/16/2021",
+     "n": 130,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "03/15/2021",
+     "n": 131,
+     "code": "1228",
+     "desc": "LETTER FOR EXTENSION OF TIME FOR FILING ACCOUNT GRANTED TO 04/16/2021",
+     "pages": 1
+    },
+    {
+     "filed": "03/25/2021",
+     "n": 132,
+     "code": "1390",
+     "desc": "AFFIDAVIT IN LIEU OF THE 20TH INTERIM ACCOUNT ACCOUNT",
+     "pages": 3
+    },
+    {
+     "filed": "03/29/2021",
+     "n": 133,
+     "code": "1396",
+     "desc": "ORDER OF COURT APPROVING AN AFFIDAVIT OF THE  20TH INTERIM ACCOUNT",
+     "pages": 2
+    },
+    {
+     "filed": "08/30/2021",
+     "n": 134,
+     "code": "1302",
+     "desc": "ADVANCE NOTICE ISSUED FOR INTERIM ACCOUNT",
+     "pages": 1
+    },
+    {
+     "filed": "10/08/2021",
+     "n": 135,
+     "code": "1261",
+     "desc": "ORDER TO SHOW CAUSE WHY PERSONAL REPRESENTATIVE SHOULD NOT BE REMOVED FOR FAILURE TO FILE THE ACCOUNT FOR ASBESTOS LITIGATION.  HEARING SCHEDULED FOR NOVEMBER 10, 2021, AT 10:45 AM.  SHOW CAUSE ORDER FOR REMOVAL ISSUED TO ALL INTERESTED PARTIES BY FIRST CLASS MAIL, POSTAGE PREPAID, RETURN SERVICE REQUESTED.",
+     "pages": 2
+    },
+    {
+     "filed": "10/20/2021",
+     "n": 136,
+     "code": "1385",
+     "desc": "21ST & FINAL ACCOUNT",
+     "pages": 4
+    },
+    {
+     "filed": "10/20/2021",
+     "n": 137,
+     "code": "1331",
+     "desc": "RESPONSE TO SHOW CAUSE AND REQUEST TO CANCEL",
+     "pages": 9
+    },
+    {
+     "filed": "10/21/2021",
+     "n": 138,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING THE 21ST & FINAL ACCOUNT (DATED 10.20.2021)",
+     "pages": 2
+    },
+    {
+     "filed": "10/21/2021",
+     "n": 139,
+     "code": "1284",
+     "desc": "ORDER OF COURT CANCELING SHOW CAUSE HEARING",
+     "pages": 2
+    },
+    {
+     "filed": "01/14/2025",
+     "n": 140,
+     "code": "1385",
+     "desc": "22ND & FINAL ACCOUNT",
+     "pages": 8
+    },
+    {
+     "filed": "01/15/2025",
+     "n": 141,
+     "code": "1386",
+     "desc": "ORDER OF COURT APPROVING 22ND & FINAL ACCOUNT (DATED 01/15/25)",
+     "pages": 2
+    },
+    {
+     "filed": "01/21/2025",
+     "n": 142,
+     "code": "1312",
+     "desc": "CHANGE OF ADDRESS - LOIS CHRISTINE BOTTI",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "2025-01-21",
+   "interested_persons": [
+    {
+     "name": "LOIS CHRISTINE BOTTI",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 979,
+   "probate_age_days": 5650,
+   "days_since_last_docket": 710,
+   "foreign_proceeding": false,
+   "imported_at": "2027-01-01",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1949117854",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1949117854",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "JAMES T SANDY"
+  }
+ ]
+}

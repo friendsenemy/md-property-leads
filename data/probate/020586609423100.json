@@ -1,0 +1,174 @@
+{
+ "account": "020586609423100",
+ "estates": [
+  {
+   "estate_number": "43896",
+   "status": "CLOSED",
+   "type": "RE",
+   "date_opened": "06/09/1999",
+   "date_closed": "05/11/2000",
+   "decedent": "JOSEPH L LAASMAR",
+   "date_of_death": "3/7/1999",
+   "date_of_filing": "06/09/1999",
+   "will": "PROBATED",
+   "aliases": "",
+   "attorney": "BONNIE A TRAVIESO [600 WYNDHURST AVENUE, SUITE 246, BALTIMORE, MD 21210]",
+   "county": "",
+   "personal_reps": [
+    {
+     "name": "EVELYN B LAASMAR",
+     "address": "814 GLENVIEW AVENUE, GLEN BURNIE, MD 21061"
+    },
+    {
+     "name": "RONALD G LAASMAR",
+     "address": "P O BOX 400, ZANESVILLE, OH 43701"
+    }
+   ],
+   "docket": [
+    {
+     "filed": "06/09/1999",
+     "n": 1,
+     "code": "1106",
+     "desc": "APPOINTMENT OF RESIDENT AGENT",
+     "pages": 1
+    },
+    {
+     "filed": "06/09/1999",
+     "n": 2,
+     "code": "1119",
+     "desc": "ADMINISTRATIVE PROBATE ORDER",
+     "pages": 1
+    },
+    {
+     "filed": "06/09/1999",
+     "n": 3,
+     "code": "1112",
+     "desc": "REGULAR ESTATE PETITION FOR PROBATE",
+     "pages": 4
+    },
+    {
+     "filed": "06/09/1999",
+     "n": 4,
+     "code": "1136",
+     "desc": "SCHEDULE A (REGULAR ESTATE)",
+     "pages": 1
+    },
+    {
+     "filed": "06/09/1999",
+     "n": 5,
+     "code": "1116",
+     "desc": "NOMINAL BOND OF PERSONAL REPRESENTATIVE",
+     "pages": 2
+    },
+    {
+     "filed": "06/09/1999",
+     "n": 6,
+     "code": "1424",
+     "desc": "PURPORTED LAST WILL AND TESTAMENT DATED 01/21/1988",
+     "pages": 8
+    },
+    {
+     "filed": "06/09/1999",
+     "n": 7,
+     "code": "1114",
+     "desc": "NOTICE OF APPOINTMENT, NOTICE TO CREDITORS, NOTICE TO UNKNOWN HEIRS",
+     "pages": 1
+    },
+    {
+     "filed": "06/21/1999",
+     "n": 8,
+     "code": "1104",
+     "desc": "LIST OF INTERESTED PERSONS (EFO)",
+     "pages": 2
+    },
+    {
+     "filed": "07/09/1999",
+     "n": 9,
+     "code": "1378",
+     "desc": "CERTIFICATE OF PUBLICATION (REGULAR ESTATE)",
+     "pages": 4
+    },
+    {
+     "filed": "08/18/1999",
+     "n": 10,
+     "code": "1228",
+     "desc": "LETTER FOR EXTENSION OF TIME FOR FILING INVENTORY REPORT (DMR)  8-19-99 (6) COPIES MAILED (TLT)",
+     "pages": 2
+    },
+    {
+     "filed": "10/07/1999",
+     "n": 11,
+     "code": "1124",
+     "desc": "INFORMATION REPORT (MJG)",
+     "pages": 3
+    },
+    {
+     "filed": "10/07/1999",
+     "n": 12,
+     "code": "1122",
+     "desc": "INVENTORY $ 20,088.30 (MJG)",
+     "pages": 4
+    },
+    {
+     "filed": "12/02/1999",
+     "n": 13,
+     "code": "1382",
+     "desc": "INVENTORY SUPPLEMENTAL ($885,959.00) (JSW)",
+     "pages": 64
+    },
+    {
+     "filed": "12/08/1999",
+     "n": 14,
+     "code": "1245",
+     "desc": "PETITION FOR ATTORNEY'S FEE, PASSED BY ORDER OF COURT 12-9-99.  3 COPIES MAILED PER RULE 1-191.(JSW)",
+     "pages": 7
+    },
+    {
+     "filed": "12/08/1999",
+     "n": 15,
+     "code": "1275",
+     "desc": "REGISTER OF WILLS' CERTIFICATION OF MARYLAND ESTATE TAX RETURN - MET RECEIVED 12-08-99, WITH NO ATTACHMENTS. AMOUNT OF INHERITANCE TAX PAID AS CERTIFIED ON RETURN $ 8,853.89. (JSW)",
+     "pages": 3
+    },
+    {
+     "filed": "12/09/1999",
+     "n": 16,
+     "code": "1385",
+     "desc": "FIRST AND FINAL ACCOUNT, PASSED BY ORDER OF COURT 12-9-99.  3 COPIES MAILED PER RULE 1-191. (JSW)",
+     "pages": 6
+    },
+    {
+     "filed": "12/21/1999",
+     "n": 17,
+     "code": "1125",
+     "desc": "APPLICATION TO FIX INHERITANCE TAX ON NON-PROBATE ASSETS/JOINT TENANT/PDC",
+     "pages": 1
+    }
+   ],
+   "last_docket_activity": "1999-12-21",
+   "interested_persons": [
+    {
+     "name": "EVELYN B LAASMAR",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    },
+    {
+     "name": "RONALD G LAASMAR",
+     "role": "PERSONAL_REP",
+     "source": "estate header"
+    }
+   ],
+   "death_to_probate_days": 94,
+   "probate_age_days": 337,
+   "days_since_last_docket": 9873,
+   "foreign_proceeding": false,
+   "imported_at": "2027-01-01",
+   "source": "Register of Wills Estate Search (automated, permission 2026-10-15)",
+   "record_id": "1948928630",
+   "record_url": "https://registers.maryland.gov/RowNetWeb/Estates/frmDocketImages.aspx?src=row&RecordId=1948928630",
+   "title_class": "D3",
+   "title_class_label": "Estate closed — property still titled to decedent",
+   "decedent_searched": "JOSEPH L LAASMAR"
+  }
+ ]
+}

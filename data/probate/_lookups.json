@@ -222,6 +222,15 @@
    "results": 0,
    "status": "NONE FOUND"
   },
+  "ALBERT L SPEAKS|2010-12-30": {
+   "accounts": [
+    "020600090011002"
+   ],
+   "checked": "2027-01-01",
+   "dod": "2010-12-30",
+   "results": 1,
+   "status": "NONE FOUND"
+  },
   "ALBERT L TAYMAN JR|2009-03-17": {
    "accounts": [
     "0906016103"
@@ -237,6 +246,15 @@
    ],
    "checked": "2026-11-15",
    "dod": "1992-08-08",
+   "results": 0,
+   "status": "NONE FOUND"
+  },
+  "ALBERT Z PALEWICZ|2010-08-28": {
+   "accounts": [
+    "020306522593904"
+   ],
+   "checked": "2027-01-01",
+   "dod": "2010-08-28",
    "results": 0,
    "status": "NONE FOUND"
   },
@@ -798,6 +816,29 @@
    "results": 0,
    "status": "NONE FOUND"
   },
+  "ANITA L MARSHALL|2011-08-07": {
+   "accounts": [
+    "020317019427005"
+   ],
+   "checked": "2027-01-01",
+   "county": "Anne Arundel",
+   "dod": "2011-08-07",
+   "estate_number": "77707",
+   "record_ids": [
+    "1948958456"
+   ],
+   "results": 2,
+   "status": "CLOSED"
+  },
+  "ANITA M SAMMECK|2000-07-26": {
+   "accounts": [
+    "020324490024922"
+   ],
+   "checked": "2027-01-01",
+   "dod": "2000-07-26",
+   "results": 0,
+   "status": "NONE FOUND"
+  },
   "ANITA T GREENWELL|2008-02-12": {
    "accounts": [
     "0908017425"
@@ -925,6 +966,20 @@
    ],
    "results": 21,
    "status": "CLOSED"
+  },
+  "ANN P MASSEY|2011-05-23": {
+   "accounts": [
+    "020369523703400"
+   ],
+   "checked": "2027-01-01",
+   "county": "Anne Arundel",
+   "dod": "2011-05-23",
+   "estate_number": "78494",
+   "record_ids": [
+    "1948958932"
+   ],
+   "results": 8,
+   "status": "OPEN"
   },
   "ANNA L HANCOCK|2010-03-14": {
    "accounts": [
@@ -2044,6 +2099,15 @@
    "checked": "2026-12-07",
    "dod": "1977-06-22",
    "results": 4,
+   "status": "NONE FOUND"
+  },
+  "BETTE A ADAMS|1992-05-21": {
+   "accounts": [
+    "020600000023280"
+   ],
+   "checked": "2027-01-01",
+   "dod": "1992-05-21",
+   "results": 0,
    "status": "NONE FOUND"
   },
   "BETTY B PHELPS|2012-09-24": {
@@ -3837,6 +3901,20 @@
     "1942589459"
    ],
    "results": 9,
+   "status": "CLOSED"
+  },
+  "CHARLES S DUNARD|1997-10-23": {
+   "accounts": [
+    "020526703490479"
+   ],
+   "checked": "2027-01-01",
+   "county": "Anne Arundel",
+   "dod": "1997-10-23",
+   "estate_number": "40818",
+   "record_ids": [
+    "1948969375"
+   ],
+   "results": 1,
    "status": "CLOSED"
   },
   "CHARLES SCOTT DEAN|1991-07-04": {
@@ -6290,6 +6368,22 @@
    "results": 1,
    "status": "NONE FOUND"
   },
+  "DOROTHY M BRANZELL|1996-06-29": {
+   "accounts": [
+    "020274990012331",
+    "020274901691300",
+    "020274901689800"
+   ],
+   "checked": "2027-01-01",
+   "county": "Anne Arundel",
+   "dod": "1996-06-29",
+   "estate_number": "1172X",
+   "record_ids": [
+    "1948923817"
+   ],
+   "results": 3,
+   "status": "CLOSED"
+  },
   "DOROTHY M HUMPHREY|1996-02-02": {
    "accounts": [
     "1907013809"
@@ -6450,6 +6544,20 @@
    "dod": "1999-12-20",
    "results": 7,
    "status": "NONE FOUND"
+  },
+  "EARNIE L GARDNER|1992-03-09": {
+   "accounts": [
+    "020215400095800"
+   ],
+   "checked": "2027-01-01",
+   "county": "Anne Arundel",
+   "dod": "1992-03-09",
+   "estate_number": "26487",
+   "record_ids": [
+    "1949022608"
+   ],
+   "results": 1,
+   "status": "CLOSED"
   },
   "EDDIE L YOUNG|2012-08-17": {
    "accounts": [
@@ -7380,6 +7488,20 @@
    "dod": "2012-01-28",
    "results": 0,
    "status": "NONE FOUND"
+  },
+  "ETHEL E LOCKNER|2014-05-01": {
+   "accounts": [
+    "020400003339000"
+   ],
+   "checked": "2027-01-01",
+   "county": "Baltimore City",
+   "dod": "2014-05-01",
+   "estate_number": "109399",
+   "record_ids": [
+    "1950259734"
+   ],
+   "results": 1,
+   "status": "ARCHIVED"
   },
   "ETHEL M MURPHY|1992-10-13": {
    "accounts": [
@@ -11227,6 +11349,20 @@
    "results": 3,
    "status": "CLOSED"
   },
+  "JAMES T SANDY|2006-11-22": {
+   "accounts": [
+    "020370126391702"
+   ],
+   "checked": "2027-01-01",
+   "county": "Baltimore",
+   "dod": "2006-11-22",
+   "estate_number": "142600",
+   "record_ids": [
+    "1949117854"
+   ],
+   "results": 2,
+   "status": "CLOSED"
+  },
   "JAMES W LOVELESS|1997-10-30": {
    "accounts": [
     "1904031792"
@@ -11360,6 +11496,22 @@
    ],
    "results": 1,
    "status": "CLOSED"
+  },
+  "JANET M PROUD|2013-10-02": {
+   "accounts": [
+    "020100001394664",
+    "020700003270505",
+    "2410070376"
+   ],
+   "checked": "2027-01-01",
+   "county": "Anne Arundel",
+   "dod": "2013-10-02",
+   "estate_number": "86235",
+   "record_ids": [
+    "1948999233"
+   ],
+   "results": 1,
+   "status": "ARCHIVED"
   },
   "JANET M WINTER|2014-04-30": {
    "accounts": [
@@ -13041,6 +13193,15 @@
    "results": 16,
    "status": "CLOSED"
   },
+  "JOHN R COGHILL|2007-01-02": {
+   "accounts": [
+    "020339506137600"
+   ],
+   "checked": "2027-01-01",
+   "dod": "2007-01-02",
+   "results": 0,
+   "status": "NONE FOUND"
+  },
   "JOHN R HARLEY|2013-06-01": {
    "accounts": [
     "0908003777"
@@ -13741,6 +13902,20 @@
    "estate_number": "164856",
    "record_ids": [
     "1935270449"
+   ],
+   "results": 1,
+   "status": "CLOSED"
+  },
+  "JOSEPH L LAASMAR|1999-03-07": {
+   "accounts": [
+    "020586609423100"
+   ],
+   "checked": "2027-01-01",
+   "county": "Anne Arundel",
+   "dod": "1999-03-07",
+   "estate_number": "43896",
+   "record_ids": [
+    "1948928630"
    ],
    "results": 1,
    "status": "CLOSED"
@@ -14788,6 +14963,15 @@
    "results": 3,
    "status": "CLOSED"
   },
+  "KENNETH K YEATTS|2002-10-04": {
+   "accounts": [
+    "020317515805725"
+   ],
+   "checked": "2027-01-01",
+   "dod": "2002-10-04",
+   "results": 0,
+   "status": "NONE FOUND"
+  },
   "KENNETH M BOWEN|2004-08-17": {
    "accounts": [
     "0502001063",
@@ -15142,6 +15326,15 @@
    ],
    "results": 3,
    "status": "CLOSED"
+  },
+  "LARRY T GRIFFIN|2007-04-13": {
+   "accounts": [
+    "020562490109149"
+   ],
+   "checked": "2027-01-01",
+   "dod": "2007-04-13",
+   "results": 2,
+   "status": "NONE FOUND"
   },
   "LAURA E EDWARDS|2011-10-22": {
    "accounts": [
@@ -16480,6 +16673,20 @@
    "dod": "1987-06-06",
    "results": 6,
    "status": "NONE FOUND"
+  },
+  "MARGARET E MCWETHY|2014-10-11": {
+   "accounts": [
+    "020200008165490"
+   ],
+   "checked": "2027-01-01",
+   "county": "Anne Arundel",
+   "dod": "2014-10-11",
+   "estate_number": "85625",
+   "record_ids": [
+    "1948911546"
+   ],
+   "results": 1,
+   "status": "ARCHIVED"
   },
   "MARGARET E TIPPETT|1983-01-04": {
    "accounts": [
@@ -18453,6 +18660,15 @@
    "results": 3,
    "status": "CLOSED"
   },
+  "MICHAEL J FELESKY|1997-10-06": {
+   "accounts": [
+    "020600090085999"
+   ],
+   "checked": "2027-01-01",
+   "dod": "1997-10-06",
+   "results": 0,
+   "status": "NONE FOUND"
+  },
   "MICHAEL J FUNCHION|2013-05-18": {
    "accounts": [
     "0502053497"
@@ -18518,6 +18734,15 @@
    ],
    "results": 1,
    "status": "CLOSED"
+  },
+  "MICHAEL J MCDERMOTT|2013-05-31": {
+   "accounts": [
+    "020190404428900"
+   ],
+   "checked": "2027-01-01",
+   "dod": "2013-05-31",
+   "results": 4,
+   "status": "NONE FOUND"
   },
   "MICHAEL J PASTERNAK|2007-02-17": {
    "accounts": [
@@ -18806,6 +19031,15 @@
    "results": 2,
    "status": "NONE FOUND"
   },
+  "MONA D JOHNSON|1995-09-10": {
+   "accounts": [
+    "020204208320156"
+   ],
+   "checked": "2027-01-01",
+   "dod": "1995-09-10",
+   "results": 1,
+   "status": "NONE FOUND"
+  },
   "MORRIS F GANT JR|2011-11-08": {
    "accounts": [
     "0901047744"
@@ -18851,6 +19085,15 @@
    ],
    "results": 10,
    "status": "CLOSED"
+  },
+  "NANCY A HOPKINS|2007-04-03": {
+   "accounts": [
+    "020335006862905"
+   ],
+   "checked": "2027-01-01",
+   "dod": "2007-04-03",
+   "results": 4,
+   "status": "NONE FOUND"
   },
   "NANCY A MASSIE|2007-05-12": {
    "accounts": [
@@ -19118,6 +19361,15 @@
    ],
    "results": 6,
    "status": "CLOSED"
+  },
+  "NELSON S RAWLEY|2002-02-18": {
+   "accounts": [
+    "020857901315000"
+   ],
+   "checked": "2027-01-01",
+   "dod": "2002-02-18",
+   "results": 0,
+   "status": "NONE FOUND"
   },
   "NICHOLAS JOSEPH FERRANTE|2014-02-16": {
    "accounts": [
@@ -19817,6 +20069,20 @@
    "dod": "2011-06-25",
    "results": 1,
    "status": "NONE FOUND"
+  },
+  "PATRICIA L KOGOK|2012-04-28": {
+   "accounts": [
+    "020190404446000"
+   ],
+   "checked": "2027-01-01",
+   "county": "Howard",
+   "dod": "2012-04-28",
+   "estate_number": "23849",
+   "record_ids": [
+    "1949459756"
+   ],
+   "results": 1,
+   "status": "CLOSED"
   },
   "PATRICIA L MADDEN|2013-07-16": {
    "accounts": [
@@ -20589,6 +20855,15 @@
    "checked": "2026-10-23",
    "dod": "2010-10-25",
    "results": 4,
+   "status": "NONE FOUND"
+  },
+  "PHYLLIS O SCURRY|2014-09-16": {
+   "accounts": [
+    "020300090229086"
+   ],
+   "checked": "2027-01-01",
+   "dod": "2014-09-16",
+   "results": 0,
    "status": "NONE FOUND"
   },
   "PHYLLIS R PROCTOR|2004-01-05": {
@@ -23072,6 +23347,20 @@
    "results": 1,
    "status": "CLOSED"
   },
+  "RONALD P TOLLIVER|1996-12-10": {
+   "accounts": [
+    "020220512242960"
+   ],
+   "checked": "2027-01-01",
+   "county": "Anne Arundel",
+   "dod": "1996-12-10",
+   "estate_number": "66490",
+   "record_ids": [
+    "1948921610"
+   ],
+   "results": 1,
+   "status": "CLOSED"
+  },
   "RONNIE L TURNER|2008-11-02": {
    "accounts": [
     "0906098096"
@@ -23730,6 +24019,21 @@
    ],
    "results": 1,
    "status": "CLOSED"
+  },
+  "SANDRA L PATRICK|2014-05-18": {
+   "accounts": [
+    "020504790006384",
+    "2410268109"
+   ],
+   "checked": "2027-01-01",
+   "county": "Worcester",
+   "dod": "2014-05-18",
+   "estate_number": "16356",
+   "record_ids": [
+    "1949990629"
+   ],
+   "results": 2,
+   "status": "ARCHIVED"
   },
   "SANDRA L RILEY|2012-05-15": {
    "accounts": [
@@ -24437,6 +24741,20 @@
    ],
    "results": 1,
    "status": "CLOSED"
+  },
+  "STEPHEN M ANDERSON|2014-10-25": {
+   "accounts": [
+    "020219508323360"
+   ],
+   "checked": "2027-01-01",
+   "county": "Anne Arundel",
+   "dod": "2014-10-25",
+   "estate_number": "85672",
+   "record_ids": [
+    "1948959351"
+   ],
+   "results": 6,
+   "status": "ARCHIVED"
   },
   "STEPHEN M LACEY|2014-11-03": {
    "accounts": [
@@ -26847,6 +27165,15 @@
    "results": 2,
    "status": "CLOSED"
   },
+  "WILLIAM J NAGLICH|1997-04-23": {
+   "accounts": [
+    "020326021753390"
+   ],
+   "checked": "2027-01-01",
+   "dod": "1997-04-23",
+   "results": 0,
+   "status": "NONE FOUND"
+  },
   "WILLIAM K RAMSEY|2006-05-04": {
    "accounts": [
     "1905045231"
@@ -27146,6 +27473,20 @@
    "results": 2,
    "status": "CLOSED"
   },
+  "WILMA R TYDINGS|2014-06-03": {
+   "accounts": [
+    "020200011813300"
+   ],
+   "checked": "2027-01-01",
+   "county": "Anne Arundel",
+   "dod": "2014-06-03",
+   "estate_number": "116291",
+   "record_ids": [
+    "1948987028"
+   ],
+   "results": 1,
+   "status": "ARCHIVED"
+  },
   "WILSON L PARRAN|1989-10-04": {
    "accounts": [
     "0502017113"
@@ -27166,6 +27507,15 @@
    ],
    "checked": "2026-11-28",
    "dod": "2008-02-01",
+   "results": 0,
+   "status": "NONE FOUND"
+  },
+  "WINSON N MATTHEWS|2002-01-03": {
+   "accounts": [
+    "020400000743500"
+   ],
+   "checked": "2027-01-01",
+   "dod": "2002-01-03",
    "results": 0,
    "status": "NONE FOUND"
   },
@@ -27206,5 +27556,5 @@
    "status": "NONE FOUND"
   }
  },
- "updated": "2026-12-31"
+ "updated": "2027-01-01"
 }
